@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{E8AB1D0C-68F7-48BF-9CF9-A512397848E9}" SchemaVersion="119">
+	<Queries>
+		<WorkUnit Name="Default Work Unit" ID="{E8AB1D0C-68F7-48BF-9CF9-A512397848E9}" PersistMode="Standalone"/>
+	</Queries>
+</WwiseDocument>

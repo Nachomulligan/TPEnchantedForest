@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{D252F849-E385-40D2-9BBD-4DEEE951B665}" SchemaVersion="119">
+	<Effects>
+		<WorkUnit Name="Default Work Unit" ID="{D252F849-E385-40D2-9BBD-4DEEE951B665}" PersistMode="Standalone"/>
+	</Effects>
+</WwiseDocument>

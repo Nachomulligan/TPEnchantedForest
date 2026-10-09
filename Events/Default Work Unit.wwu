@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}" SchemaVersion="119">
+	<Events>
+		<WorkUnit Name="Default Work Unit" ID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="Play_Footsteps" ID="{964836CB-B5A0-4CD7-8C46-E91C1AEB7BCE}">
+					<ChildrenList>
+						<Action Name="" ID="{B72196AB-1951-4150-B83A-E161C7C9737A}" ShortID="370234042">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Footsteps" ID="{B36E603D-F404-4E0F-A59A-1791A0C74EB0}" WorkUnitID="{098F0FC7-53E6-4925-A4ED-0A2CD385A162}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>
