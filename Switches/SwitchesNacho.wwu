@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{BF6FDC7F-D39F-42E6-AFB6-F2DC4D554F97}" SchemaVersion="119">
+	<Switches>
+		<WorkUnit Name="SwitchesNacho" ID="{BF6FDC7F-D39F-42E6-AFB6-F2DC4D554F97}" PersistMode="Standalone">
+			<ChildrenList>
+				<SwitchGroup Name="Footsteps" ID="{17A1C51E-680A-48C1-BF7D-11F38831CAA1}">
+					<ChildrenList>
+						<Switch Name="Dirt" ID="{D73832C3-2D60-445C-A55D-272A023FACC2}"/>
+						<Switch Name="Grass" ID="{4AD58890-0231-4C10-A31D-EDD0C9C1E0E0}"/>
+						<Switch Name="Gravel" ID="{DFAE13D6-B799-4708-AE4E-2CE78F8E3A0C}"/>
+						<Switch Name="Water" ID="{3AE6A7A0-50FE-443B-9E63-AD9EA9E85AD8}"/>
+					</ChildrenList>
+				</SwitchGroup>
+			</ChildrenList>
+		</WorkUnit>
+	</Switches>
+</WwiseDocument>

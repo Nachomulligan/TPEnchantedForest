@@ -3,11 +3,6 @@
 	<AudioObjects>
 		<WorkUnit Name="TPNachoPart" ID="{098F0FC7-53E6-4925-A4ED-0A2CD385A162}" PersistMode="Standalone">
 			<ChildrenList>
-				<Folder Name="Snow" ID="{3ED90D16-2F2C-4579-AF87-1320DE150C41}" ShortID="90137834"/>
-				<Folder Name="Water" ID="{13C62ABB-3BF1-4BC2-ADE9-397EB28DCF73}" ShortID="706059998"/>
-				<Folder Name="Dirt" ID="{FD0D2A95-D1F9-416A-9C78-BC7B39BD9A95}" ShortID="435682433"/>
-				<Folder Name="Gravel" ID="{7679FC0A-5F80-402F-BE04-17B9DFAD912B}" ShortID="364250416"/>
-				<Folder Name="Grass" ID="{3CA672C8-9F01-44B4-8DAB-0741580C3DF4}" ShortID="971193706"/>
 				<SwitchContainer Name="Footsteps" ID="{B36E603D-F404-4E0F-A59A-1791A0C74EB0}" ShortID="606335333">
 					<PropertyList>
 						<Property Name="Pitch" Type="int32">
@@ -29,13 +24,13 @@
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
 						</Reference>
 						<Reference Name="DefaultSwitchOrState">
-							<ObjectRef Name="Grass" ID="{4AD58890-0231-4C10-A31D-EDD0C9C1E0E0}" WorkUnitID="{4A0BD7DD-1D86-4A03-BC24-2B3E6BCB073F}"/>
+							<ObjectRef Name="Grass" ID="{4AD58890-0231-4C10-A31D-EDD0C9C1E0E0}" WorkUnitID="{BF6FDC7F-D39F-42E6-AFB6-F2DC4D554F97}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
 						</Reference>
 						<Reference Name="SwitchGroupOrStateGroup">
-							<ObjectRef Name="Footsteps" ID="{17A1C51E-680A-48C1-BF7D-11F38831CAA1}" WorkUnitID="{4A0BD7DD-1D86-4A03-BC24-2B3E6BCB073F}"/>
+							<ObjectRef Name="Footsteps" ID="{17A1C51E-680A-48C1-BF7D-11F38831CAA1}" WorkUnitID="{BF6FDC7F-D39F-42E6-AFB6-F2DC4D554F97}"/>
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
