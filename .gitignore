@@ -1,0 +1,5 @@
+# Wwise
+.cache/
+GeneratedSoundBanks/
+*.validationcache
+*.wsettings
