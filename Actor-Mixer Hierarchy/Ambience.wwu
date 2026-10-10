@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{2BF49396-5BB3-44AC-93FD-AA8EA41D3255}" SchemaVersion="119">
 	<AudioObjects>
-		<WorkUnit Name="TareaTimeDiaz" ID="{2BF49396-5BB3-44AC-93FD-AA8EA41D3255}" PersistMode="Standalone">
+		<WorkUnit Name="Ambience" ID="{2BF49396-5BB3-44AC-93FD-AA8EA41D3255}" PersistMode="Standalone">
 			<ChildrenList>
 				<Folder Name="TimeSounds" ID="{FA80FA98-AF9F-47FC-BB37-82AFB5D7D3EC}" ShortID="848566360">
 					<ChildrenList>
@@ -733,7 +733,7 @@
 																					</Point>
 																					<Point>
 																						<XPos>3.9</XPos>
-																						<YPos>-0</YPos>
+																						<YPos>0</YPos>
 																						<Flags>0</Flags>
 																					</Point>
 																					<Point>
