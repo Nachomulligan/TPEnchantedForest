@@ -14,6 +14,17 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="Play_TimeOfDay" ID="{B42B8B65-B271-4368-B0E3-90C369FE2770}">
+					<ChildrenList>
+						<Action Name="" ID="{70C349ED-39F4-4494-AEE1-BAE4EDADD690}" ShortID="502209311">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="TimeOfDay" ID="{59A5A7A7-D332-4D66-99CA-34651214835D}" WorkUnitID="{2BF49396-5BB3-44AC-93FD-AA8EA41D3255}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

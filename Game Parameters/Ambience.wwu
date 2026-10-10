@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{107EEC8E-EE3E-4912-B8D9-FF8A7441AE90}" SchemaVersion="119">
+	<GameParameters>
+		<WorkUnit Name="Ambience" ID="{107EEC8E-EE3E-4912-B8D9-FF8A7441AE90}" PersistMode="Standalone">
+			<ChildrenList>
+				<GameParameter Name="Time" ID="{F8725EF8-5FE8-4189-82BA-2390DABE2270}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="12"/>
+						<Property Name="Max" Type="Real64" Value="24"/>
+						<Property Name="RTPCRamping" Type="int16" Value="1"/>
+						<Property Name="SlewRateUp" Type="Real64" Value="2"/>
+					</PropertyList>
+				</GameParameter>
+			</ChildrenList>
+		</WorkUnit>
+	</GameParameters>
+</WwiseDocument>
