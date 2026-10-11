@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{C5C83772-57DE-4A51-81B8-B3800B6DFEBA}" SchemaVersion="119">
+	<AudioObjects>
+		<WorkUnit Name="TPMaxiPart" ID="{C5C83772-57DE-4A51-81B8-B3800B6DFEBA}" PersistMode="Standalone">
+			<ChildrenList>
+				<Folder Name="OriginalSounds" ID="{37CF2306-B16D-4045-8005-D4EB8BEF61AE}" ShortID="223090015">
+					<ChildrenList>
+						<Sound Name="Magical Sound (Loop) PGP's Free Stock [0THVcBlDanw]" ID="{FF638289-7C8C-4D95-A373-DAF7B69B1F7E}" ShortID="612851131">
+							<PropertyList>
+								<Property Name="Highpass" Type="int16">
+									<ValueList>
+										<Value>68</Value>
+									</ValueList>
+								</Property>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+								<Property Name="Lowpass" Type="int16">
+									<ValueList>
+										<Value>30</Value>
+									</ValueList>
+								</Property>
+								<Property Name="MakeUpGain" Type="Real64">
+									<ValueList>
+										<Value>-1</Value>
+									</ValueList>
+								</Property>
+								<Property Name="Pitch" Type="int32">
+									<ValueList>
+										<Value>-30</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Magical Sound (Loop) PGP's Free Stock [0THVcBlDanw]" ID="{FCCD3A86-A4EE-45DB-96A4-A0FD98732373}">
+									<PropertyList>
+										<Property Name="FadeInDuration" Type="Real64" Value="0.4"/>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.4"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="7.16732717778468"/>
+										<Property Name="TrimEnd" Type="Real64" Value="22.6238240481378"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>Magical Sound (Loop) PGP's Free Stock [0THVcBlDanw].wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="647048911"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<StateInfo>
+								<StateGroupList>
+									<StateGroupInfo>
+										<StateGroupRef Name="CavePhases" ID="{A22C691C-67A9-43AA-9EB0-2A440E678764}"/>
+									</StateGroupInfo>
+								</StateGroupList>
+								<CustomStateList>
+									<CustomState>
+										<StateRef Name="Entrance" ID="{4EFE526E-7D76-4135-BC04-C22DC500AE76}"/>
+										<CustomState Name="" ID="{4F0C7964-98D3-46A6-814B-246649046E36}" ShortID="202731386"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Deep" ID="{EB98746E-07CF-43CD-B3EE-7D36F77279FF}"/>
+										<CustomState Name="" ID="{4E3ADD23-EF6B-42BF-9324-89CAC6CF3A18}" ShortID="888257367"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="None" ID="{FD9E8F4E-894E-4B0E-921D-C4266997C2DA}"/>
+										<CustomState Name="" ID="{D1813D3A-2C4C-4C78-B153-35C5256CDF5E}" ShortID="655059310"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Trap" ID="{90FEEDB4-338A-4C9A-931E-C1181EC6F30D}"/>
+										<CustomState Name="" ID="{0429A444-E0C3-464B-A35E-9EDF9C2384CF}" ShortID="376515832"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Outside" ID="{82E67A56-8BB5-4D5C-B784-05EFE024DD4D}"/>
+										<CustomState Name="" ID="{7B357943-4D55-4072-8A80-E15321CEFCFC}" ShortID="904851694">
+											<PropertyList>
+												<Property Name="Volume" Type="Real64" Value="10"/>
+											</PropertyList>
+										</CustomState>
+									</CustomState>
+								</CustomStateList>
+							</StateInfo>
+							<ActiveSourceList>
+								<ActiveSource Name="Magical Sound (Loop) PGP's Free Stock [0THVcBlDanw]" ID="{FCCD3A86-A4EE-45DB-96A4-A0FD98732373}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</Folder>
+				<BlendContainer Name="Outside" ID="{8F067F29-4BE9-47F2-998C-D2777DCE2C5C}" ShortID="959752750">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+						</Reference>
+					</ReferenceList>
+				</BlendContainer>
+			</ChildrenList>
+		</WorkUnit>
+	</AudioObjects>
+</WwiseDocument>
