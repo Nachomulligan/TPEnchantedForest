@@ -9,6 +9,41 @@
 							<ObjectRef Name="System" ID="{5F0C7E38-3AB0-4F6C-863B-68B8DD7D28B3}" WorkUnitID="{211CDDC4-FD42-470D-8405-9A4319242490}"/>
 						</Reference>
 					</ReferenceList>
+					<ChildrenList>
+						<Bus Name="SFX" ID="{2E80524A-53A3-4D80-A5DC-AD7E016E5DFA}">
+							<ChildrenList>
+								<Bus Name="REVERBS" ID="{5790F3F5-1D8A-4295-9EDF-06FA7FA542A9}">
+									<ChildrenList>
+										<AuxBus Name="RVB1" ID="{9469E4A8-5874-44E7-BA45-DFE58494374A}">
+											<PropertyList>
+												<Property Name="3DSpatialization" Type="int16" Value="2"/>
+												<Property Name="EnableDiffraction" Type="bool" Value="True"/>
+												<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+												<Property Name="UseGameAuxSends" Type="bool" Value="True"/>
+											</PropertyList>
+											<ObjectLists>
+												<ObjectList Name="Effects">
+													<Reference>
+														<Local>
+															<EffectSlot Name="" ID="{2A228C89-C7A2-4D50-BB7A-32CC51FD4E56}" ShortID="516178258">
+																<ReferenceList>
+																	<Reference Name="Effect">
+																		<Custom>
+																			<Effect Name="Wwise_RoomVerb_(Custom)" ID="{843B428E-D766-4DCD-8EE6-306A07D1D303}" ShortID="796791800" PluginName="Wwise RoomVerb" CompanyID="0" PluginID="118" PluginType="3"/>
+																		</Custom>
+																	</Reference>
+																</ReferenceList>
+															</EffectSlot>
+														</Local>
+													</Reference>
+												</ObjectList>
+											</ObjectLists>
+										</AuxBus>
+									</ChildrenList>
+								</Bus>
+							</ChildrenList>
+						</Bus>
+					</ChildrenList>
 				</Bus>
 			</ChildrenList>
 		</WorkUnit>
