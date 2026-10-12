@@ -1,26 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{BB7597B0-789C-4B5F-93A7-ABAD1367AB45}" SchemaVersion="119">
 	<States>
-		<WorkUnit Name="Default Work Unit" ID="{BB7597B0-789C-4B5F-93A7-ABAD1367AB45}" PersistMode="Standalone">
-			<ChildrenList>
-				<StateGroup Name="CavePhases" ID="{A22C691C-67A9-43AA-9EB0-2A440E678764}">
-					<ChildrenList>
-						<State Name="None" ID="{FD9E8F4E-894E-4B0E-921D-C4266997C2DA}"/>
-						<State Name="Outside" ID="{82E67A56-8BB5-4D5C-B784-05EFE024DD4D}"/>
-						<State Name="Entrance" ID="{4EFE526E-7D76-4135-BC04-C22DC500AE76}"/>
-						<State Name="Deep" ID="{EB98746E-07CF-43CD-B3EE-7D36F77279FF}"/>
-						<State Name="Trap" ID="{90FEEDB4-338A-4C9A-931E-C1181EC6F30D}"/>
-					</ChildrenList>
-					<TransitionList>
-						<Transition>
-							<StartState Name="Outside" ID="{82E67A56-8BB5-4D5C-B784-05EFE024DD4D}"/>
-							<EndState Name="Entrance" ID="{4EFE526E-7D76-4135-BC04-C22DC500AE76}"/>
-							<Time>10</Time>
-							<IsShared>false</IsShared>
-						</Transition>
-					</TransitionList>
-				</StateGroup>
-			</ChildrenList>
-		</WorkUnit>
+		<WorkUnit Name="Default Work Unit" ID="{BB7597B0-789C-4B5F-93A7-ABAD1367AB45}" PersistMode="Standalone"/>
 	</States>
 </WwiseDocument>
