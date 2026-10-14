@@ -64,7 +64,7 @@
 												<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 												<Property Name="Volume" Type="Real64">
 													<ValueList>
-														<Value>-15</Value>
+														<Value>-7</Value>
 													</ValueList>
 												</Property>
 											</PropertyList>
@@ -596,7 +596,7 @@
 											<PropertyList>
 												<Property Name="Volume" Type="Real64">
 													<ValueList>
-														<Value>-13</Value>
+														<Value>-6</Value>
 													</ValueList>
 												</Property>
 											</PropertyList>
@@ -610,6 +610,10 @@
 											</ReferenceList>
 											<ChildrenList>
 												<AudioFileSource Name="wind night" ID="{0A70BB6E-DC2F-4A48-8C71-2C3380281151}">
+													<PropertyList>
+														<Property Name="LoopBegin" Type="Real64" Value="0"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+													</PropertyList>
 													<Language>SFX</Language>
 													<AudioFile>TimeSounds\wind night.wav</AudioFile>
 													<MediaIDList>
@@ -1241,29 +1245,14 @@
 									<ChildrenList>
 										<Folder Name="Sonidos ocasionales" ID="{03EE90D0-266E-4058-A04B-0533366586AC}" ShortID="702868501">
 											<ChildrenList>
-												<Sound Name="freesound_community-magical-focus-energy-40083" ID="{6B92E80C-0EC7-4595-8070-8685B581E5AD}" ShortID="149798330">
-													<ReferenceList>
-														<Reference Name="Conversion">
-															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
-														</Reference>
-														<Reference Name="OutputBus">
-															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
-														</Reference>
-													</ReferenceList>
-													<ChildrenList>
-														<AudioFileSource Name="freesound_community-magical-focus-energy-40083" ID="{5F9967DB-CC60-48A6-9B5A-0F88624EC969}">
-															<Language>SFX</Language>
-															<AudioFile>Sonidos TP sonido\Day\Magia\Sonidos ocasionales\freesound_community-magical-focus-energy-40083.wav</AudioFile>
-															<MediaIDList>
-																<MediaID ID="896951227"/>
-															</MediaIDList>
-														</AudioFileSource>
-													</ChildrenList>
-													<ActiveSourceList>
-														<ActiveSource Name="freesound_community-magical-focus-energy-40083" ID="{5F9967DB-CC60-48A6-9B5A-0F88624EC969}" Platform="Linked"/>
-													</ActiveSourceList>
-												</Sound>
 												<Sound Name="Magic_Spells_Sound_Effects_-_A_random_pick_of_the_new_pack_I_am_working_on" ID="{B8A543A4-D035-47FE-968F-54A9B8C232A5}" ShortID="567004711">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64">
+															<ValueList>
+																<Value>-22</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
@@ -1274,6 +1263,11 @@
 													</ReferenceList>
 													<ChildrenList>
 														<AudioFileSource Name="Magic_Spells_Sound_Effects_-_A_random_pick_of_the_new_pack_I_am_working_on" ID="{C466E7C8-647B-48E3-A3B4-F05FFD3A7F44}">
+															<PropertyList>
+																<Property Name="LoopBegin" Type="Real64" Value="0"/>
+																<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+																<Property Name="TrimEnd" Type="Real64" Value="8.20566300527238"/>
+															</PropertyList>
 															<Language>SFX</Language>
 															<AudioFile>Sonidos TP sonido\Day\Magia\Sonidos ocasionales\Magic_Spells_Sound_Effects_-_A_random_pick_of_the_new_pack_I_am_working_on.wav</AudioFile>
 															<MediaIDList>
@@ -1283,28 +1277,6 @@
 													</ChildrenList>
 													<ActiveSourceList>
 														<ActiveSource Name="Magic_Spells_Sound_Effects_-_A_random_pick_of_the_new_pack_I_am_working_on" ID="{C466E7C8-647B-48E3-A3B4-F05FFD3A7F44}" Platform="Linked"/>
-													</ActiveSourceList>
-												</Sound>
-												<Sound Name="samuelfjohanns-creepy-ambient-7539" ID="{A8AED9F6-A330-4C9B-97B2-2DB46AF3593F}" ShortID="165094935">
-													<ReferenceList>
-														<Reference Name="Conversion">
-															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
-														</Reference>
-														<Reference Name="OutputBus">
-															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
-														</Reference>
-													</ReferenceList>
-													<ChildrenList>
-														<AudioFileSource Name="samuelfjohanns-creepy-ambient-7539" ID="{E16CEC6D-131F-4410-A55E-CC0F0683B68D}">
-															<Language>SFX</Language>
-															<AudioFile>Sonidos TP sonido\Day\Magia\Sonidos ocasionales\samuelfjohanns-creepy-ambient-7539.wav</AudioFile>
-															<MediaIDList>
-																<MediaID ID="186487830"/>
-															</MediaIDList>
-														</AudioFileSource>
-													</ChildrenList>
-													<ActiveSourceList>
-														<ActiveSource Name="samuelfjohanns-creepy-ambient-7539" ID="{E16CEC6D-131F-4410-A55E-CC0F0683B68D}" Platform="Linked"/>
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="universfield-magic-twinkle-244951" ID="{1F63FDB0-3AFA-4CEA-879C-6A15EA99869B}" ShortID="1066229999">
@@ -1329,11 +1301,52 @@
 														<ActiveSource Name="universfield-magic-twinkle-244951" ID="{B1E994AF-301C-4041-81E3-2095AF4887EB}" Platform="Linked"/>
 													</ActiveSourceList>
 												</Sound>
+												<Sound Name="Magic_Spells_Sound_Effects_-_A_random_pick_of_the_new_pack_I_am_working_on_01" ID="{4AE606DA-14D9-445D-B425-3F5EC49A4660}" ShortID="1000097377">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64">
+															<ValueList>
+																<Value>-22</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="Magic_Spells_Sound_Effects_-_A_random_pick_of_the_new_pack_I_am_working_on" ID="{C9501F3F-DCF3-4C3C-8B49-5DC6A4DC95CA}">
+															<PropertyList>
+																<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+																<Property Name="TrimBegin" Type="Real64" Value="77.6819322171538"/>
+																<Property Name="TrimEnd" Type="Real64" Value="81.1448897188049"/>
+															</PropertyList>
+															<Language>SFX</Language>
+															<AudioFile>Sonidos TP sonido\Day\Magia\Sonidos ocasionales\Magic_Spells_Sound_Effects_-_A_random_pick_of_the_new_pack_I_am_working_on.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="435972448"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="Magic_Spells_Sound_Effects_-_A_random_pick_of_the_new_pack_I_am_working_on" ID="{C9501F3F-DCF3-4C3C-8B49-5DC6A4DC95CA}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
 											</ChildrenList>
 										</Folder>
 										<Folder Name="Tintineos o campanas" ID="{7CC47AE7-7302-43E7-BBEB-FB278866A853}" ShortID="308402778">
 											<ChildrenList>
-												<Sound Name="353501__inspectorj__ambience-wind-chimes-a" ID="{465B705D-F6D7-40F2-9E69-E77F937E3368}" ShortID="817681311">
+												<Sound Name="353501__inspectorj__ambience-wind-chimes-a_01" ID="{E07233C3-5028-4B78-9713-7C241D69FD69}" ShortID="142062720">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64">
+															<ValueList>
+																<Value>-17</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
@@ -1343,19 +1356,31 @@
 														</Reference>
 													</ReferenceList>
 													<ChildrenList>
-														<AudioFileSource Name="353501__inspectorj__ambience-wind-chimes-a" ID="{81C93097-2EF2-47E5-919B-5BA162AAE974}">
+														<AudioFileSource Name="353501__inspectorj__ambience-wind-chimes-a" ID="{5EB03566-80C5-4798-9D6A-44520CEA475E}">
+															<PropertyList>
+																<Property Name="FadeOutDuration" Type="Real64" Value="2.9697048953584"/>
+																<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+																<Property Name="TrimEnd" Type="Real64" Value="7.58369780674722"/>
+															</PropertyList>
 															<Language>SFX</Language>
 															<AudioFile>Sonidos TP sonido\Day\Magia\Tintineos o campanas\353501__inspectorj__ambience-wind-chimes-a.wav</AudioFile>
 															<MediaIDList>
-																<MediaID ID="512392378"/>
+																<MediaID ID="541293447"/>
 															</MediaIDList>
 														</AudioFileSource>
 													</ChildrenList>
 													<ActiveSourceList>
-														<ActiveSource Name="353501__inspectorj__ambience-wind-chimes-a" ID="{81C93097-2EF2-47E5-919B-5BA162AAE974}" Platform="Linked"/>
+														<ActiveSource Name="353501__inspectorj__ambience-wind-chimes-a" ID="{5EB03566-80C5-4798-9D6A-44520CEA475E}" Platform="Linked"/>
 													</ActiveSourceList>
 												</Sound>
-												<Sound Name="54_Mysterious_Ringing_DELTARUNE_Chapter_34_Soundtrack_-_Toby_Fox" ID="{0A5332CF-5F60-48C6-979A-337D71458BAE}" ShortID="33915142">
+												<Sound Name="353501__inspectorj__ambience-wind-chimes-a_02" ID="{11FD3F6D-6488-4788-B76B-507136032A77}" ShortID="314426368">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64">
+															<ValueList>
+																<Value>-17</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
@@ -1365,19 +1390,33 @@
 														</Reference>
 													</ReferenceList>
 													<ChildrenList>
-														<AudioFileSource Name="54_Mysterious_Ringing_DELTARUNE_Chapter_34_Soundtrack_-_Toby_Fox" ID="{20F4BE81-7FC6-4CA7-B89F-9430ED29E29E}">
+														<AudioFileSource Name="353501__inspectorj__ambience-wind-chimes-a" ID="{287582C4-ADED-463C-A7D3-055147CE55FF}">
+															<PropertyList>
+																<Property Name="FadeInDuration" Type="Real64" Value="2.67565725763064"/>
+																<Property Name="FadeOutDuration" Type="Real64" Value="2.9697048953584"/>
+																<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+																<Property Name="TrimBegin" Type="Real64" Value="32.1078870915677"/>
+																<Property Name="TrimEnd" Type="Real64" Value="42.5875446839544"/>
+															</PropertyList>
 															<Language>SFX</Language>
-															<AudioFile>Sonidos TP sonido\Day\Magia\Tintineos o campanas\54_Mysterious_Ringing_DELTARUNE_Chapter_34_Soundtrack_-_Toby_Fox.wav</AudioFile>
+															<AudioFile>Sonidos TP sonido\Day\Magia\Tintineos o campanas\353501__inspectorj__ambience-wind-chimes-a.wav</AudioFile>
 															<MediaIDList>
-																<MediaID ID="819906927"/>
+																<MediaID ID="546930113"/>
 															</MediaIDList>
 														</AudioFileSource>
 													</ChildrenList>
 													<ActiveSourceList>
-														<ActiveSource Name="54_Mysterious_Ringing_DELTARUNE_Chapter_34_Soundtrack_-_Toby_Fox" ID="{20F4BE81-7FC6-4CA7-B89F-9430ED29E29E}" Platform="Linked"/>
+														<ActiveSource Name="353501__inspectorj__ambience-wind-chimes-a" ID="{287582C4-ADED-463C-A7D3-055147CE55FF}" Platform="Linked"/>
 													</ActiveSourceList>
 												</Sound>
-												<Sound Name="Church_Bell_-_Sound_Effect" ID="{32DB6D71-5AFF-4C7E-BDA1-0FAFA82E7B1B}" ShortID="693617755">
+												<Sound Name="353501__inspectorj__ambience-wind-chimes-a_03" ID="{ACA5E82A-6E29-4CA3-A938-6EF171134745}" ShortID="746661776">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64">
+															<ValueList>
+																<Value>-17</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
@@ -1387,16 +1426,22 @@
 														</Reference>
 													</ReferenceList>
 													<ChildrenList>
-														<AudioFileSource Name="Church_Bell_-_Sound_Effect" ID="{8BA90FD2-F2C2-41AE-8A24-BABF615C1DF4}">
+														<AudioFileSource Name="353501__inspectorj__ambience-wind-chimes-a" ID="{27B6635D-A838-4019-9DCF-11052A1CC24B}">
+															<PropertyList>
+																<Property Name="FadeInDuration" Type="Real64" Value="2.00674294322297"/>
+																<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+																<Property Name="TrimBegin" Type="Real64" Value="82.9453749865499"/>
+																<Property Name="TrimEnd" Type="Real64" Value="96.3236612747031"/>
+															</PropertyList>
 															<Language>SFX</Language>
-															<AudioFile>Sonidos TP sonido\Day\Magia\Tintineos o campanas\Church_Bell_-_Sound_Effect.wav</AudioFile>
+															<AudioFile>Sonidos TP sonido\Day\Magia\Tintineos o campanas\353501__inspectorj__ambience-wind-chimes-a.wav</AudioFile>
 															<MediaIDList>
-																<MediaID ID="396187169"/>
+																<MediaID ID="1059575206"/>
 															</MediaIDList>
 														</AudioFileSource>
 													</ChildrenList>
 													<ActiveSourceList>
-														<ActiveSource Name="Church_Bell_-_Sound_Effect" ID="{8BA90FD2-F2C2-41AE-8A24-BABF615C1DF4}" Platform="Linked"/>
+														<ActiveSource Name="353501__inspectorj__ambience-wind-chimes-a" ID="{27B6635D-A838-4019-9DCF-11052A1CC24B}" Platform="Linked"/>
 													</ActiveSourceList>
 												</Sound>
 											</ChildrenList>
@@ -1405,28 +1450,834 @@
 								</Folder>
 							</ChildrenList>
 						</Folder>
-						<Sound Name="673553__deadrobotmusic__crow-sfx-8" ID="{78C6B2F6-6E64-45A0-BF5A-A2195DCDADF2}" ShortID="892415862">
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
-								</Reference>
-							</ReferenceList>
+						<Folder Name="Afternoon" ID="{8D615285-57FE-405F-9881-5231B526247B}" ShortID="456283736">
 							<ChildrenList>
-								<AudioFileSource Name="673553__deadrobotmusic__crow-sfx-8" ID="{50B6D105-B33F-4001-8396-B1A826B74A27}">
-									<Language>SFX</Language>
-									<AudioFile>Sonidos TP sonido\673553__deadrobotmusic__crow-sfx-8.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="1054385098"/>
-									</MediaIDList>
-								</AudioFileSource>
+								<Folder Name="Cricket" ID="{9FC55A62-C7E1-4752-BB52-E93B90F9DCE7}" ShortID="135135423">
+									<ChildrenList>
+										<Sound Name="755751__profquad__cricket" ID="{C53780EB-FC8E-4C29-BC46-7E029DC1BEF2}" ShortID="212636039">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="755751__profquad__cricket" ID="{E5AD7C06-93C5-49C8-B00C-465DDA7AF21C}">
+													<Language>SFX</Language>
+													<AudioFile>755751__profquad__cricket.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="901545379"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="755751__profquad__cricket" ID="{E5AD7C06-93C5-49C8-B00C-465DDA7AF21C}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="Cricket_Noise_Sound_Effects_01" ID="{ECD96625-8EE1-4DB2-9CA3-D457FAA8047B}" ShortID="404810922">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="Cricket_Noise_Sound_Effects" ID="{D3D4A1D0-FB11-4ED4-9184-2BEA6A5F5113}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="0.148618830056399"/>
+														<Property Name="TrimEnd" Type="Real64" Value="0.829738235690267"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>Cricket_Noise_Sound_Effects.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="179106115"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="Cricket_Noise_Sound_Effects" ID="{D3D4A1D0-FB11-4ED4-9184-2BEA6A5F5113}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="Cricket_Noise_Sound_Effects_02" ID="{E5643869-3A79-4656-8DBA-7AF9E7432278}" ShortID="589520389">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="Cricket_Noise_Sound_Effects" ID="{D9872422-34E0-4C24-8C15-65449039855E}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="1.75710114552213"/>
+														<Property Name="TrimEnd" Type="Real64" Value="2.26890662321224"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>Cricket_Noise_Sound_Effects.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="600194491"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="Cricket_Noise_Sound_Effects" ID="{D9872422-34E0-4C24-8C15-65449039855E}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="Cricket_Noise_Sound_Effects_03" ID="{EFE2C31F-5525-4643-8968-5269EBB857AA}" ShortID="576940420">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="Cricket_Noise_Sound_Effects" ID="{487C89B3-84CE-41E0-B706-F2688DBA8200}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="9.37622790299138"/>
+														<Property Name="TrimEnd" Type="Real64" Value="9.88416968682267"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>Cricket_Noise_Sound_Effects.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="566656679"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="Cricket_Noise_Sound_Effects" ID="{487C89B3-84CE-41E0-B706-F2688DBA8200}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="Cricket_Sound_Effect_01" ID="{056CA347-E212-4B02-AF98-1BE6622B8E0B}" ShortID="1039236097">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="Cricket_Sound_Effect" ID="{2819ACDF-6897-40C9-A78A-F49365505326}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="0.261523321680739"/>
+														<Property Name="TrimEnd" Type="Real64" Value="1.19257249336522"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>Cricket_Sound_Effect.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="24788184"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="Cricket_Sound_Effect" ID="{2819ACDF-6897-40C9-A78A-F49365505326}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="Cricket_Sound_Effect_02" ID="{B565FFB0-BD1B-42ED-BA2E-CA4451A66D6D}" ShortID="501723068">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="Cricket_Sound_Effect" ID="{3010C035-D939-4170-B494-8DFE25DF903D}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="4.97697157320174"/>
+														<Property Name="TrimEnd" Type="Real64" Value="5.50076949876805"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>Cricket_Sound_Effect.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="465233098"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="Cricket_Sound_Effect" ID="{3010C035-D939-4170-B494-8DFE25DF903D}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="Cricket_Sound_Effect_03" ID="{6A2C906D-E8DF-4F2C-9563-8D76B1B871C3}" ShortID="535182457">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="Cricket_Sound_Effect" ID="{4E164E1D-8965-4481-A01C-DE73AF1ABB34}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="12.1764287348889"/>
+														<Property Name="TrimEnd" Type="Real64" Value="12.9892706724988"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>Cricket_Sound_Effect.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="112933852"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="Cricket_Sound_Effect" ID="{4E164E1D-8965-4481-A01C-DE73AF1ABB34}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</Folder>
+								<Folder Name="Base" ID="{A1F4C639-0C46-48BA-BD6F-C1689AFB28A5}" ShortID="356323506">
+									<ChildrenList>
+										<Sound Name="leaves and wind" ID="{90189F1E-5528-4822-A6C9-D27DA8FC1B6F}" ShortID="17593761">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="leaves and wind" ID="{DE94EE40-19ED-4E80-8D51-682042ED5580}">
+													<Language>SFX</Language>
+													<AudioFile>leaves and wind.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="499334046"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="leaves and wind" ID="{DE94EE40-19ED-4E80-8D51-682042ED5580}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="stream tarde" ID="{5B81DA11-91EB-4393-A369-E8B9179E1388}" ShortID="674170538">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="stream tarde" ID="{95586DA8-A730-4AE5-B94C-DC6D3AAE682D}">
+													<Language>SFX</Language>
+													<AudioFile>stream tarde.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="232939701"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="stream tarde" ID="{95586DA8-A730-4AE5-B94C-DC6D3AAE682D}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</Folder>
+								<Folder Name="Bird Flap" ID="{8561DA1D-9A1F-4105-B9B5-A446A3822BDD}" ShortID="765452452">
+									<ChildrenList>
+										<Sound Name="330967__deleted_user_2104797__bird-flap-b-05" ID="{AB194A32-BD1B-40F7-85ED-5EF630848EED}" ShortID="624364612">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="330967__deleted_user_2104797__bird-flap-b-05" ID="{0BE8C798-247F-48A6-A2B1-8E46DBDE2ABD}">
+													<PropertyList>
+														<Property Name="LoopBegin" Type="Real64" Value="0.301994544522554"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="0.301994544522554"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>330967__deleted_user_2104797__bird-flap-b-05.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="573500121"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="330967__deleted_user_2104797__bird-flap-b-05" ID="{0BE8C798-247F-48A6-A2B1-8E46DBDE2ABD}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="BIRD_FLAPPING_WINGS" ID="{44167094-BD38-4BB0-AB6E-DE9875CD97F6}" ShortID="997365486">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="BIRD_FLAPPING_WINGS_SOUND_EFFECT_WINGS_SOUND_BIRDS_SOUND_EFFECT_FREE_SFX" ID="{55C68D01-AC40-4E7A-A051-0FDE09C2D415}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="7.59786438195665"/>
+														<Property Name="TrimEnd" Type="Real64" Value="12.0641765524312"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>BIRD_FLAPPING_WINGS_SOUND_EFFECT_WINGS_SOUND_BIRDS_SOUND_EFFECT_FREE_SFX.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="513584389"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="BIRD_FLAPPING_WINGS_SOUND_EFFECT_WINGS_SOUND_BIRDS_SOUND_EFFECT_FREE_SFX" ID="{55C68D01-AC40-4E7A-A051-0FDE09C2D415}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</Folder>
+								<Folder Name="SonidosOcasionales" ID="{07F9E4B5-DFE5-4F09-8D5F-3F598FF8F20A}" ShortID="843474465">
+									<ChildrenList>
+										<Sound Name="samuelfjohanns-creepy-ambient-7539" ID="{A8AED9F6-A330-4C9B-97B2-2DB46AF3593F}" ShortID="165094935">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="samuelfjohanns-creepy-ambient-7539" ID="{E16CEC6D-131F-4410-A55E-CC0F0683B68D}">
+													<Language>SFX</Language>
+													<AudioFile>Sonidos TP sonido\Day\Magia\Sonidos ocasionales\samuelfjohanns-creepy-ambient-7539.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="186487830"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="samuelfjohanns-creepy-ambient-7539" ID="{E16CEC6D-131F-4410-A55E-CC0F0683B68D}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="freesound_community-magical-focus-energy-40083" ID="{8B8FBB39-F4CB-46E3-8F9D-4F49B2FA9FBD}" ShortID="841567594">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="freesound_community-magical-focus-energy-40083" ID="{F23D2519-8AE3-4CA8-B099-4F8BB722184E}">
+													<Language>SFX</Language>
+													<AudioFile>Sonidos TP sonido\Day\Magia\Sonidos ocasionales\freesound_community-magical-focus-energy-40083.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="896951227"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="freesound_community-magical-focus-energy-40083" ID="{F23D2519-8AE3-4CA8-B099-4F8BB722184E}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</Folder>
+								<Folder Name="Campana" ID="{9932E6E8-5CD8-41FB-ABE0-DE0112B53654}" ShortID="97971946">
+									<ChildrenList>
+										<Sound Name="54_Mysterious_Ringing_DELTARUNE_Chapter_34_Soundtrack_-_Toby_Fox_01" ID="{6E1BC9AD-2142-4122-9519-F4CC040A9A1B}" ShortID="578615172">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="54_Mysterious_Ringing_DELTARUNE_Chapter_34_Soundtrack_-_Toby_Fox" ID="{617FF638-CB5F-45ED-BB4E-498668EDC63A}">
+													<PropertyList>
+														<Property Name="LoopBegin" Type="Real64" Value="0"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimEnd" Type="Real64" Value="5.14755711775045"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>Sonidos TP sonido\Day\Magia\Tintineos o campanas\54_Mysterious_Ringing_DELTARUNE_Chapter_34_Soundtrack_-_Toby_Fox.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="724879253"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="54_Mysterious_Ringing_DELTARUNE_Chapter_34_Soundtrack_-_Toby_Fox" ID="{617FF638-CB5F-45ED-BB4E-498668EDC63A}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="54_Mysterious_Ringing_DELTARUNE_Chapter_34_Soundtrack_-_Toby_Fox_02" ID="{630A730C-D00E-405A-9901-43A10523E7B9}" ShortID="742775207">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="54_Mysterious_Ringing_DELTARUNE_Chapter_34_Soundtrack_-_Toby_Fox" ID="{56820CF3-EAC2-49A3-8900-26CCBD14B13D}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="5.19311072056238"/>
+														<Property Name="TrimEnd" Type="Real64" Value="10.6595430579965"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>Sonidos TP sonido\Day\Magia\Tintineos o campanas\54_Mysterious_Ringing_DELTARUNE_Chapter_34_Soundtrack_-_Toby_Fox.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="751488914"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="54_Mysterious_Ringing_DELTARUNE_Chapter_34_Soundtrack_-_Toby_Fox" ID="{56820CF3-EAC2-49A3-8900-26CCBD14B13D}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="54_Mysterious_Ringing_DELTARUNE_Chapter_34_Soundtrack_-_Toby_Fox_03" ID="{BAB99946-8EA5-489D-A41E-A1742C616E43}" ShortID="34751689">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="54_Mysterious_Ringing_DELTARUNE_Chapter_34_Soundtrack_-_Toby_Fox" ID="{C0A761B4-1900-446E-BD19-AEAA1043D632}">
+													<PropertyList>
+														<Property Name="FadeOutDuration" Type="Real64" Value="0.409982425307557"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="10.7962038664323"/>
+														<Property Name="TrimEnd" Type="Real64" Value="16.4904042179262"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>Sonidos TP sonido\Day\Magia\Tintineos o campanas\54_Mysterious_Ringing_DELTARUNE_Chapter_34_Soundtrack_-_Toby_Fox.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="280356854"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="54_Mysterious_Ringing_DELTARUNE_Chapter_34_Soundtrack_-_Toby_Fox" ID="{C0A761B4-1900-446E-BD19-AEAA1043D632}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="54_Mysterious_Ringing_DELTARUNE_Chapter_34_Soundtrack_-_Toby_Fox_04" ID="{755F0F01-254C-4EAC-9D9B-8084A9B66E41}" ShortID="390923148">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="54_Mysterious_Ringing_DELTARUNE_Chapter_34_Soundtrack_-_Toby_Fox" ID="{FC544C14-E962-4D31-9ABE-D612F8A32DFA}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="16.3081898066784"/>
+														<Property Name="TrimEnd" Type="Real64" Value="21.5468541300527"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>Sonidos TP sonido\Day\Magia\Tintineos o campanas\54_Mysterious_Ringing_DELTARUNE_Chapter_34_Soundtrack_-_Toby_Fox.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="503668272"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="54_Mysterious_Ringing_DELTARUNE_Chapter_34_Soundtrack_-_Toby_Fox" ID="{FC544C14-E962-4D31-9ABE-D612F8A32DFA}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</Folder>
 							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="673553__deadrobotmusic__crow-sfx-8" ID="{50B6D105-B33F-4001-8396-B1A826B74A27}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
+						</Folder>
+						<Folder Name="Night" ID="{01FD351D-0A27-4A36-A7C8-D93437375B2E}" ShortID="867387647">
+							<ChildrenList>
+								<Folder Name="Base" ID="{C275F05D-497D-4E8F-80F9-F49764B10CDB}" ShortID="653949995">
+									<ChildrenList>
+										<Sound Name="wind day" ID="{6B0575C3-A4F0-4778-BBEB-9D14D9833753}" ShortID="985491726">
+											<PropertyList>
+												<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+												<Property Name="Volume" Type="Real64">
+													<ValueList>
+														<Value>-7</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="wind day" ID="{DC6F65AA-5BBC-469E-8684-F358480A4692}">
+													<PropertyList>
+														<Property Name="CrossfadeDuration" Type="Real64" Value="29909.452"/>
+														<Property Name="FadeInDuration" Type="Real64" Value="1.07258540493624"/>
+														<Property Name="FadeOutDuration" Type="Real64" Value="2.02599465376845"/>
+														<Property Name="LoopBegin" Type="Real64" Value="21.2133557865167"/>
+														<Property Name="LoopEnd" Type="Real64" Value="86.9985939559393"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimEnd" Type="Real64" Value="106.781835869208"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>wind day.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="648137715"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="wind day" ID="{DC6F65AA-5BBC-469E-8684-F358480A4692}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="stream noche" ID="{3A62D63A-CD12-4575-80AA-3CDBBAC76B04}" ShortID="1069131758">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="stream noche" ID="{A488D960-460C-4180-B049-8DA0C167892A}">
+													<Language>SFX</Language>
+													<AudioFile>stream noche.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="229018140"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="stream noche" ID="{A488D960-460C-4180-B049-8DA0C167892A}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</Folder>
+								<Folder Name="Fauna" ID="{FE37E1BE-8BDF-4E13-B9AF-0B3183DE36F2}" ShortID="601191149">
+									<ChildrenList>
+										<Sound Name="owl hoot" ID="{2AFC31F7-F85F-4EEF-9655-8402C8CC5E6A}" ShortID="716911304">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="owl hoot" ID="{4C0328CF-63E8-4009-880C-BE3F27FFA1BF}">
+													<Language>SFX</Language>
+													<AudioFile>TimeSounds\owl hoot.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="68167276"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="owl hoot" ID="{4C0328CF-63E8-4009-880C-BE3F27FFA1BF}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="wolf howl" ID="{4F252536-90CE-489E-8735-2CBEEA000B7D}" ShortID="765138835">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="wolf howl" ID="{3DCFD400-76B7-48AD-AF6B-A1DCE1349D0C}">
+													<Language>SFX</Language>
+													<AudioFile>TimeSounds\wolf howl.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="405238113"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="wolf howl" ID="{3DCFD400-76B7-48AD-AF6B-A1DCE1349D0C}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="673553__deadrobotmusic__crow-sfx-8" ID="{78C6B2F6-6E64-45A0-BF5A-A2195DCDADF2}" ShortID="892415862">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="673553__deadrobotmusic__crow-sfx-8" ID="{50B6D105-B33F-4001-8396-B1A826B74A27}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="0.1235312777718"/>
+														<Property Name="TrimEnd" Type="Real64" Value="0.433524861614241"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>Sonidos TP sonido\673553__deadrobotmusic__crow-sfx-8.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="1054385098"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="673553__deadrobotmusic__crow-sfx-8" ID="{50B6D105-B33F-4001-8396-B1A826B74A27}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</Folder>
+								<Folder Name="Monster" ID="{C2411697-58CC-4A1F-BFBA-D30E3C87397F}" ShortID="535215823">
+									<ChildrenList>
+										<Sound Name="95588__elidirkx98__monster-sounds-1" ID="{9D6A8B67-E5DE-4EF3-A8F1-67FAB490487F}" ShortID="67245020">
+											<PropertyList>
+												<Property Name="Volume" Type="Real64">
+													<ValueList>
+														<Value>-6</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="95588__elidirkx98__monster-sounds-1" ID="{4BFA47D2-46B3-421F-8456-DADAA9FE9B26}">
+													<Language>SFX</Language>
+													<AudioFile>95588__elidirkx98__monster-sounds-1.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="319728508"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="95588__elidirkx98__monster-sounds-1" ID="{4BFA47D2-46B3-421F-8456-DADAA9FE9B26}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="Minos_sounds" ID="{E8E31D5E-5AAF-4E9E-B250-F02FE9B2991A}" ShortID="300980954">
+											<PropertyList>
+												<Property Name="Volume" Type="Real64">
+													<ValueList>
+														<Value>-12</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="Minos_sounds" ID="{97871D3D-04BF-42AF-87D8-D2DBA24F5AF9}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="47.4816693195855"/>
+														<Property Name="TrimEnd" Type="Real64" Value="50.5446234311364"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>Minos_sounds.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="846453977"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="Minos_sounds" ID="{97871D3D-04BF-42AF-87D8-D2DBA24F5AF9}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="Wendigo_Sounds" ID="{22463254-E5C8-4E10-8E3D-1649A41D4BF4}" ShortID="728901378">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="Wendigo_Sounds" ID="{94835B7B-2619-4BEA-9F6A-2FC8EC34B9AA}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="1.18441604409847"/>
+														<Property Name="TrimEnd" Type="Real64" Value="7.27842425911619"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>Wendigo_Sounds.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="633105730"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="Wendigo_Sounds" ID="{94835B7B-2619-4BEA-9F6A-2FC8EC34B9AA}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="Minos_sound2" ID="{6DD777B0-DCB5-4FA0-B191-264E4B0164B7}" ShortID="741288007">
+											<PropertyList>
+												<Property Name="Volume" Type="Real64">
+													<ValueList>
+														<Value>-12</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="Minos_sounds" ID="{34BABD5D-BAEF-412E-9BBE-8D7D01E5EAB3}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="34.4677010123629"/>
+														<Property Name="TrimEnd" Type="Real64" Value="38.5388343585236"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>Minos_sounds.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="934508381"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="Minos_sounds" ID="{34BABD5D-BAEF-412E-9BBE-8D7D01E5EAB3}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="Wendigo_Sounds_01" ID="{21F5862E-88C7-4143-985E-88BD89A0EE7A}" ShortID="890214132">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="Wendigo_Sounds" ID="{3ED5B7F1-062F-4B02-8D5E-2673A1AC69E4}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="28.5778210309174"/>
+														<Property Name="TrimEnd" Type="Real64" Value="33.9001840350389"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>Wendigo_Sounds.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="838344586"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="Wendigo_Sounds" ID="{3ED5B7F1-062F-4B02-8D5E-2673A1AC69E4}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</Folder>
+								<Folder Name="AmbienceSounds" ID="{A99B390F-DF76-4658-A373-F3C6CEC7FBB7}" ShortID="622185895">
+									<ChildrenList>
+										<Sound Name="Minecraft_-_Cave_6_-_Gaming_Sound_Effect_Minecraft_HD_Sound_Effects" ID="{D2DD78EF-11A1-4EB3-820B-93A6751A1B86}" ShortID="746370490">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="Minecraft_-_Cave_6_-_Gaming_Sound_Effect_Minecraft_HD_Sound_Effects" ID="{AA96872C-417E-46D4-8408-D04D98AA885D}">
+													<Language>SFX</Language>
+													<AudioFile>Minecraft_-_Cave_6_-_Gaming_Sound_Effect_Minecraft_HD_Sound_Effects.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="65510816"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="Minecraft_-_Cave_6_-_Gaming_Sound_Effect_Minecraft_HD_Sound_Effects" ID="{AA96872C-417E-46D4-8408-D04D98AA885D}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="Minecraft_-_Cave_13_-_Gaming_Sound_Effect_Minecraft_HD_Sound_Effects" ID="{3CAC41F1-099A-4A6A-A071-EA4367EB96A0}" ShortID="523357097">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="Minecraft_-_Cave_13_-_Gaming_Sound_Effect_Minecraft_HD_Sound_Effects" ID="{43D2A345-0544-472F-9D77-2B515AB3C0FD}">
+													<Language>SFX</Language>
+													<AudioFile>Minecraft_-_Cave_13_-_Gaming_Sound_Effect_Minecraft_HD_Sound_Effects.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="941785542"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="Minecraft_-_Cave_13_-_Gaming_Sound_Effect_Minecraft_HD_Sound_Effects" ID="{43D2A345-0544-472F-9D77-2B515AB3C0FD}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="Minecraft_-_Cave_15_-_Gaming_Sound_Effect_Minecraft_HD_Sound_Effects" ID="{2ED2950E-1A09-4125-98AC-4E50E96EA4D6}" ShortID="454666563">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="Minecraft_-_Cave_15_-_Gaming_Sound_Effect_Minecraft_HD_Sound_Effects" ID="{4E1D9159-8B32-45CA-8063-953484898536}">
+													<Language>SFX</Language>
+													<AudioFile>Minecraft_-_Cave_15_-_Gaming_Sound_Effect_Minecraft_HD_Sound_Effects.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="153925153"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="Minecraft_-_Cave_15_-_Gaming_Sound_Effect_Minecraft_HD_Sound_Effects" ID="{4E1D9159-8B32-45CA-8063-953484898536}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</Folder>
+							</ChildrenList>
+						</Folder>
 					</ChildrenList>
 				</Folder>
 			</ChildrenList>
