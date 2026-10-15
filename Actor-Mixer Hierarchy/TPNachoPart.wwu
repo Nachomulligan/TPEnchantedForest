@@ -493,6 +493,66 @@
 									</ActiveSourceList>
 								</Sound>
 							</ChildrenList>
+							<StateInfo>
+								<StatePropertyList>
+									<Property Name="Highpass"/>
+									<Property Name="Lowpass"/>
+									<Property Name="Pitch"/>
+									<Property Name="UserAuxSendVolume0"/>
+									<Property Name="Volume"/>
+								</StatePropertyList>
+								<StateGroupList>
+									<StateGroupInfo>
+										<StateGroupRef Name="StateSet" ID="{A22C691C-67A9-43AA-9EB0-2A440E678764}"/>
+									</StateGroupInfo>
+								</StateGroupList>
+								<CustomStateList>
+									<CustomState>
+										<StateRef Name="Hut" ID="{4EFE526E-7D76-4135-BC04-C22DC500AE76}"/>
+										<CustomState Name="" ID="{39CE1FF2-AAF6-4E01-AE45-89CCA1EB2E71}" ShortID="517524000">
+											<PropertyList>
+												<Property Name="UserAuxSendVolume0" Type="Real64" Value="10"/>
+											</PropertyList>
+										</CustomState>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Cave" ID="{EB98746E-07CF-43CD-B3EE-7D36F77279FF}"/>
+										<CustomState Name="" ID="{A355603C-0CF1-4F47-9CF5-E901B8BE9076}" ShortID="491757481">
+											<PropertyList>
+												<Property Name="UserAuxSendVolume0" Type="Real64" Value="14"/>
+											</PropertyList>
+										</CustomState>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="SwampForest" ID="{46693CF9-9D16-4824-8BD4-17B694560B72}"/>
+										<CustomState Name="" ID="{21B16303-E92B-40BE-A993-12E080711DAF}" ShortID="304600345">
+											<PropertyList>
+												<Property Name="UserAuxSendVolume0" Type="Real64" Value="1"/>
+											</PropertyList>
+										</CustomState>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="None" ID="{FD9E8F4E-894E-4B0E-921D-C4266997C2DA}"/>
+										<CustomState Name="" ID="{3C333E1E-AE9C-48F4-99BB-6FC54D10714D}" ShortID="904333214"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="SnowForest" ID="{90FEEDB4-338A-4C9A-931E-C1181EC6F30D}"/>
+										<CustomState Name="" ID="{23D51828-3BAC-4800-91DD-CBE7B83C33D9}" ShortID="383824132">
+											<PropertyList>
+												<Property Name="UserAuxSendVolume0" Type="Real64" Value="3"/>
+											</PropertyList>
+										</CustomState>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Forest" ID="{82E67A56-8BB5-4D5C-B784-05EFE024DD4D}"/>
+										<CustomState Name="" ID="{72D82106-9C80-415C-9E67-E3977D6CBFB5}" ShortID="747226320">
+											<PropertyList>
+												<Property Name="UserAuxSendVolume0" Type="Real64" Value="4"/>
+											</PropertyList>
+										</CustomState>
+									</CustomState>
+								</CustomStateList>
+							</StateInfo>
 						</RandomSequenceContainer>
 						<RandomSequenceContainer Name="WaterRandom" ID="{6819B057-D7AA-4584-9A66-BCF53F42F50B}" ShortID="284155267">
 							<ReferenceList>
@@ -593,6 +653,62 @@
 									</ActiveSourceList>
 								</Sound>
 							</ChildrenList>
+							<StateInfo>
+								<StatePropertyList>
+									<Property Name="Highpass"/>
+									<Property Name="Lowpass"/>
+									<Property Name="Pitch"/>
+									<Property Name="UserAuxSendVolume0"/>
+									<Property Name="Volume"/>
+								</StatePropertyList>
+								<StateGroupList>
+									<StateGroupInfo>
+										<StateGroupRef Name="StateSet" ID="{A22C691C-67A9-43AA-9EB0-2A440E678764}"/>
+									</StateGroupInfo>
+								</StateGroupList>
+								<CustomStateList>
+									<CustomState>
+										<StateRef Name="Hut" ID="{4EFE526E-7D76-4135-BC04-C22DC500AE76}"/>
+										<CustomState Name="" ID="{4F549775-0F2E-4145-9C45-CD8C7E4D7208}" ShortID="716033782">
+											<PropertyList>
+												<Property Name="UserAuxSendVolume0" Type="Real64" Value="20"/>
+											</PropertyList>
+										</CustomState>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Cave" ID="{EB98746E-07CF-43CD-B3EE-7D36F77279FF}"/>
+										<CustomState Name="" ID="{96519889-37A8-4DEC-BB3E-5C5E11FB0A24}" ShortID="294856706">
+											<PropertyList>
+												<Property Name="UserAuxSendVolume0" Type="Real64" Value="38"/>
+											</PropertyList>
+										</CustomState>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="SwampForest" ID="{46693CF9-9D16-4824-8BD4-17B694560B72}"/>
+										<CustomState Name="" ID="{D4B31E19-4820-43C7-9BB5-9DCB38610FEC}" ShortID="720579140"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="None" ID="{FD9E8F4E-894E-4B0E-921D-C4266997C2DA}"/>
+										<CustomState Name="" ID="{486002C2-ACBD-4356-BCF2-5F8B9AFEBF6F}" ShortID="175063544"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="SnowForest" ID="{90FEEDB4-338A-4C9A-931E-C1181EC6F30D}"/>
+										<CustomState Name="" ID="{501A6A6E-F78C-4AB8-9DC9-88A23B33CFC9}" ShortID="631600027">
+											<PropertyList>
+												<Property Name="UserAuxSendVolume0" Type="Real64" Value="3"/>
+											</PropertyList>
+										</CustomState>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Forest" ID="{82E67A56-8BB5-4D5C-B784-05EFE024DD4D}"/>
+										<CustomState Name="" ID="{E51BA025-B76D-4ED8-B6F0-95FE24556C69}" ShortID="219346526">
+											<PropertyList>
+												<Property Name="UserAuxSendVolume0" Type="Real64" Value="5"/>
+											</PropertyList>
+										</CustomState>
+									</CustomState>
+								</CustomStateList>
+							</StateInfo>
 						</RandomSequenceContainer>
 					</ChildrenList>
 					<GroupingInfo>

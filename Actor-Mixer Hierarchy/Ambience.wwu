@@ -6,6 +6,23 @@
 				<Folder Name="TimeSounds" ID="{FA80FA98-AF9F-47FC-BB37-82AFB5D7D3EC}" ShortID="848566360">
 					<ChildrenList>
 						<Sound Name="bird flap" ID="{ED2E9B71-424C-481C-8DED-F2330A9A052B}" ShortID="438419121">
+							<PropertyList>
+								<Property Name="OutputBusHighpass" Type="int16">
+									<ValueList>
+										<Value>28</Value>
+									</ValueList>
+								</Property>
+								<Property Name="OutputBusVolume" Type="Real64">
+									<ValueList>
+										<Value>1</Value>
+									</ValueList>
+								</Property>
+								<Property Name="Pitch" Type="int32">
+									<ValueList>
+										<Value>1310</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
@@ -64,7 +81,7 @@
 												<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 												<Property Name="Volume" Type="Real64">
 													<ValueList>
-														<Value>-7</Value>
+														<Value>-25</Value>
 													</ValueList>
 												</Property>
 											</PropertyList>
@@ -101,6 +118,11 @@
 										<Sound Name="birds ambience" ID="{FD31D7AD-F21E-48B2-94A1-13BE49E0226E}" ShortID="1049092036">
 											<PropertyList>
 												<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+												<Property Name="Volume" Type="Real64">
+													<ValueList>
+														<Value>-19</Value>
+													</ValueList>
+												</Property>
 											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Conversion">
@@ -164,7 +186,7 @@
 												<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
 												<Property Name="Volume" Type="Real64">
 													<ValueList>
-														<Value>-10</Value>
+														<Value>-35</Value>
 													</ValueList>
 												</Property>
 											</PropertyList>
@@ -178,6 +200,13 @@
 											</ReferenceList>
 											<ChildrenList>
 												<Sound Name="bird chirp" ID="{4AF4415F-E377-458E-A99C-D032E833E67E}" ShortID="927684458">
+													<PropertyList>
+														<Property Name="InitialDelay" Type="Real64">
+															<ValueList>
+																<Value>3</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
@@ -496,6 +525,13 @@
 											</ReferenceList>
 											<ChildrenList>
 												<Sound Name="owl hoot" ID="{28785CD9-CE25-48BB-9489-2022019E2172}" ShortID="270383841">
+													<PropertyList>
+														<Property Name="InitialDelay" Type="Real64">
+															<ValueList>
+																<Value>2</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
@@ -518,6 +554,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="single cricket" ID="{B145689D-3F15-4B74-A84A-215FC92EA115}" ShortID="139389726">
+													<PropertyList>
+														<Property Name="InitialDelay" Type="Real64">
+															<ValueList>
+																<Value>8</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
@@ -540,6 +583,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="wolf howl" ID="{348E035E-0A16-45BB-BBBF-494316DBC1C9}" ShortID="669325563">
+													<PropertyList>
+														<Property Name="InitialDelay" Type="Real64">
+															<ValueList>
+																<Value>4</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
@@ -565,6 +615,11 @@
 										</RandomSequenceContainer>
 										<Sound Name="crickets" ID="{746801E8-E5D2-43DE-8A83-A97BD69117BD}" ShortID="888009358">
 											<PropertyList>
+												<Property Name="InitialDelay" Type="Real64">
+													<ValueList>
+														<Value>10</Value>
+													</ValueList>
+												</Property>
 												<Property Name="Volume" Type="Real64">
 													<ValueList>
 														<Value>-54</Value>
