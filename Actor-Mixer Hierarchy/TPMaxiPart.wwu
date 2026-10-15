@@ -62,61 +62,57 @@
 									<Property Name="Lowpass"/>
 									<Property Name="MakeUpGain"/>
 									<Property Name="Pitch"/>
-									<Property Name="UserAuxSendHPF0"/>
+									<Property Name="UserAuxSendVolume0"/>
 									<Property Name="Volume"/>
 								</StatePropertyList>
 								<StateGroupList>
 									<StateGroupInfo>
-										<StateGroupRef Name="CavePhases" ID="{A22C691C-67A9-43AA-9EB0-2A440E678764}"/>
+										<StateGroupRef Name="StateSet" ID="{A22C691C-67A9-43AA-9EB0-2A440E678764}"/>
 									</StateGroupInfo>
 								</StateGroupList>
 								<CustomStateList>
 									<CustomState>
-										<StateRef Name="Entrance" ID="{4EFE526E-7D76-4135-BC04-C22DC500AE76}"/>
+										<StateRef Name="Hut" ID="{4EFE526E-7D76-4135-BC04-C22DC500AE76}"/>
 										<CustomState Name="" ID="{F450B469-77C4-42E2-BB0C-7BE65ABA0DB5}" ShortID="581934874">
 											<PropertyList>
-												<Property Name="UserAuxSendHPF0" Type="int16" Value="9"/>
 												<Property Name="Volume" Type="Real64" Value="10"/>
 											</PropertyList>
 										</CustomState>
 									</CustomState>
 									<CustomState>
-										<StateRef Name="Deep" ID="{EB98746E-07CF-43CD-B3EE-7D36F77279FF}"/>
+										<StateRef Name="Cave" ID="{EB98746E-07CF-43CD-B3EE-7D36F77279FF}"/>
 										<CustomState Name="" ID="{034E861A-EFC9-4AF6-8907-E00A23EEE9D1}" ShortID="481964089">
 											<PropertyList>
 												<Property Name="Highpass" Type="int16" Value="12"/>
 												<Property Name="Pitch" Type="int32" Value="-50"/>
-												<Property Name="UserAuxSendHPF0" Type="int16" Value="40"/>
 												<Property Name="Volume" Type="Real64" Value="17"/>
 											</PropertyList>
 										</CustomState>
 									</CustomState>
 									<CustomState>
-										<StateRef Name="None" ID="{FD9E8F4E-894E-4B0E-921D-C4266997C2DA}"/>
-										<CustomState Name="" ID="{CEAC43E9-D103-40AD-BB93-1A010188925D}" ShortID="503896626">
-											<PropertyList>
-												<Property Name="UserAuxSendHPF0" Type="int16" Value="-100"/>
-											</PropertyList>
-										</CustomState>
+										<StateRef Name="SwampForest" ID="{46693CF9-9D16-4824-8BD4-17B694560B72}"/>
+										<CustomState Name="" ID="{1CEDDD5A-05D4-4D89-8BE9-8A7A13BC736B}" ShortID="472746006"/>
 									</CustomState>
 									<CustomState>
-										<StateRef Name="Trap" ID="{90FEEDB4-338A-4C9A-931E-C1181EC6F30D}"/>
+										<StateRef Name="None" ID="{FD9E8F4E-894E-4B0E-921D-C4266997C2DA}"/>
+										<CustomState Name="" ID="{CEAC43E9-D103-40AD-BB93-1A010188925D}" ShortID="503896626"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="SnowForest" ID="{90FEEDB4-338A-4C9A-931E-C1181EC6F30D}"/>
 										<CustomState Name="" ID="{5A152C2B-BAB1-4C7D-8998-C1E90A2A6AAD}" ShortID="180231972">
 											<PropertyList>
 												<Property Name="Highpass" Type="int16" Value="52"/>
 												<Property Name="Pitch" Type="int32" Value="-4800"/>
-												<Property Name="UserAuxSendHPF0" Type="int16" Value="60"/>
 												<Property Name="Volume" Type="Real64" Value="46"/>
 											</PropertyList>
 										</CustomState>
 									</CustomState>
 									<CustomState>
-										<StateRef Name="Outside" ID="{82E67A56-8BB5-4D5C-B784-05EFE024DD4D}"/>
+										<StateRef Name="Forest" ID="{82E67A56-8BB5-4D5C-B784-05EFE024DD4D}"/>
 										<CustomState Name="" ID="{DAD4CA8E-4BD3-4F70-B4A1-2BF3B783502D}" ShortID="888727415">
 											<PropertyList>
 												<Property Name="Highpass" Type="int16" Value="13"/>
 												<Property Name="Pitch" Type="int32" Value="150"/>
-												<Property Name="UserAuxSendHPF0" Type="int16" Value="-100"/>
 												<Property Name="Volume" Type="Real64" Value="-8"/>
 											</PropertyList>
 										</CustomState>
