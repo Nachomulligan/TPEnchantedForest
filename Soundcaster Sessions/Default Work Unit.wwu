@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{42B61B95-222D-4C45-8803-1C79111936A0}" SchemaVersion="119">
 	<SoundcasterSessions>
-		<WorkUnit Name="Default Work Unit" ID="{42B61B95-222D-4C45-8803-1C79111936A0}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{42B61B95-222D-4C45-8803-1C79111936A0}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundcasterSession Name="SoundcasterTp" ID="{F97DD7C8-4868-4E4D-AF07-891E76133D6A}">
+					<ModuleList>
+						<Module>
+							<ObjectRef Name="Play_BLD_Amb_EncForest_Time" ID="{32C443E5-BDCC-4976-BF49-CFC9773CD549}" WorkUnitID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}"/>
+							<Position X="0" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_Footsteps" ID="{964836CB-B5A0-4CD7-8C46-E91C1AEB7BCE}" WorkUnitID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}"/>
+							<Position X="1" Y="0"/>
+						</Module>
+					</ModuleList>
+					<RTPCValueList ShowAll="true"/>
+					<CurrentStateList ShowAll="true">
+						<CurrentStateRef Name="None" ID="{FD9E8F4E-894E-4B0E-921D-C4266997C2DA}"/>
+					</CurrentStateList>
+					<CurrentSwitchList ShowAll="true">
+						<CurrentSwitchRef Name="Gravel" ID="{DFAE13D6-B799-4708-AE4E-2CE78F8E3A0C}"/>
+					</CurrentSwitchList>
+				</SoundcasterSession>
+			</ChildrenList>
+		</WorkUnit>
 	</SoundcasterSessions>
 </WwiseDocument>
