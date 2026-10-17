@@ -8,7 +8,7 @@
 						<Action Name="" ID="{B72196AB-1951-4150-B83A-E161C7C9737A}" ShortID="370234042">
 							<ReferenceList>
 								<Reference Name="Target">
-									<ObjectRef Name="Footsteps" ID="{B36E603D-F404-4E0F-A59A-1791A0C74EB0}" WorkUnitID="{098F0FC7-53E6-4925-A4ED-0A2CD385A162}"/>
+									<ObjectRef Name="SWC_Footsteps" ID="{B36E603D-F404-4E0F-A59A-1791A0C74EB0}" WorkUnitID="{098F0FC7-53E6-4925-A4ED-0A2CD385A162}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>
