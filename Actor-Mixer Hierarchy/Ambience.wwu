@@ -514,6 +514,13 @@
 													</ModifierList>
 												</Property>
 												<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+												<Property Name="Volume" Type="Real64">
+													<ModifierList>
+														<ModifierInfo>
+															<Modifier Name="" ID="{21501913-F22C-43AA-B9F3-89A2366CC1A0}"/>
+														</ModifierInfo>
+													</ModifierList>
+												</Property>
 											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Conversion">
@@ -530,6 +537,13 @@
 															<ValueList>
 																<Value>2</Value>
 															</ValueList>
+														</Property>
+														<Property Name="Volume" Type="Real64">
+															<ModifierList>
+																<ModifierInfo>
+																	<Modifier Name="" ID="{58D1527A-941E-423D-8742-97C0AFAC6132}"/>
+																</ModifierInfo>
+															</ModifierList>
 														</Property>
 													</PropertyList>
 													<ReferenceList>
@@ -2444,7 +2458,7 @@
 													<PropertyList>
 														<Property Name="InitialDelay" Type="Real64">
 															<ValueList>
-																<Value>14</Value>
+																<Value>10</Value>
 															</ValueList>
 															<ModifierList>
 																<ModifierInfo>
@@ -2494,8 +2508,7 @@
 																	<Modifier Name="" ID="{7AD6F36E-2D05-43D2-ADBB-E7CABC05F469}">
 																		<PropertyList>
 																			<Property Name="Enabled" Type="bool" Value="True"/>
-																			<Property Name="Max" Type="Real64" Value="2"/>
-																			<Property Name="Min" Type="Real64" Value="-2"/>
+																			<Property Name="Min" Type="Real64" Value="-20"/>
 																		</PropertyList>
 																	</Modifier>
 																</ModifierInfo>
@@ -2512,6 +2525,18 @@
 													</ReferenceList>
 													<ChildrenList>
 														<Sound Name="SFX_Amb_EncForest_Evening_MagicChime_01" ID="{6E1BC9AD-2142-4122-9519-F4CC040A9A1B}" ShortID="578615172">
+															<PropertyList>
+																<Property Name="Pitch" Type="int32">
+																	<ValueList>
+																		<Value>-2</Value>
+																	</ValueList>
+																</Property>
+																<Property Name="Volume" Type="Real64">
+																	<ValueList>
+																		<Value>-2</Value>
+																	</ValueList>
+																</Property>
+															</PropertyList>
 															<ReferenceList>
 																<Reference Name="Conversion">
 																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
@@ -2539,6 +2564,13 @@
 															</ActiveSourceList>
 														</Sound>
 														<Sound Name="SFX_Amb_EncForest_Evening_MagicChime_02" ID="{630A730C-D00E-405A-9901-43A10523E7B9}" ShortID="742775207">
+															<PropertyList>
+																<Property Name="Volume" Type="Real64">
+																	<ValueList>
+																		<Value>-2</Value>
+																	</ValueList>
+																</Property>
+															</PropertyList>
 															<ReferenceList>
 																<Reference Name="Conversion">
 																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
@@ -2567,6 +2599,18 @@
 															</ActiveSourceList>
 														</Sound>
 														<Sound Name="SFX_Amb_EncForest_Evening_MagicChime_03" ID="{BAB99946-8EA5-489D-A41E-A1742C616E43}" ShortID="34751689">
+															<PropertyList>
+																<Property Name="Pitch" Type="int32">
+																	<ValueList>
+																		<Value>2</Value>
+																	</ValueList>
+																</Property>
+																<Property Name="Volume" Type="Real64">
+																	<ValueList>
+																		<Value>-2</Value>
+																	</ValueList>
+																</Property>
+															</PropertyList>
 															<ReferenceList>
 																<Reference Name="Conversion">
 																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
@@ -2595,6 +2639,18 @@
 															</ActiveSourceList>
 														</Sound>
 														<Sound Name="SFX_Amb_EncForest_Evening_MagicChime_04" ID="{755F0F01-254C-4EAC-9D9B-8084A9B66E41}" ShortID="390923148">
+															<PropertyList>
+																<Property Name="Pitch" Type="int32">
+																	<ValueList>
+																		<Value>4</Value>
+																	</ValueList>
+																</Property>
+																<Property Name="Volume" Type="Real64">
+																	<ValueList>
+																		<Value>-2</Value>
+																	</ValueList>
+																</Property>
+															</PropertyList>
 															<ReferenceList>
 																<Reference Name="Conversion">
 																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
@@ -2626,9 +2682,6 @@
 												<RandomSequenceContainer Name="RND_Amb_EncForest_Evening_WingFlutters" ID="{D7FE2DBB-4D91-4DE7-B4E0-6EB77FFDC348}" ShortID="251873945">
 													<PropertyList>
 														<Property Name="InitialDelay" Type="Real64">
-															<ValueList>
-																<Value>17.5</Value>
-															</ValueList>
 															<ModifierList>
 																<ModifierInfo>
 																	<Modifier Name="" ID="{F01DAC4C-CA06-4662-9A18-E4CAD9234CAF}">
@@ -2677,8 +2730,7 @@
 																	<Modifier Name="" ID="{FB31C279-9743-465F-AD4C-A25DA890D080}">
 																		<PropertyList>
 																			<Property Name="Enabled" Type="bool" Value="True"/>
-																			<Property Name="Max" Type="Real64" Value="2"/>
-																			<Property Name="Min" Type="Real64" Value="-2"/>
+																			<Property Name="Min" Type="Real64" Value="-20"/>
 																		</PropertyList>
 																	</Modifier>
 																</ModifierInfo>
@@ -2725,7 +2777,7 @@
 															<PropertyList>
 																<Property Name="Volume" Type="Real64">
 																	<ValueList>
-																		<Value>-19</Value>
+																		<Value>-20</Value>
 																	</ValueList>
 																</Property>
 															</PropertyList>
@@ -2811,8 +2863,7 @@
 																	<Modifier Name="" ID="{A3772668-1B7C-41BD-A64B-8C9BD044DC80}">
 																		<PropertyList>
 																			<Property Name="Enabled" Type="bool" Value="True"/>
-																			<Property Name="Max" Type="Real64" Value="1.5"/>
-																			<Property Name="Min" Type="Real64" Value="-1.5"/>
+																			<Property Name="Min" Type="Real64" Value="-10"/>
 																		</PropertyList>
 																	</Modifier>
 																</ModifierInfo>
@@ -3088,8 +3139,7 @@
 																	<Modifier Name="" ID="{E39FBE9A-5CC1-4126-957B-29411E7B9E34}">
 																		<PropertyList>
 																			<Property Name="Enabled" Type="bool" Value="True"/>
-																			<Property Name="Max" Type="Real64" Value="2"/>
-																			<Property Name="Min" Type="Real64" Value="-2"/>
+																			<Property Name="Min" Type="Real64" Value="-10"/>
 																		</PropertyList>
 																	</Modifier>
 																</ModifierInfo>
@@ -3211,6 +3261,15 @@
 								<Folder Name="Base" ID="{C275F05D-497D-4E8F-80F9-F49764B10CDB}" ShortID="653949995">
 									<ChildrenList>
 										<BlendContainer Name="BLD_Amb_EncForest_Night" ID="{B4B75890-3AA6-4181-941B-8F1D86ABD2A8}" ShortID="629848856">
+											<PropertyList>
+												<Property Name="Volume" Type="Real64">
+													<ModifierList>
+														<ModifierInfo>
+															<Modifier Name="" ID="{721F631F-72E0-4657-B721-2E578568B9DC}"/>
+														</ModifierInfo>
+													</ModifierList>
+												</Property>
+											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Conversion">
 													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
@@ -3298,7 +3357,7 @@
 													<PropertyList>
 														<Property Name="InitialDelay" Type="Real64">
 															<ValueList>
-																<Value>8</Value>
+																<Value>5</Value>
 															</ValueList>
 															<ModifierList>
 																<ModifierInfo>
@@ -3348,8 +3407,7 @@
 																	<Modifier Name="" ID="{DDE65E7B-53D7-4F80-85E6-3A7BB44097E8}">
 																		<PropertyList>
 																			<Property Name="Enabled" Type="bool" Value="True"/>
-																			<Property Name="Max" Type="Real64" Value="2"/>
-																			<Property Name="Min" Type="Real64" Value="-2"/>
+																			<Property Name="Min" Type="Real64" Value="-20"/>
 																		</PropertyList>
 																	</Modifier>
 																</ModifierInfo>
@@ -3369,7 +3427,7 @@
 															<PropertyList>
 																<Property Name="Volume" Type="Real64">
 																	<ValueList>
-																		<Value>-13</Value>
+																		<Value>-15</Value>
 																	</ValueList>
 																</Property>
 															</PropertyList>
@@ -3400,6 +3458,13 @@
 															</ActiveSourceList>
 														</Sound>
 														<Sound Name="SFX_Amb_EncForest_Night_Owl_01" ID="{2AFC31F7-F85F-4EEF-9655-8402C8CC5E6A}" ShortID="716911304">
+															<PropertyList>
+																<Property Name="Volume" Type="Real64">
+																	<ValueList>
+																		<Value>-5</Value>
+																	</ValueList>
+																</Property>
+															</PropertyList>
 															<ReferenceList>
 																<Reference Name="Conversion">
 																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
@@ -3427,7 +3492,7 @@
 													<PropertyList>
 														<Property Name="InitialDelay" Type="Real64">
 															<ValueList>
-																<Value>22.5</Value>
+																<Value>22</Value>
 															</ValueList>
 															<ModifierList>
 																<ModifierInfo>
@@ -3477,8 +3542,7 @@
 																	<Modifier Name="" ID="{37BD1249-3747-4D01-97D0-026341C44586}">
 																		<PropertyList>
 																			<Property Name="Enabled" Type="bool" Value="True"/>
-																			<Property Name="Max" Type="Real64" Value="1.5"/>
-																			<Property Name="Min" Type="Real64" Value="-1.5"/>
+																			<Property Name="Min" Type="Real64" Value="-25"/>
 																		</PropertyList>
 																	</Modifier>
 																</ModifierInfo>
@@ -3495,6 +3559,18 @@
 													</ReferenceList>
 													<ChildrenList>
 														<Sound Name="SFX_Amb_EncForest_Night_WolfHowl" ID="{4F252536-90CE-489E-8735-2CBEEA000B7D}" ShortID="765138835">
+															<PropertyList>
+																<Property Name="Volume" Type="Real64">
+																	<ValueList>
+																		<Value>-10</Value>
+																	</ValueList>
+																	<ModifierList>
+																		<ModifierInfo>
+																			<Modifier Name="" ID="{E6E24D97-0CFE-45D2-B3B1-2631BD6A959B}"/>
+																		</ModifierInfo>
+																	</ModifierList>
+																</Property>
+															</PropertyList>
 															<ReferenceList>
 																<Reference Name="Conversion">
 																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
@@ -3505,6 +3581,12 @@
 															</ReferenceList>
 															<ChildrenList>
 																<AudioFileSource Name="wolf howl" ID="{3DCFD400-76B7-48AD-AF6B-A1DCE1349D0C}">
+																	<PropertyList>
+																		<Property Name="CrossfadeDuration" Type="Real64" Value="1359.04761904762"/>
+																		<Property Name="LoopBegin" Type="Real64" Value="0.068649603487804"/>
+																		<Property Name="LoopEnd" Type="Real64" Value="2.61726613297253"/>
+																		<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+																	</PropertyList>
 																	<Language>SFX</Language>
 																	<AudioFile>TimeSounds\wolf howl.wav</AudioFile>
 																	<MediaIDList>
@@ -3522,7 +3604,7 @@
 													<PropertyList>
 														<Property Name="InitialDelay" Type="Real64">
 															<ValueList>
-																<Value>26.5</Value>
+																<Value>25</Value>
 															</ValueList>
 															<ModifierList>
 																<ModifierInfo>
@@ -3572,8 +3654,7 @@
 																	<Modifier Name="" ID="{558C4B87-3583-445F-B188-BA74B340E39E}">
 																		<PropertyList>
 																			<Property Name="Enabled" Type="bool" Value="True"/>
-																			<Property Name="Max" Type="Real64" Value="1.5"/>
-																			<Property Name="Min" Type="Real64" Value="-1.5"/>
+																			<Property Name="Min" Type="Real64" Value="-25"/>
 																		</PropertyList>
 																	</Modifier>
 																</ModifierInfo>
@@ -3590,6 +3671,13 @@
 													</ReferenceList>
 													<ChildrenList>
 														<RandomSequenceContainer Name="RND_Amb_EncForest_Night_Wendigo" ID="{E662B7A7-AE0B-4DB8-AD15-DB74DF0DB3E2}" ShortID="502062467">
+															<PropertyList>
+																<Property Name="Volume" Type="Real64">
+																	<ValueList>
+																		<Value>-5</Value>
+																	</ValueList>
+																</Property>
+															</PropertyList>
 															<ReferenceList>
 																<Reference Name="Conversion">
 																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
@@ -3656,6 +3744,13 @@
 															</ChildrenList>
 														</RandomSequenceContainer>
 														<RandomSequenceContainer Name="RND_Amb_EncForest_Night_Minos" ID="{6FD335A4-E1C7-4BC7-95FD-F48CE580E797}" ShortID="580942499">
+															<PropertyList>
+																<Property Name="Volume" Type="Real64">
+																	<ValueList>
+																		<Value>-5</Value>
+																	</ValueList>
+																</Property>
+															</PropertyList>
 															<ReferenceList>
 																<Reference Name="Conversion">
 																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
@@ -3739,7 +3834,7 @@
 															<PropertyList>
 																<Property Name="Volume" Type="Real64">
 																	<ValueList>
-																		<Value>-6</Value>
+																		<Value>-5</Value>
 																	</ValueList>
 																</Property>
 															</PropertyList>
@@ -3770,7 +3865,7 @@
 													<PropertyList>
 														<Property Name="InitialDelay" Type="Real64">
 															<ValueList>
-																<Value>14</Value>
+																<Value>10</Value>
 															</ValueList>
 															<ModifierList>
 																<ModifierInfo>
@@ -3820,8 +3915,7 @@
 																	<Modifier Name="" ID="{03E8CA27-B8AB-42B9-A6B8-142E6EE7A5B8}">
 																		<PropertyList>
 																			<Property Name="Enabled" Type="bool" Value="True"/>
-																			<Property Name="Max" Type="Real64" Value="2"/>
-																			<Property Name="Min" Type="Real64" Value="-2"/>
+																			<Property Name="Min" Type="Real64" Value="-20"/>
 																		</PropertyList>
 																	</Modifier>
 																</ModifierInfo>
@@ -3838,6 +3932,13 @@
 													</ReferenceList>
 													<ChildrenList>
 														<Sound Name="SFX_Amb_EncForest_Night_Cave_01" ID="{D2DD78EF-11A1-4EB3-820B-93A6751A1B86}" ShortID="746370490">
+															<PropertyList>
+																<Property Name="Volume" Type="Real64">
+																	<ValueList>
+																		<Value>-5</Value>
+																	</ValueList>
+																</Property>
+															</PropertyList>
 															<ReferenceList>
 																<Reference Name="Conversion">
 																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
@@ -3860,6 +3961,13 @@
 															</ActiveSourceList>
 														</Sound>
 														<Sound Name="SFX_Amb_EncForest_Night_Cave_02" ID="{3CAC41F1-099A-4A6A-A071-EA4367EB96A0}" ShortID="523357097">
+															<PropertyList>
+																<Property Name="Volume" Type="Real64">
+																	<ValueList>
+																		<Value>-5</Value>
+																	</ValueList>
+																</Property>
+															</PropertyList>
 															<ReferenceList>
 																<Reference Name="Conversion">
 																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
@@ -3882,6 +3990,13 @@
 															</ActiveSourceList>
 														</Sound>
 														<Sound Name="SFX_Amb_EncForest_Night_Cave_03" ID="{2ED2950E-1A09-4125-98AC-4E50E96EA4D6}" ShortID="454666563">
+															<PropertyList>
+																<Property Name="Volume" Type="Real64">
+																	<ValueList>
+																		<Value>-5</Value>
+																	</ValueList>
+																</Property>
+															</PropertyList>
 															<ReferenceList>
 																<Reference Name="Conversion">
 																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
