@@ -11,6 +11,13 @@
 						<Switch Name="Water" ID="{3AE6A7A0-50FE-443B-9E63-AD9EA9E85AD8}"/>
 					</ChildrenList>
 				</SwitchGroup>
+				<SwitchGroup Name="Hit" ID="{C28219BC-1B63-467A-9FCF-CD76AABFB036}">
+					<ChildrenList>
+						<Switch Name="ThreeHit" ID="{12C43D02-FC37-4E55-9B92-C9C9DA88F4D8}"/>
+						<Switch Name="TwoHit" ID="{ACCA5BFF-597D-43AF-91A7-AE516601D99D}"/>
+						<Switch Name="OneHit" ID="{63AEA4FA-A2E3-4F93-A107-3F4B1012F74C}"/>
+					</ChildrenList>
+				</SwitchGroup>
 			</ChildrenList>
 		</WorkUnit>
 	</Switches>

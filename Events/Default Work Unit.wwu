@@ -3,23 +3,34 @@
 	<Events>
 		<WorkUnit Name="Default Work Unit" ID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}" PersistMode="Standalone">
 			<ChildrenList>
-				<Event Name="Play_Footsteps" ID="{964836CB-B5A0-4CD7-8C46-E91C1AEB7BCE}">
-					<ChildrenList>
-						<Action Name="" ID="{B72196AB-1951-4150-B83A-E161C7C9737A}" ShortID="370234042">
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="SWC_Footsteps" ID="{B36E603D-F404-4E0F-A59A-1791A0C74EB0}" WorkUnitID="{098F0FC7-53E6-4925-A4ED-0A2CD385A162}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-					</ChildrenList>
-				</Event>
 				<Event Name="Play_BLD_Amb_EncForest_Time" ID="{32C443E5-BDCC-4976-BF49-CFC9773CD549}">
 					<ChildrenList>
 						<Action Name="" ID="{9EF09031-579C-4968-99AD-09756943F6C6}" ShortID="895005643">
 							<ReferenceList>
 								<Reference Name="Target">
 									<ObjectRef Name="BLD_Amb_EncForest_Time" ID="{C1A24732-4BE7-4BCF-8193-02BC25D11B64}" WorkUnitID="{2BF49396-5BB3-44AC-93FD-AA8EA41D3255}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_SWC_Hit" ID="{51DCA87E-F8A5-45B6-AC4A-C23911402253}">
+					<ChildrenList>
+						<Action Name="" ID="{7A2E2180-C000-46B7-B8F8-1E2067E68507}" ShortID="1061194844">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="SWC_Hit" ID="{81E503FE-9549-4C6D-AB2A-0CC98BBA72FB}" WorkUnitID="{098F0FC7-53E6-4925-A4ED-0A2CD385A162}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_SWC_Footsteps" ID="{D861640D-FDC1-4D39-8F70-288A31BE7EE4}">
+					<ChildrenList>
+						<Action Name="" ID="{3F7A5CA9-3537-4E15-800D-1781919DB79B}" ShortID="10813551">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="SWC_Footsteps" ID="{B36E603D-F404-4E0F-A59A-1791A0C74EB0}" WorkUnitID="{098F0FC7-53E6-4925-A4ED-0A2CD385A162}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>

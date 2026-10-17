@@ -754,6 +754,351 @@
 						</GroupingList>
 					</GroupingInfo>
 				</SwitchContainer>
+				<SwitchContainer Name="SWC_Hit" ID="{81E503FE-9549-4C6D-AB2A-0CC98BBA72FB}" ShortID="476395987">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+						</Reference>
+						<Reference Name="DefaultSwitchOrState">
+							<ObjectRef Name="OneHit" ID="{63AEA4FA-A2E3-4F93-A107-3F4B1012F74C}" WorkUnitID="{BF6FDC7F-D39F-42E6-AFB6-F2DC4D554F97}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+						</Reference>
+						<Reference Name="SwitchGroupOrStateGroup">
+							<ObjectRef Name="Hit" ID="{C28219BC-1B63-467A-9FCF-CD76AABFB036}" WorkUnitID="{BF6FDC7F-D39F-42E6-AFB6-F2DC4D554F97}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<RandomSequenceContainer Name="RND_Hit_01" ID="{A27A7532-43D7-4F61-8D9A-DD94ABD6063D}" ShortID="42303435">
+							<PropertyList>
+								<Property Name="Pitch" Type="int32">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{87B9D84D-3EEE-4550-8895-8F9FB80C55CD}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="100"/>
+													<Property Name="Min" Type="Real64" Value="-100"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-3</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="SFX_Hit_01_01" ID="{DD640A13-556E-4138-9F47-DC3C7839BCBB}" ShortID="89953667">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="413174__micahlg__male_hurt11" ID="{2B2F36E8-D407-4424-A546-DCBF6E4BB69D}">
+											<Language>SFX</Language>
+											<AudioFile>1hit\413174__micahlg__male_hurt11.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="89665793"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="413174__micahlg__male_hurt11" ID="{2B2F36E8-D407-4424-A546-DCBF6E4BB69D}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_Hit_01_02" ID="{7BC20D5A-D94D-4023-8ABD-9BC15A78A64E}" ShortID="864822583">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="413177__micahlg__male_hurt3" ID="{C44F37F7-82E3-4711-90FC-A64CA8973F51}">
+											<Language>SFX</Language>
+											<AudioFile>1hit\413177__micahlg__male_hurt3.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="244765434"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="413177__micahlg__male_hurt3" ID="{C44F37F7-82E3-4711-90FC-A64CA8973F51}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_Hit_01_03" ID="{33C85B00-6510-4FCB-AD7E-7D5ACC73934F}" ShortID="921537982">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="413186__micahlg__male_hurt9" ID="{7E718DE9-9BEC-4DA7-A293-808B49B918A0}">
+											<Language>SFX</Language>
+											<AudioFile>1hit\413186__micahlg__male_hurt9.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="423543292"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="413186__micahlg__male_hurt9" ID="{7E718DE9-9BEC-4DA7-A293-808B49B918A0}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="RND_Hit_02" ID="{2C3687A8-23D8-463F-84AD-FA98EBFD757B}" ShortID="648609437">
+							<PropertyList>
+								<Property Name="Pitch" Type="int32">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{37936D79-E6AD-4F45-BBFA-B1C9CD01BC3C}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="100"/>
+													<Property Name="Min" Type="Real64" Value="-100"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-4</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="SFX_Hit_02_01" ID="{25FCF833-5D42-4BFD-8882-F952EC6B8707}" ShortID="140081393">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="413175__micahlg__male_hurt10" ID="{AA97957E-94F7-484A-8F44-4E25422DB89A}">
+											<Language>SFX</Language>
+											<AudioFile>2hit\413175__micahlg__male_hurt10.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="258817478"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="413175__micahlg__male_hurt10" ID="{AA97957E-94F7-484A-8F44-4E25422DB89A}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_Hit_02_02" ID="{7125EB82-32E8-4CC5-8D4D-84F466B6A472}" ShortID="327073766">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="413180__micahlg__male_hurt13" ID="{C5BDBB50-DFDD-4480-BEE0-B50D354C5386}">
+											<Language>SFX</Language>
+											<AudioFile>2hit\413180__micahlg__male_hurt13.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="939065072"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="413180__micahlg__male_hurt13" ID="{C5BDBB50-DFDD-4480-BEE0-B50D354C5386}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_Hit_02_03" ID="{1CC6A39F-EF3C-4A83-B47E-DF77740E56AE}" ShortID="689511499">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="413183__micahlg__male_hurt7" ID="{62A59047-7862-4F78-953E-0373FC7EDC3B}">
+											<Language>SFX</Language>
+											<AudioFile>2hit\413183__micahlg__male_hurt7.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="260873319"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="413183__micahlg__male_hurt7" ID="{62A59047-7862-4F78-953E-0373FC7EDC3B}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="RND_Hit_03" ID="{D48D684E-B0A8-42BE-942D-6F54705B5BBD}" ShortID="957855427">
+							<PropertyList>
+								<Property Name="Pitch" Type="int32">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{EE8284AE-7437-46C1-A4C9-573DCFBD47BD}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="100"/>
+													<Property Name="Min" Type="Real64" Value="-100"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-2</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="SFX_Hit_03_01" ID="{7427C36C-3D87-48CD-AA90-0F040DA3F285}" ShortID="52561350">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="413173__micahlg__male_hurt12" ID="{2F18F213-C7C1-4A18-80E2-2487BC073F62}">
+											<Language>SFX</Language>
+											<AudioFile>3hit\413173__micahlg__male_hurt12.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="1050813453"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="413173__micahlg__male_hurt12" ID="{2F18F213-C7C1-4A18-80E2-2487BC073F62}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_Hit_03_02" ID="{65D4D47D-17E2-48BA-97D5-EAA4111C30BC}" ShortID="35722326">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="413176__micahlg__male_hurt1" ID="{60D08889-2F18-4096-A18A-755720AA5E6D}">
+											<Language>SFX</Language>
+											<AudioFile>3hit\413176__micahlg__male_hurt1.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="1017987001"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="413176__micahlg__male_hurt1" ID="{60D08889-2F18-4096-A18A-755720AA5E6D}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_Hit_03_03" ID="{DB99B1B5-CB0B-4FBC-A67D-E10AB742FE71}" ShortID="681261770">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="413181__micahlg__male_hurt5" ID="{68567CEB-C269-4B76-AEE6-D5E4DAD8BC82}">
+											<Language>SFX</Language>
+											<AudioFile>3hit\413181__micahlg__male_hurt5.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="899698084"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="413181__micahlg__male_hurt5" ID="{68567CEB-C269-4B76-AEE6-D5E4DAD8BC82}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+					</ChildrenList>
+					<GroupingInfo>
+						<GroupingBehaviorList>
+							<GroupingBehavior>
+								<ItemRef Name="RND_Hit_01" ID="{A27A7532-43D7-4F61-8D9A-DD94ABD6063D}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="RND_Hit_03" ID="{D48D684E-B0A8-42BE-942D-6F54705B5BBD}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="RND_Hit_02" ID="{2C3687A8-23D8-463F-84AD-FA98EBFD757B}"/>
+							</GroupingBehavior>
+						</GroupingBehaviorList>
+						<GroupingList>
+							<Grouping>
+								<SwitchRef Name="ThreeHit" ID="{12C43D02-FC37-4E55-9B92-C9C9DA88F4D8}"/>
+								<ItemList>
+									<ItemRef Name="RND_Hit_03" ID="{D48D684E-B0A8-42BE-942D-6F54705B5BBD}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="OneHit" ID="{63AEA4FA-A2E3-4F93-A107-3F4B1012F74C}"/>
+								<ItemList>
+									<ItemRef Name="RND_Hit_01" ID="{A27A7532-43D7-4F61-8D9A-DD94ABD6063D}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="TwoHit" ID="{ACCA5BFF-597D-43AF-91A7-AE516601D99D}"/>
+								<ItemList>
+									<ItemRef Name="RND_Hit_02" ID="{2C3687A8-23D8-463F-84AD-FA98EBFD757B}"/>
+								</ItemList>
+							</Grouping>
+						</GroupingList>
+					</GroupingInfo>
+				</SwitchContainer>
 			</ChildrenList>
 		</WorkUnit>
 	</AudioObjects>
