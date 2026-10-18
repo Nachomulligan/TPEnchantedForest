@@ -35,12 +35,19 @@
 					</ReferenceList>
 					<ChildrenList>
 						<RandomSequenceContainer Name="RND_Footsteps_Dirt" ID="{BCAD53ED-926B-48E1-A2D0-DC446BD2ED2C}" ShortID="330174661">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+								<Property Name="OverrideUserAuxSends" Type="bool" Value="True"/>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+									<ObjectRef Name="REVERBS" ID="{5790F3F5-1D8A-4295-9EDF-06FA7FA542A9}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+								</Reference>
+								<Reference Name="UserAuxSend0">
+									<ObjectRef Name="RVB1" ID="{9469E4A8-5874-44E7-BA45-DFE58494374A}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -154,7 +161,7 @@
 												<Property Name="Highpass" Type="int16" Value="-39"/>
 												<Property Name="Lowpass" Type="int16" Value="71"/>
 												<Property Name="Pitch" Type="int32" Value="-100"/>
-												<Property Name="UserAuxSendVolume0" Type="Real64" Value="11"/>
+												<Property Name="UserAuxSendVolume0" Type="Real64" Value="-14"/>
 												<Property Name="Volume" Type="Real64" Value="14"/>
 											</PropertyList>
 										</CustomState>
@@ -165,7 +172,7 @@
 											<PropertyList>
 												<Property Name="Lowpass" Type="int16" Value="37"/>
 												<Property Name="Pitch" Type="int32" Value="-300"/>
-												<Property Name="UserAuxSendVolume0" Type="Real64" Value="18"/>
+												<Property Name="UserAuxSendVolume0" Type="Real64" Value="20"/>
 											</PropertyList>
 										</CustomState>
 									</CustomState>
@@ -176,7 +183,7 @@
 												<Property Name="Highpass" Type="int16" Value="33"/>
 												<Property Name="Lowpass" Type="int16" Value="53"/>
 												<Property Name="Pitch" Type="int32" Value="-710"/>
-												<Property Name="UserAuxSendVolume0" Type="Real64" Value="1"/>
+												<Property Name="UserAuxSendVolume0" Type="Real64" Value="-108"/>
 												<Property Name="Volume" Type="Real64" Value="4"/>
 											</PropertyList>
 										</CustomState>
@@ -189,24 +196,35 @@
 										<StateRef Name="SnowForest" ID="{90FEEDB4-338A-4C9A-931E-C1181EC6F30D}"/>
 										<CustomState Name="" ID="{568B556D-B9BF-4B0E-8C26-E390AB806949}" ShortID="987427596">
 											<PropertyList>
-												<Property Name="UserAuxSendVolume0" Type="Real64" Value="3"/>
+												<Property Name="UserAuxSendVolume0" Type="Real64" Value="-108"/>
 											</PropertyList>
 										</CustomState>
 									</CustomState>
 									<CustomState>
 										<StateRef Name="Forest" ID="{82E67A56-8BB5-4D5C-B784-05EFE024DD4D}"/>
-										<CustomState Name="" ID="{B3661164-7885-4A3A-A87A-1D16BACCA183}" ShortID="380733114"/>
+										<CustomState Name="" ID="{B3661164-7885-4A3A-A87A-1D16BACCA183}" ShortID="380733114">
+											<PropertyList>
+												<Property Name="UserAuxSendVolume0" Type="Real64" Value="-108"/>
+											</PropertyList>
+										</CustomState>
 									</CustomState>
 								</CustomStateList>
 							</StateInfo>
 						</RandomSequenceContainer>
 						<RandomSequenceContainer Name="RND_Footsteps_Grass" ID="{F6821DEB-0BEF-4821-86C0-2ABC0A624BCC}" ShortID="826339138">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+								<Property Name="OverrideUserAuxSends" Type="bool" Value="True"/>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+									<ObjectRef Name="REVERBS" ID="{5790F3F5-1D8A-4295-9EDF-06FA7FA542A9}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+								</Reference>
+								<Reference Name="UserAuxSend0">
+									<ObjectRef Name="RVB1" ID="{9469E4A8-5874-44E7-BA45-DFE58494374A}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -331,7 +349,7 @@
 										<StateRef Name="Hut" ID="{4EFE526E-7D76-4135-BC04-C22DC500AE76}"/>
 										<CustomState Name="" ID="{BBFE2B46-B270-4AE9-99BF-13BD4F9079F3}" ShortID="321061546">
 											<PropertyList>
-												<Property Name="UserAuxSendVolume0" Type="Real64" Value="7"/>
+												<Property Name="UserAuxSendVolume0" Type="Real64" Value="-7"/>
 											</PropertyList>
 										</CustomState>
 									</CustomState>
@@ -340,7 +358,7 @@
 										<CustomState Name="" ID="{3B010B70-B9A7-4C20-90A8-B8EE921825D2}" ShortID="391267205">
 											<PropertyList>
 												<Property Name="Highpass" Type="int16" Value="45"/>
-												<Property Name="UserAuxSendVolume0" Type="Real64" Value="19"/>
+												<Property Name="UserAuxSendVolume0" Type="Real64" Value="12"/>
 											</PropertyList>
 										</CustomState>
 									</CustomState>
@@ -351,7 +369,7 @@
 												<Property Name="Highpass" Type="int16" Value="25"/>
 												<Property Name="Lowpass" Type="int16" Value="36"/>
 												<Property Name="Pitch" Type="int32" Value="-620"/>
-												<Property Name="UserAuxSendVolume0" Type="Real64" Value="-10"/>
+												<Property Name="UserAuxSendVolume0" Type="Real64" Value="-108"/>
 												<Property Name="Volume" Type="Real64" Value="1"/>
 											</PropertyList>
 										</CustomState>
@@ -370,7 +388,7 @@
 											<PropertyList>
 												<Property Name="Highpass" Type="int16" Value="43"/>
 												<Property Name="Pitch" Type="int32" Value="-410"/>
-												<Property Name="UserAuxSendVolume0" Type="Real64" Value="-2"/>
+												<Property Name="UserAuxSendVolume0" Type="Real64" Value="-108"/>
 												<Property Name="Volume" Type="Real64" Value="1"/>
 											</PropertyList>
 										</CustomState>
@@ -379,7 +397,7 @@
 										<StateRef Name="Forest" ID="{82E67A56-8BB5-4D5C-B784-05EFE024DD4D}"/>
 										<CustomState Name="" ID="{D1F76C31-F8C8-4343-B6A9-93E8DD00BA2B}" ShortID="1037764429">
 											<PropertyList>
-												<Property Name="UserAuxSendVolume0" Type="Real64" Value="8"/>
+												<Property Name="UserAuxSendVolume0" Type="Real64" Value="-108"/>
 												<Property Name="Volume" Type="Real64" Value="1"/>
 											</PropertyList>
 										</CustomState>
@@ -389,6 +407,8 @@
 						</RandomSequenceContainer>
 						<RandomSequenceContainer Name="RND_Footsteps_Gravel" ID="{BCB722EB-3BFA-4B6D-82C7-8D8EF4C12E5E}" ShortID="781255957">
 							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+								<Property Name="OverrideUserAuxSends" Type="bool" Value="True"/>
 								<Property Name="Volume" Type="Real64">
 									<ValueList>
 										<Value>-10</Value>
@@ -400,7 +420,10 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+									<ObjectRef Name="REVERBS" ID="{5790F3F5-1D8A-4295-9EDF-06FA7FA542A9}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+								</Reference>
+								<Reference Name="UserAuxSend0">
+									<ObjectRef Name="RVB1" ID="{9469E4A8-5874-44E7-BA45-DFE58494374A}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -511,7 +534,7 @@
 										<StateRef Name="Hut" ID="{4EFE526E-7D76-4135-BC04-C22DC500AE76}"/>
 										<CustomState Name="" ID="{39CE1FF2-AAF6-4E01-AE45-89CCA1EB2E71}" ShortID="517524000">
 											<PropertyList>
-												<Property Name="UserAuxSendVolume0" Type="Real64" Value="10"/>
+												<Property Name="UserAuxSendVolume0" Type="Real64" Value="-6"/>
 											</PropertyList>
 										</CustomState>
 									</CustomState>
@@ -527,7 +550,7 @@
 										<StateRef Name="SwampForest" ID="{46693CF9-9D16-4824-8BD4-17B694560B72}"/>
 										<CustomState Name="" ID="{21B16303-E92B-40BE-A993-12E080711DAF}" ShortID="304600345">
 											<PropertyList>
-												<Property Name="UserAuxSendVolume0" Type="Real64" Value="1"/>
+												<Property Name="UserAuxSendVolume0" Type="Real64" Value="-108"/>
 											</PropertyList>
 										</CustomState>
 									</CustomState>
@@ -539,7 +562,7 @@
 										<StateRef Name="SnowForest" ID="{90FEEDB4-338A-4C9A-931E-C1181EC6F30D}"/>
 										<CustomState Name="" ID="{23D51828-3BAC-4800-91DD-CBE7B83C33D9}" ShortID="383824132">
 											<PropertyList>
-												<Property Name="UserAuxSendVolume0" Type="Real64" Value="3"/>
+												<Property Name="UserAuxSendVolume0" Type="Real64" Value="-108"/>
 											</PropertyList>
 										</CustomState>
 									</CustomState>
@@ -547,7 +570,7 @@
 										<StateRef Name="Forest" ID="{82E67A56-8BB5-4D5C-B784-05EFE024DD4D}"/>
 										<CustomState Name="" ID="{72D82106-9C80-415C-9E67-E3977D6CBFB5}" ShortID="747226320">
 											<PropertyList>
-												<Property Name="UserAuxSendVolume0" Type="Real64" Value="4"/>
+												<Property Name="UserAuxSendVolume0" Type="Real64" Value="-108"/>
 											</PropertyList>
 										</CustomState>
 									</CustomState>
@@ -555,12 +578,19 @@
 							</StateInfo>
 						</RandomSequenceContainer>
 						<RandomSequenceContainer Name="RND_Footsteps_Water" ID="{6819B057-D7AA-4584-9A66-BCF53F42F50B}" ShortID="284155267">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+								<Property Name="OverrideUserAuxSends" Type="bool" Value="True"/>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+									<ObjectRef Name="REVERBS" ID="{5790F3F5-1D8A-4295-9EDF-06FA7FA542A9}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+								</Reference>
+								<Reference Name="UserAuxSend0">
+									<ObjectRef Name="RVB1" ID="{9469E4A8-5874-44E7-BA45-DFE58494374A}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -671,7 +701,7 @@
 										<StateRef Name="Hut" ID="{4EFE526E-7D76-4135-BC04-C22DC500AE76}"/>
 										<CustomState Name="" ID="{4F549775-0F2E-4145-9C45-CD8C7E4D7208}" ShortID="716033782">
 											<PropertyList>
-												<Property Name="UserAuxSendVolume0" Type="Real64" Value="20"/>
+												<Property Name="UserAuxSendVolume0" Type="Real64" Value="-5"/>
 											</PropertyList>
 										</CustomState>
 									</CustomState>
@@ -685,7 +715,11 @@
 									</CustomState>
 									<CustomState>
 										<StateRef Name="SwampForest" ID="{46693CF9-9D16-4824-8BD4-17B694560B72}"/>
-										<CustomState Name="" ID="{D4B31E19-4820-43C7-9BB5-9DCB38610FEC}" ShortID="720579140"/>
+										<CustomState Name="" ID="{D4B31E19-4820-43C7-9BB5-9DCB38610FEC}" ShortID="720579140">
+											<PropertyList>
+												<Property Name="UserAuxSendVolume0" Type="Real64" Value="-108"/>
+											</PropertyList>
+										</CustomState>
 									</CustomState>
 									<CustomState>
 										<StateRef Name="None" ID="{FD9E8F4E-894E-4B0E-921D-C4266997C2DA}"/>
@@ -695,7 +729,7 @@
 										<StateRef Name="SnowForest" ID="{90FEEDB4-338A-4C9A-931E-C1181EC6F30D}"/>
 										<CustomState Name="" ID="{501A6A6E-F78C-4AB8-9DC9-88A23B33CFC9}" ShortID="631600027">
 											<PropertyList>
-												<Property Name="UserAuxSendVolume0" Type="Real64" Value="3"/>
+												<Property Name="UserAuxSendVolume0" Type="Real64" Value="-108"/>
 											</PropertyList>
 										</CustomState>
 									</CustomState>
@@ -703,7 +737,7 @@
 										<StateRef Name="Forest" ID="{82E67A56-8BB5-4D5C-B784-05EFE024DD4D}"/>
 										<CustomState Name="" ID="{E51BA025-B76D-4ED8-B6F0-95FE24556C69}" ShortID="219346526">
 											<PropertyList>
-												<Property Name="UserAuxSendVolume0" Type="Real64" Value="5"/>
+												<Property Name="UserAuxSendVolume0" Type="Real64" Value="-108"/>
 											</PropertyList>
 										</CustomState>
 									</CustomState>
@@ -767,6 +801,9 @@
 						</Reference>
 						<Reference Name="SwitchGroupOrStateGroup">
 							<ObjectRef Name="Hit" ID="{C28219BC-1B63-467A-9FCF-CD76AABFB036}" WorkUnitID="{BF6FDC7F-D39F-42E6-AFB6-F2DC4D554F97}"/>
+						</Reference>
+						<Reference Name="UserAuxSend0">
+							<ObjectRef Name="RVB1" ID="{9469E4A8-5874-44E7-BA45-DFE58494374A}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
@@ -1065,6 +1102,66 @@
 							</ChildrenList>
 						</RandomSequenceContainer>
 					</ChildrenList>
+					<StateInfo>
+						<StatePropertyList>
+							<Property Name="Highpass"/>
+							<Property Name="Lowpass"/>
+							<Property Name="Pitch"/>
+							<Property Name="UserAuxSendVolume0"/>
+							<Property Name="Volume"/>
+						</StatePropertyList>
+						<StateGroupList>
+							<StateGroupInfo>
+								<StateGroupRef Name="StateSet" ID="{A22C691C-67A9-43AA-9EB0-2A440E678764}"/>
+							</StateGroupInfo>
+						</StateGroupList>
+						<CustomStateList>
+							<CustomState>
+								<StateRef Name="Hut" ID="{4EFE526E-7D76-4135-BC04-C22DC500AE76}"/>
+								<CustomState Name="" ID="{D8186E9A-14C5-465B-A917-F9C70CA9C6E2}" ShortID="199806480">
+									<PropertyList>
+										<Property Name="UserAuxSendVolume0" Type="Real64" Value="-11"/>
+									</PropertyList>
+								</CustomState>
+							</CustomState>
+							<CustomState>
+								<StateRef Name="Cave" ID="{EB98746E-07CF-43CD-B3EE-7D36F77279FF}"/>
+								<CustomState Name="" ID="{5E96BB1E-6BDF-43F7-B8F7-DEF32D4632E0}" ShortID="836363710">
+									<PropertyList>
+										<Property Name="UserAuxSendVolume0" Type="Real64" Value="17"/>
+									</PropertyList>
+								</CustomState>
+							</CustomState>
+							<CustomState>
+								<StateRef Name="SwampForest" ID="{46693CF9-9D16-4824-8BD4-17B694560B72}"/>
+								<CustomState Name="" ID="{DAE377AD-9D54-4B4F-A1A5-8FF8389589DE}" ShortID="1029059984">
+									<PropertyList>
+										<Property Name="UserAuxSendVolume0" Type="Real64" Value="-108"/>
+									</PropertyList>
+								</CustomState>
+							</CustomState>
+							<CustomState>
+								<StateRef Name="None" ID="{FD9E8F4E-894E-4B0E-921D-C4266997C2DA}"/>
+								<CustomState Name="" ID="{BBB2B0CD-8D96-4440-8DC1-D2994A3BB0BD}" ShortID="533989490"/>
+							</CustomState>
+							<CustomState>
+								<StateRef Name="SnowForest" ID="{90FEEDB4-338A-4C9A-931E-C1181EC6F30D}"/>
+								<CustomState Name="" ID="{C6FDC740-CEEB-4159-AC5F-7DD24938CB78}" ShortID="452159282">
+									<PropertyList>
+										<Property Name="UserAuxSendVolume0" Type="Real64" Value="-108"/>
+									</PropertyList>
+								</CustomState>
+							</CustomState>
+							<CustomState>
+								<StateRef Name="Forest" ID="{82E67A56-8BB5-4D5C-B784-05EFE024DD4D}"/>
+								<CustomState Name="" ID="{994495D1-537D-4479-B706-BB17FFFA4287}" ShortID="984694291">
+									<PropertyList>
+										<Property Name="UserAuxSendVolume0" Type="Real64" Value="-108"/>
+									</PropertyList>
+								</CustomState>
+							</CustomState>
+						</CustomStateList>
+					</StateInfo>
 					<GroupingInfo>
 						<GroupingBehaviorList>
 							<GroupingBehavior>
