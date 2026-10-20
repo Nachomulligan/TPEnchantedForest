@@ -25,15 +25,14 @@
 					<RTPCValueList ShowAll="true">
 						<RTPCValue>
 							<GameParameterRef Name="Time" ID="{F8725EF8-5FE8-4189-82BA-2390DABE2270}"/>
-							<Value>24</Value>
+							<Value>17.9</Value>
 						</RTPCValue>
 					</RTPCValueList>
 					<CurrentStateList ShowAll="true">
-						<CurrentStateRef Name="Hut" ID="{4EFE526E-7D76-4135-BC04-C22DC500AE76}"/>
+						<CurrentStateRef Name="None" ID="{FD9E8F4E-894E-4B0E-921D-C4266997C2DA}"/>
 					</CurrentStateList>
 					<CurrentSwitchList ShowAll="true">
-						<CurrentSwitchRef Name="Day" ID="{518B0A39-6519-425D-875F-76BAC3311F2A}"/>
-						<CurrentSwitchRef Name="OneHit" ID="{63AEA4FA-A2E3-4F93-A107-3F4B1012F74C}"/>
+						<CurrentSwitchRef Name="TwoHit" ID="{ACCA5BFF-597D-43AF-91A7-AE516601D99D}"/>
 						<CurrentSwitchRef Name="Dirt" ID="{D73832C3-2D60-445C-A55D-272A023FACC2}"/>
 					</CurrentSwitchList>
 				</SoundcasterSession>

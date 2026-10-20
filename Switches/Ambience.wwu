@@ -1,48 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{2085B9AC-BF43-4839-82F0-7B546C78BCEB}" SchemaVersion="119">
 	<Switches>
-		<WorkUnit Name="Ambience" ID="{2085B9AC-BF43-4839-82F0-7B546C78BCEB}" PersistMode="Standalone">
-			<ChildrenList>
-				<SwitchGroup Name="TimeOfDay" ID="{F798E1C2-0E33-4566-AF6B-3A521C6EE4E8}">
-					<PropertyList>
-						<Property Name="UseGameParameter" Type="bool" Value="True"/>
-					</PropertyList>
-					<ChildrenList>
-						<Switch Name="Day" ID="{518B0A39-6519-425D-875F-76BAC3311F2A}"/>
-						<Switch Name="Night" ID="{4B1534ED-3D62-40B8-BA00-94A08916AFCC}"/>
-					</ChildrenList>
-					<SwitchOnRTPC>
-						<GameParameterRef Name="Time" ID="{F8725EF8-5FE8-4189-82BA-2390DABE2270}"/>
-						<Curve Name="" ID="{21236DCF-4E4C-4AFF-A833-64A0CFE54977}">
-							<PropertyList>
-								<Property Name="Flags" Type="int32" Value="65537"/>
-							</PropertyList>
-							<PointList>
-								<Point>
-									<XPos>0</XPos>
-									<YPos>2</YPos>
-									<Flags>5</Flags>
-								</Point>
-								<Point>
-									<XPos>6</XPos>
-									<YPos>1</YPos>
-									<Flags>0</Flags>
-								</Point>
-								<Point>
-									<XPos>18</XPos>
-									<YPos>2</YPos>
-									<Flags>0</Flags>
-								</Point>
-								<Point>
-									<XPos>24</XPos>
-									<YPos>0</YPos>
-									<Flags>37</Flags>
-								</Point>
-							</PointList>
-						</Curve>
-					</SwitchOnRTPC>
-				</SwitchGroup>
-			</ChildrenList>
-		</WorkUnit>
+		<WorkUnit Name="Ambience" ID="{2085B9AC-BF43-4839-82F0-7B546C78BCEB}" PersistMode="Standalone"/>
 	</Switches>
 </WwiseDocument>
