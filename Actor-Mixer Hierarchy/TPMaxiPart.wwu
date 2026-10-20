@@ -5,7 +5,7 @@
 			<ChildrenList>
 				<Folder Name="CaveSounds" ID="{37CF2306-B16D-4045-8005-D4EB8BEF61AE}" ShortID="223090015">
 					<ChildrenList>
-						<Sound Name="Magical Sound (Loop) PGP's Free Stock [0THVcBlDanw]" ID="{FF638289-7C8C-4D95-A373-DAF7B69B1F7E}" ShortID="612851131">
+						<Sound Name="SFX_Cave_Magical_Loop" ID="{FF638289-7C8C-4D95-A373-DAF7B69B1F7E}" ShortID="612851131">
 							<PropertyList>
 								<Property Name="Highpass" Type="int16">
 									<ValueList>
@@ -43,8 +43,11 @@
 							<ChildrenList>
 								<AudioFileSource Name="Magical Sound (Loop) PGP's Free Stock [0THVcBlDanw]" ID="{FCCD3A86-A4EE-45DB-96A4-A0FD98732373}">
 									<PropertyList>
+										<Property Name="CrossfadeDuration" Type="Real64" Value="3538.232"/>
 										<Property Name="FadeInDuration" Type="Real64" Value="0.4"/>
 										<Property Name="FadeOutDuration" Type="Real64" Value="0.4"/>
+										<Property Name="LoopBegin" Type="Real64" Value="12.0452498708406"/>
+										<Property Name="LoopEnd" Type="Real64" Value="17.7459013550819"/>
 										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
 										<Property Name="TrimBegin" Type="Real64" Value="7.16732717778468"/>
 										<Property Name="TrimEnd" Type="Real64" Value="22.6238240481378"/>
@@ -95,7 +98,11 @@
 									</CustomState>
 									<CustomState>
 										<StateRef Name="None" ID="{FD9E8F4E-894E-4B0E-921D-C4266997C2DA}"/>
-										<CustomState Name="" ID="{CEAC43E9-D103-40AD-BB93-1A010188925D}" ShortID="503896626"/>
+										<CustomState Name="" ID="{CEAC43E9-D103-40AD-BB93-1A010188925D}" ShortID="503896626">
+											<PropertyList>
+												<Property Name="UserAuxSendVolume0" Type="Real64" Value="-108"/>
+											</PropertyList>
+										</CustomState>
 									</CustomState>
 									<CustomState>
 										<StateRef Name="SnowForest" ID="{90FEEDB4-338A-4C9A-931E-C1181EC6F30D}"/>

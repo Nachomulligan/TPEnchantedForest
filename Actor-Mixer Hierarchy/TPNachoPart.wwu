@@ -190,7 +190,11 @@
 									</CustomState>
 									<CustomState>
 										<StateRef Name="None" ID="{FD9E8F4E-894E-4B0E-921D-C4266997C2DA}"/>
-										<CustomState Name="" ID="{EB6658EC-B7FE-44CF-9BD6-233F9875BEE6}" ShortID="607522693"/>
+										<CustomState Name="" ID="{EB6658EC-B7FE-44CF-9BD6-233F9875BEE6}" ShortID="607522693">
+											<PropertyList>
+												<Property Name="UserAuxSendVolume0" Type="Real64" Value="-108"/>
+											</PropertyList>
+										</CustomState>
 									</CustomState>
 									<CustomState>
 										<StateRef Name="SnowForest" ID="{90FEEDB4-338A-4C9A-931E-C1181EC6F30D}"/>
@@ -556,7 +560,11 @@
 									</CustomState>
 									<CustomState>
 										<StateRef Name="None" ID="{FD9E8F4E-894E-4B0E-921D-C4266997C2DA}"/>
-										<CustomState Name="" ID="{3C333E1E-AE9C-48F4-99BB-6FC54D10714D}" ShortID="904333214"/>
+										<CustomState Name="" ID="{3C333E1E-AE9C-48F4-99BB-6FC54D10714D}" ShortID="904333214">
+											<PropertyList>
+												<Property Name="UserAuxSendVolume0" Type="Real64" Value="-108"/>
+											</PropertyList>
+										</CustomState>
 									</CustomState>
 									<CustomState>
 										<StateRef Name="SnowForest" ID="{90FEEDB4-338A-4C9A-931E-C1181EC6F30D}"/>
@@ -723,7 +731,11 @@
 									</CustomState>
 									<CustomState>
 										<StateRef Name="None" ID="{FD9E8F4E-894E-4B0E-921D-C4266997C2DA}"/>
-										<CustomState Name="" ID="{486002C2-ACBD-4356-BCF2-5F8B9AFEBF6F}" ShortID="175063544"/>
+										<CustomState Name="" ID="{486002C2-ACBD-4356-BCF2-5F8B9AFEBF6F}" ShortID="175063544">
+											<PropertyList>
+												<Property Name="UserAuxSendVolume0" Type="Real64" Value="-108"/>
+											</PropertyList>
+										</CustomState>
 									</CustomState>
 									<CustomState>
 										<StateRef Name="SnowForest" ID="{90FEEDB4-338A-4C9A-931E-C1181EC6F30D}"/>
@@ -789,6 +801,9 @@
 					</GroupingInfo>
 				</SwitchContainer>
 				<SwitchContainer Name="SWC_Hit" ID="{81E503FE-9549-4C6D-AB2A-0CC98BBA72FB}" ShortID="476395987">
+					<PropertyList>
+						<Property Name="SwitchBehavior" Type="int16" Value="1"/>
+					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
@@ -1142,7 +1157,11 @@
 							</CustomState>
 							<CustomState>
 								<StateRef Name="None" ID="{FD9E8F4E-894E-4B0E-921D-C4266997C2DA}"/>
-								<CustomState Name="" ID="{BBB2B0CD-8D96-4440-8DC1-D2994A3BB0BD}" ShortID="533989490"/>
+								<CustomState Name="" ID="{BBB2B0CD-8D96-4440-8DC1-D2994A3BB0BD}" ShortID="533989490">
+									<PropertyList>
+										<Property Name="UserAuxSendVolume0" Type="Real64" Value="-108"/>
+									</PropertyList>
+								</CustomState>
 							</CustomState>
 							<CustomState>
 								<StateRef Name="SnowForest" ID="{90FEEDB4-338A-4C9A-931E-C1181EC6F30D}"/>

@@ -36,6 +36,17 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="Play_SFX_Cave_Magical_Loop" ID="{3C43CF16-3735-4517-BE65-21799CC5B6F6}">
+					<ChildrenList>
+						<Action Name="" ID="{68B98887-2D06-49C0-990B-C0BC924DB57C}" ShortID="59218539">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="SFX_Cave_Magical_Loop" ID="{FF638289-7C8C-4D95-A373-DAF7B69B1F7E}" WorkUnitID="{C5C83772-57DE-4A51-81B8-B3800B6DFEBA}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

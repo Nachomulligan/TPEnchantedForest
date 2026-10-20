@@ -17,20 +17,24 @@
 							<ObjectRef Name="Play_SWC_Hit" ID="{51DCA87E-F8A5-45B6-AC4A-C23911402253}" WorkUnitID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}"/>
 							<Position X="2" Y="0"/>
 						</Module>
+						<Module>
+							<ObjectRef Name="Play_SFX_Cave_Magical_Loop" ID="{3C43CF16-3735-4517-BE65-21799CC5B6F6}" WorkUnitID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}"/>
+							<Position X="3" Y="0"/>
+						</Module>
 					</ModuleList>
 					<RTPCValueList ShowAll="true">
 						<RTPCValue>
 							<GameParameterRef Name="Time" ID="{F8725EF8-5FE8-4189-82BA-2390DABE2270}"/>
-							<Value>20.1</Value>
+							<Value>24</Value>
 						</RTPCValue>
 					</RTPCValueList>
 					<CurrentStateList ShowAll="true">
-						<CurrentStateRef Name="Cave" ID="{EB98746E-07CF-43CD-B3EE-7D36F77279FF}"/>
+						<CurrentStateRef Name="Hut" ID="{4EFE526E-7D76-4135-BC04-C22DC500AE76}"/>
 					</CurrentStateList>
 					<CurrentSwitchList ShowAll="true">
-						<CurrentSwitchRef Name="Night" ID="{4B1534ED-3D62-40B8-BA00-94A08916AFCC}"/>
+						<CurrentSwitchRef Name="Day" ID="{518B0A39-6519-425D-875F-76BAC3311F2A}"/>
 						<CurrentSwitchRef Name="OneHit" ID="{63AEA4FA-A2E3-4F93-A107-3F4B1012F74C}"/>
-						<CurrentSwitchRef Name="Gravel" ID="{DFAE13D6-B799-4708-AE4E-2CE78F8E3A0C}"/>
+						<CurrentSwitchRef Name="Dirt" ID="{D73832C3-2D60-445C-A55D-272A023FACC2}"/>
 					</CurrentSwitchList>
 				</SoundcasterSession>
 			</ChildrenList>

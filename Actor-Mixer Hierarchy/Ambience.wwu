@@ -6,6 +6,9 @@
 				<Folder Name="Ambience" ID="{AEDADFAF-A4AB-44A2-93A3-E715C65099C9}" ShortID="534927973">
 					<ChildrenList>
 						<BlendContainer Name="BLD_Amb_EncForest_Time" ID="{C1A24732-4BE7-4BCF-8193-02BC25D11B64}" ShortID="904653079">
+							<PropertyList>
+								<Property Name="BlendBehavior" Type="int16" Value="1"/>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
@@ -16,6 +19,9 @@
 							</ReferenceList>
 							<ChildrenList>
 								<BlendContainer Name="BLD_Amb_EncForest_Day" ID="{33BA1197-F3DF-425E-830C-BB3531857A8A}" ShortID="717775888">
+									<PropertyList>
+										<Property Name="BlendBehavior" Type="int16" Value="1"/>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
@@ -458,7 +464,7 @@
 												<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
 												<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
 												<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="1"/>
-												<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="10">
+												<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="13">
 													<ModifierList>
 														<ModifierInfo>
 															<Modifier Name="" ID="{8A2AFE9F-8E99-46B0-B316-3F4B6491112A}">
@@ -2255,6 +2261,7 @@
 								</BlendContainer>
 								<BlendContainer Name="BLD_Amb_EncForest_Night" ID="{B4B75890-3AA6-4181-941B-8F1D86ABD2A8}" ShortID="629848856">
 									<PropertyList>
+										<Property Name="BlendBehavior" Type="int16" Value="1"/>
 										<Property Name="Volume" Type="Real64">
 											<ModifierList>
 												<ModifierInfo>
