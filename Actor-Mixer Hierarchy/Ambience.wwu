@@ -1689,6 +1689,9 @@
 										<RandomSequenceContainer Name="RND_Amb_EncForest_Evening_WingFlutters" ID="{D7FE2DBB-4D91-4DE7-B4E0-6EB77FFDC348}" ShortID="251873945">
 											<PropertyList>
 												<Property Name="InitialDelay" Type="Real64">
+													<ValueList>
+														<Value>13</Value>
+													</ValueList>
 													<ModifierList>
 														<ModifierInfo>
 															<Modifier Name="" ID="{F01DAC4C-CA06-4662-9A18-E4CAD9234CAF}">
