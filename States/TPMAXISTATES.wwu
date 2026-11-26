@@ -4,6 +4,10 @@
 		<WorkUnit Name="TPMAXISTATES" ID="{571FC6FF-76AE-4E3F-8EDC-C00C029993FA}" PersistMode="Standalone">
 			<ChildrenList>
 				<StateGroup Name="StateSet" ID="{A22C691C-67A9-43AA-9EB0-2A440E678764}">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="6"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
 					<ChildrenList>
 						<State Name="None" ID="{FD9E8F4E-894E-4B0E-921D-C4266997C2DA}"/>
 						<State Name="Forest" ID="{82E67A56-8BB5-4D5C-B784-05EFE024DD4D}"/>

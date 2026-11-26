@@ -32,7 +32,7 @@
 						<CurrentStateRef Name="None" ID="{FD9E8F4E-894E-4B0E-921D-C4266997C2DA}"/>
 					</CurrentStateList>
 					<CurrentSwitchList ShowAll="true">
-						<CurrentSwitchRef Name="TwoHit" ID="{ACCA5BFF-597D-43AF-91A7-AE516601D99D}"/>
+						<CurrentSwitchRef Name="OneHit" ID="{63AEA4FA-A2E3-4F93-A107-3F4B1012F74C}"/>
 						<CurrentSwitchRef Name="Dirt" ID="{D73832C3-2D60-445C-A55D-272A023FACC2}"/>
 					</CurrentSwitchList>
 				</SoundcasterSession>
