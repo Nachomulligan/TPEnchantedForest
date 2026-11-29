@@ -70,6 +70,7 @@
 				</SwitchGroup>
 				<SwitchGroup Id="2385628198" Name="Footsteps">
 					<Switches>
+						<Switch Id="2144363834" Name="Rock"/>
 						<Switch Id="2185786256" Name="Gravel"/>
 						<Switch Id="2195636714" Name="Dirt"/>
 						<Switch Id="2654748154" Name="Water"/>
@@ -206,17 +207,13 @@
 				</AcousticTexture>
 			</AcousticTextures>
 		</SoundBank>
-		<SoundBank Id="3161908922" Type="User" Language="SFX" Hash="{E72BDE51-BE0B-B15A-0998-A92174AE9220}">
+		<SoundBank Id="3161908922" Type="User" Language="SFX" Hash="{37B398B0-6DB0-8584-A5AC-D62C28DBD574}">
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
 			<Media>
 				<File Id="498139" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Water\270417__littlerobotsoundfactory__footstep_dirt_06.wav</ShortName>
 					<CachePath>SFX/Water/270417__littlerobotsoundfactory__footstep_dirt_06_818F3B66.wem</CachePath>
-				</File>
-				<File Id="10025453" Language="SFX" Streaming="false" Location="Memory">
-					<ShortName>Sonidos TP sonido\Day\Fauna\Chapoteo\524524__veromarengere__water-splash-in-lake-05.wav</ShortName>
-					<CachePath>SFX/Sonidos TP sonido/Day/Fauna/Chapoteo/524524__veromarengere__water-splash-in-lake-05_BC9C5E0C.wem</CachePath>
 				</File>
 				<File Id="24788184" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Cricket_Sound_Effect.wav</ShortName>
@@ -245,10 +242,6 @@
 				<File Id="79276471" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Sonidos TP sonido\Day\Fauna\Pajaros\413656__alegemaate__synth-birds.wav</ShortName>
 					<CachePath>SFX/Sonidos TP sonido/Day/Fauna/Pajaros/413656__alegemaate__synth-birds_818F3B66.wem</CachePath>
-				</File>
-				<File Id="80865282" Language="SFX" Streaming="false" Location="Memory">
-					<ShortName>Sonidos TP sonido\Day\Fauna\Chapoteo\524524__veromarengere__water-splash-in-lake-05.wav</ShortName>
-					<CachePath>SFX/Sonidos TP sonido/Day/Fauna/Chapoteo/524524__veromarengere__water-splash-in-lake-05_A5C8B10C.wem</CachePath>
 				</File>
 				<File Id="89665793" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>1hit\413174__micahlg__male_hurt11.wav</ShortName>
@@ -286,17 +279,13 @@
 					<ShortName>Sonidos TP sonido\Day\Magia\Sonidos ocasionales\samuelfjohanns-creepy-ambient-7539.wav</ShortName>
 					<CachePath>SFX/Sonidos TP sonido/Day/Magia/Sonidos ocasionales/samuelfjohanns-creepy-ambient-7539_57C91617.wem</CachePath>
 				</File>
+				<File Id="194129143" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>footsteps rock.wav</ShortName>
+					<CachePath>SFX/footsteps rock_EB88D991.wem</CachePath>
+				</File>
 				<File Id="221576657" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Dirt\270415__littlerobotsoundfactory__footstep_dirt_00.wav</ShortName>
 					<CachePath>SFX/Dirt/270415__littlerobotsoundfactory__footstep_dirt_00_818F3B66.wem</CachePath>
-				</File>
-				<File Id="229018140" Language="SFX" Streaming="false" Location="Memory">
-					<ShortName>stream noche.wav</ShortName>
-					<CachePath>SFX/stream noche_CFD610AC.wem</CachePath>
-				</File>
-				<File Id="232939701" Language="SFX" Streaming="false" Location="Memory">
-					<ShortName>stream tarde.wav</ShortName>
-					<CachePath>SFX/stream tarde_113CC8B6.wem</CachePath>
 				</File>
 				<File Id="244765434" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>1hit\413177__micahlg__male_hurt3.wav</ShortName>
@@ -362,6 +351,10 @@
 					<ShortName>leaves and wind.wav</ShortName>
 					<CachePath>SFX/leaves and wind_04D37D01.wem</CachePath>
 				</File>
+				<File Id="502032014" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>footsteps rock.wav</ShortName>
+					<CachePath>SFX/footsteps rock_254F7481.wem</CachePath>
+				</File>
 				<File Id="503668272" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Sonidos TP sonido\Day\Magia\Tintineos o campanas\54_Mysterious_Ringing_DELTARUNE_Chapter_34_Soundtrack_-_Toby_Fox.wav</ShortName>
 					<CachePath>SFX/Sonidos TP sonido/Day/Magia/Tintineos o campanas/54_Mysterious_Ringing_DELTARUNE_Chapter_34_Soundtrack_-_Toby_Fox_64BE0945.wem</CachePath>
@@ -373,10 +366,6 @@
 				<File Id="541293447" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Sonidos TP sonido\Day\Magia\Tintineos o campanas\353501__inspectorj__ambience-wind-chimes-a.wav</ShortName>
 					<CachePath>SFX/Sonidos TP sonido/Day/Magia/Tintineos o campanas/353501__inspectorj__ambience-wind-chimes-a_76C75EE6.wem</CachePath>
-				</File>
-				<File Id="546419824" Language="SFX" Streaming="false" Location="Memory">
-					<ShortName>Sonidos TP sonido\Day\Fauna\Chapoteo\524524__veromarengere__water-splash-in-lake-05.wav</ShortName>
-					<CachePath>SFX/Sonidos TP sonido/Day/Fauna/Chapoteo/524524__veromarengere__water-splash-in-lake-05_33ED69F1.wem</CachePath>
 				</File>
 				<File Id="546678884" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Water\270415__littlerobotsoundfactory__footstep_dirt_00.wav</ShortName>
@@ -426,6 +415,10 @@
 					<ShortName>footsteps_grass_single_02.wav</ShortName>
 					<CachePath>SFX/footsteps_grass_single_02_818F3B66.wem</CachePath>
 				</File>
+				<File Id="679034369" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>footsteps rock.wav</ShortName>
+					<CachePath>SFX/footsteps rock_21761534.wem</CachePath>
+				</File>
 				<File Id="722043113" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Gravel\384879__ali_6868__right-gravel-footstep-3.wav</ShortName>
 					<CachePath>SFX/Gravel/384879__ali_6868__right-gravel-footstep-3_818F3B66.wem</CachePath>
@@ -441,6 +434,10 @@
 				<File Id="751488914" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Sonidos TP sonido\Day\Magia\Tintineos o campanas\54_Mysterious_Ringing_DELTARUNE_Chapter_34_Soundtrack_-_Toby_Fox.wav</ShortName>
 					<CachePath>SFX/Sonidos TP sonido/Day/Magia/Tintineos o campanas/54_Mysterious_Ringing_DELTARUNE_Chapter_34_Soundtrack_-_Toby_Fox_DFD9D291.wem</CachePath>
+				</File>
+				<File Id="766716320" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>footsteps rock.wav</ShortName>
+					<CachePath>SFX/footsteps rock_0FDAADA0.wem</CachePath>
 				</File>
 				<File Id="773945891" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Dirt\270416__littlerobotsoundfactory__footstep_dirt_07.wav</ShortName>
@@ -486,14 +483,6 @@
 					<ShortName>755751__profquad__cricket.wav</ShortName>
 					<CachePath>SFX/755751__profquad__cricket_818F3B66.wem</CachePath>
 				</File>
-				<File Id="903425724" Language="SFX" Streaming="false" Location="Memory">
-					<ShortName>Sonidos TP sonido\Day\Fauna\Chapoteo\524524__veromarengere__water-splash-in-lake-05.wav</ShortName>
-					<CachePath>SFX/Sonidos TP sonido/Day/Fauna/Chapoteo/524524__veromarengere__water-splash-in-lake-05_92DF505B.wem</CachePath>
-				</File>
-				<File Id="905032014" Language="SFX" Streaming="false" Location="Memory">
-					<ShortName>Sonidos TP sonido\Day\Base\Agua_de_Arroyo_-_Sound_FX.wav</ShortName>
-					<CachePath>SFX/Sonidos TP sonido/Day/Base/Agua_de_Arroyo_-_Sound_FX_5CFBE806.wem</CachePath>
-				</File>
 				<File Id="934508381" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Minos_sounds.wav</ShortName>
 					<CachePath>SFX/Minos_sounds_ACEEAF81.wem</CachePath>
@@ -518,10 +507,6 @@
 					<ShortName>Sonidos TP sonido\Day\Base\leaves_rustling_-_sound_effect.wav</ShortName>
 					<CachePath>SFX/Sonidos TP sonido/Day/Base/leaves_rustling_-_sound_effect_9146BA6E.wem</CachePath>
 				</File>
-				<File Id="1004001803" Language="SFX" Streaming="false" Location="Memory">
-					<ShortName>Sonidos TP sonido\Day\Fauna\Chapoteo\524524__veromarengere__water-splash-in-lake-05.wav</ShortName>
-					<CachePath>SFX/Sonidos TP sonido/Day/Fauna/Chapoteo/524524__veromarengere__water-splash-in-lake-05_223198FA.wem</CachePath>
-				</File>
 				<File Id="1017987001" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>3hit\413176__micahlg__male_hurt1.wav</ShortName>
 					<CachePath>SFX/3hit/413176__micahlg__male_hurt1_818F3B66.wem</CachePath>
@@ -542,21 +527,17 @@
 			<Events>
 				<Event Id="944363177" Name="Play_BLD_Amb_EncForest_Time" DurationType="Infinite">
 					<MediaRefs>
-						<MediaRef Id="10025453"/>
 						<MediaRef Id="24788184"/>
 						<MediaRef Id="65510816"/>
 						<MediaRef Id="68167276"/>
 						<MediaRef Id="71544957"/>
 						<MediaRef Id="79276471"/>
-						<MediaRef Id="80865282"/>
 						<MediaRef Id="112933852"/>
 						<MediaRef Id="144945965"/>
 						<MediaRef Id="153925153"/>
 						<MediaRef Id="156654950"/>
 						<MediaRef Id="179106115"/>
 						<MediaRef Id="186487830"/>
-						<MediaRef Id="229018140"/>
-						<MediaRef Id="232939701"/>
 						<MediaRef Id="280356854"/>
 						<MediaRef Id="319728508"/>
 						<MediaRef Id="360659696"/>
@@ -569,7 +550,6 @@
 						<MediaRef Id="503668272"/>
 						<MediaRef Id="513584389"/>
 						<MediaRef Id="541293447"/>
-						<MediaRef Id="546419824"/>
 						<MediaRef Id="546930113"/>
 						<MediaRef Id="566656679"/>
 						<MediaRef Id="573500121"/>
@@ -589,13 +569,10 @@
 						<MediaRef Id="892242232"/>
 						<MediaRef Id="896951227"/>
 						<MediaRef Id="901545379"/>
-						<MediaRef Id="903425724"/>
-						<MediaRef Id="905032014"/>
 						<MediaRef Id="934508381"/>
 						<MediaRef Id="941785542"/>
 						<MediaRef Id="947877543"/>
 						<MediaRef Id="988789569"/>
-						<MediaRef Id="1004001803"/>
 						<MediaRef Id="1054385098"/>
 						<MediaRef Id="1059575206"/>
 					</MediaRefs>
@@ -608,7 +585,7 @@
 						<AuxBusRef Id="2425890738" Name="RVB1"/>
 					</AuxBusRefs>
 				</Event>
-				<Event Id="1768203275" Name="Play_SWC_Footsteps" DurationType="OneShot" DurationMin="0.19508797" DurationMax="1.1892071">
+				<Event Id="1768203275" Name="Play_SWC_Footsteps" DurationType="OneShot" DurationMin="0.19508797" DurationMax="1.5117605">
 					<AuxBusRefs>
 						<AuxBusRef Id="2425890738" Name="RVB1"/>
 					</AuxBusRefs>
@@ -641,6 +618,15 @@
 							</MediaRefs>
 						</SwitchContainer>
 						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="2385628198" Id="2144363834"/>
+							<MediaRefs>
+								<MediaRef Id="194129143"/>
+								<MediaRef Id="502032014"/>
+								<MediaRef Id="679034369"/>
+								<MediaRef Id="766716320"/>
+							</MediaRefs>
+						</SwitchContainer>
+						<SwitchContainer>
 							<SwitchValue GroupType="Switch" GroupId="2385628198" Id="2185786256"/>
 							<MediaRefs>
 								<MediaRef Id="42831959"/>
@@ -651,7 +637,7 @@
 						</SwitchContainer>
 					</SwitchContainers>
 				</Event>
-				<Event Id="1834112345" Name="Play_SWC_Hit" DurationType="Infinite">
+				<Event Id="1834112345" Name="Play_SWC_Hit" DurationType="OneShot" DurationMin="0.35066748" DurationMax="0.8856247">
 					<AuxBusRefs>
 						<AuxBusRef Id="2425890738" Name="RVB1"/>
 					</AuxBusRefs>
@@ -696,6 +682,7 @@
 				</SwitchGroup>
 				<SwitchGroup Id="2385628198" Name="Footsteps">
 					<Switches>
+						<Switch Id="2144363834" Name="Rock"/>
 						<Switch Id="2185786256" Name="Gravel"/>
 						<Switch Id="2195636714" Name="Dirt"/>
 						<Switch Id="2654748154" Name="Water"/>
@@ -705,5 +692,5 @@
 			</SwitchGroups>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{123D2537-87AC-D670-AC7E-1450BD6F23FE}</FileHash>
+	<FileHash>{6DCD07B5-512B-E58C-17D0-6007F9D4D7AC}</FileHash>
 </SoundBanksInfo>

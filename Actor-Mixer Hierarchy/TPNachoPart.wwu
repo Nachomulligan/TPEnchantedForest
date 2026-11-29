@@ -38,6 +38,13 @@
 							<PropertyList>
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 								<Property Name="OverrideUserAuxSends" Type="bool" Value="True"/>
+								<Property Name="Volume" Type="Real64">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{A21B3FD0-21F3-444C-A9DC-7537A50192FE}"/>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
@@ -756,9 +763,216 @@
 								</CustomStateList>
 							</StateInfo>
 						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="RND_Footsteps_Rock" ID="{B145F636-6A7C-420F-92F2-49162B18D2ED}" ShortID="638257277">
+							<PropertyList>
+								<Property Name="OverrideOutput" Type="bool" Value="True"/>
+								<Property Name="OverrideUserAuxSends" Type="bool" Value="True"/>
+								<Property Name="Pitch" Type="int32">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{19D15F2C-9904-4CCC-A805-65411B595F37}">
+												<PropertyList>
+													<Property Name="Max" Type="Real64" Value="300"/>
+													<Property Name="Min" Type="Real64" Value="-300"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-5</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="REVERBS" ID="{5790F3F5-1D8A-4295-9EDF-06FA7FA542A9}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+								</Reference>
+								<Reference Name="UserAuxSend0">
+									<ObjectRef Name="RVB1" ID="{9469E4A8-5874-44E7-BA45-DFE58494374A}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="SFX_Footsteps_Rock_01" ID="{80B10BC3-F35B-4D6C-9128-9E166EBA84E3}" ShortID="178740943">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+										</Reference>
+										<Reference Name="UserAuxSend0">
+											<ObjectRef Name="RVB1" ID="{9469E4A8-5874-44E7-BA45-DFE58494374A}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="footsteps rock" ID="{FFFEA751-2EF1-40EB-A1FA-3768E17D98B9}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.924533825338251"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>footsteps rock.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="766716320"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="footsteps rock" ID="{FFFEA751-2EF1-40EB-A1FA-3768E17D98B9}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_Footsteps_Rock_02" ID="{23163932-9FFB-4168-9C96-00ADE85C7FB9}" ShortID="534741956">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+										</Reference>
+										<Reference Name="UserAuxSend0">
+											<ObjectRef Name="RVB1" ID="{9469E4A8-5874-44E7-BA45-DFE58494374A}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="footsteps rock" ID="{88C41F15-FE9E-4A7A-863F-8319612A0181}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="1.01533625461255"/>
+												<Property Name="TrimEnd" Type="Real64" Value="2.13798447109471"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>footsteps rock.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="679034369"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="footsteps rock" ID="{88C41F15-FE9E-4A7A-863F-8319612A0181}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_Footsteps_Rock_03" ID="{26A34C82-E172-4559-909A-086B16621251}" ShortID="677133820">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+										</Reference>
+										<Reference Name="UserAuxSend0">
+											<ObjectRef Name="RVB1" ID="{9469E4A8-5874-44E7-BA45-DFE58494374A}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="footsteps rock" ID="{B08D4CC7-B4E1-4DB0-96D2-8A3365456F00}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="2.14623923739238"/>
+												<Property Name="TrimEnd" Type="Real64" Value="3.41747324723247"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>footsteps rock.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="502032014"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="footsteps rock" ID="{B08D4CC7-B4E1-4DB0-96D2-8A3365456F00}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFX_Footsteps_Rock_04" ID="{7B92310A-334C-4E35-AA30-16A696B35220}" ShortID="654796126">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+										</Reference>
+										<Reference Name="UserAuxSend0">
+											<ObjectRef Name="RVB1" ID="{9469E4A8-5874-44E7-BA45-DFE58494374A}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="footsteps rock" ID="{CF724D4E-09FB-4D51-92A4-FA85E023F170}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="4.75474538745387"/>
+												<Property Name="TrimEnd" Type="Real64" Value="5.39861715867158"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>footsteps rock.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="194129143"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="footsteps rock" ID="{CF724D4E-09FB-4D51-92A4-FA85E023F170}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+							<StateInfo>
+								<StatePropertyList>
+									<Property Name="Highpass"/>
+									<Property Name="Lowpass"/>
+									<Property Name="MakeUpGain"/>
+									<Property Name="Pitch"/>
+									<Property Name="UserAuxSendVolume0"/>
+									<Property Name="Volume"/>
+								</StatePropertyList>
+								<StateGroupList>
+									<StateGroupInfo>
+										<StateGroupRef Name="StateSet" ID="{A22C691C-67A9-43AA-9EB0-2A440E678764}"/>
+									</StateGroupInfo>
+								</StateGroupList>
+								<CustomStateList>
+									<CustomState>
+										<StateRef Name="Hut" ID="{4EFE526E-7D76-4135-BC04-C22DC500AE76}"/>
+										<CustomState Name="" ID="{284CFDF7-871B-410E-9B5F-715B96BFE1A7}" ShortID="906085088"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Cave" ID="{EB98746E-07CF-43CD-B3EE-7D36F77279FF}"/>
+										<CustomState Name="" ID="{E7476E82-D3F8-45FA-A3EF-5F7923716368}" ShortID="1017225037">
+											<PropertyList>
+												<Property Name="UserAuxSendVolume0" Type="Real64" Value="8"/>
+											</PropertyList>
+										</CustomState>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="SwampForest" ID="{46693CF9-9D16-4824-8BD4-17B694560B72}"/>
+										<CustomState Name="" ID="{3D86A4BB-D78D-4AC5-B87C-AFD5BD80C104}" ShortID="641387043"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="None" ID="{FD9E8F4E-894E-4B0E-921D-C4266997C2DA}"/>
+										<CustomState Name="" ID="{4D44E1D7-ECD5-42E1-8A40-98D56D2BE5F7}" ShortID="902744918">
+											<PropertyList>
+												<Property Name="UserAuxSendVolume0" Type="Real64" Value="-108"/>
+											</PropertyList>
+										</CustomState>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="SnowForest" ID="{90FEEDB4-338A-4C9A-931E-C1181EC6F30D}"/>
+										<CustomState Name="" ID="{40D0DCA2-89D6-4D02-BA65-9BB4C1155AEA}" ShortID="791090277"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Forest" ID="{82E67A56-8BB5-4D5C-B784-05EFE024DD4D}"/>
+										<CustomState Name="" ID="{EEA21CAC-6E00-453C-89AD-435EA85FDABC}" ShortID="236155839"/>
+									</CustomState>
+								</CustomStateList>
+							</StateInfo>
+						</RandomSequenceContainer>
 					</ChildrenList>
 					<GroupingInfo>
 						<GroupingBehaviorList>
+							<GroupingBehavior>
+								<ItemRef Name="RND_Footsteps_Rock" ID="{B145F636-6A7C-420F-92F2-49162B18D2ED}"/>
+							</GroupingBehavior>
 							<GroupingBehavior>
 								<ItemRef Name="RND_Footsteps_Water" ID="{6819B057-D7AA-4584-9A66-BCF53F42F50B}"/>
 							</GroupingBehavior>
@@ -792,6 +1006,12 @@
 								</ItemList>
 							</Grouping>
 							<Grouping>
+								<SwitchRef Name="Rock" ID="{47BAF0D2-8998-41DE-A8FD-8D695AA39701}"/>
+								<ItemList>
+									<ItemRef Name="RND_Footsteps_Rock" ID="{B145F636-6A7C-420F-92F2-49162B18D2ED}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
 								<SwitchRef Name="Gravel" ID="{DFAE13D6-B799-4708-AE4E-2CE78F8E3A0C}"/>
 								<ItemList>
 									<ItemRef Name="RND_Footsteps_Gravel" ID="{BCB722EB-3BFA-4B6D-82C7-8D8EF4C12E5E}"/>
@@ -801,9 +1021,6 @@
 					</GroupingInfo>
 				</SwitchContainer>
 				<SwitchContainer Name="SWC_Hit" ID="{81E503FE-9549-4C6D-AB2A-0CC98BBA72FB}" ShortID="476395987">
-					<PropertyList>
-						<Property Name="SwitchBehavior" Type="int16" Value="1"/>
-					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>

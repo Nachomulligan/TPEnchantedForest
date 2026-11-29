@@ -25,7 +25,7 @@
 					<RTPCValueList ShowAll="true">
 						<RTPCValue>
 							<GameParameterRef Name="Time" ID="{F8725EF8-5FE8-4189-82BA-2390DABE2270}"/>
-							<Value>17.9</Value>
+							<Value>7.9</Value>
 						</RTPCValue>
 					</RTPCValueList>
 					<CurrentStateList ShowAll="true">
@@ -33,7 +33,7 @@
 					</CurrentStateList>
 					<CurrentSwitchList ShowAll="true">
 						<CurrentSwitchRef Name="OneHit" ID="{63AEA4FA-A2E3-4F93-A107-3F4B1012F74C}"/>
-						<CurrentSwitchRef Name="Dirt" ID="{D73832C3-2D60-445C-A55D-272A023FACC2}"/>
+						<CurrentSwitchRef Name="Rock" ID="{47BAF0D2-8998-41DE-A8FD-8D695AA39701}"/>
 					</CurrentSwitchList>
 				</SoundcasterSession>
 			</ChildrenList>

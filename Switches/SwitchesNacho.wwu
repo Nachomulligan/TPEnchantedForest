@@ -9,6 +9,7 @@
 						<Switch Name="Grass" ID="{4AD58890-0231-4C10-A31D-EDD0C9C1E0E0}"/>
 						<Switch Name="Gravel" ID="{DFAE13D6-B799-4708-AE4E-2CE78F8E3A0C}"/>
 						<Switch Name="Water" ID="{3AE6A7A0-50FE-443B-9E63-AD9EA9E85AD8}"/>
+						<Switch Name="Rock" ID="{47BAF0D2-8998-41DE-A8FD-8D695AA39701}"/>
 					</ChildrenList>
 				</SwitchGroup>
 				<SwitchGroup Name="Hit" ID="{C28219BC-1B63-467A-9FCF-CD76AABFB036}">

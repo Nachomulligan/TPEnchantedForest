@@ -69,6 +69,11 @@
 										</Sound>
 										<Sound Name="SFX_Amb_EncForest_Day_Stream_Loop" ID="{A1A9F3DC-C64D-45C3-BBA5-E922F6C6BAF5}" ShortID="839458429">
 											<PropertyList>
+												<Property Name="Inclusion" Type="bool">
+													<ValueList>
+														<Value>False</Value>
+													</ValueList>
+												</Property>
 												<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 												<Property Name="Volume" Type="Real64">
 													<ValueList>
@@ -445,6 +450,11 @@
 										</RandomSequenceContainer>
 										<RandomSequenceContainer Name="RND_Amb_EncForest_Day_WaterSplashes" ID="{264BD161-9957-488E-AC36-57B5FC17AF82}" ShortID="1020506764">
 											<PropertyList>
+												<Property Name="Inclusion" Type="bool">
+													<ValueList>
+														<Value>False</Value>
+													</ValueList>
+												</Property>
 												<Property Name="InitialDelay" Type="Real64">
 													<ValueList>
 														<Value>13</Value>
@@ -1427,6 +1437,11 @@
 										</Sound>
 										<Sound Name="SFX_Amb_EncForest_Evening_Stream_Loop" ID="{5B81DA11-91EB-4393-A369-E8B9179E1388}" ShortID="674170538">
 											<PropertyList>
+												<Property Name="Inclusion" Type="bool">
+													<ValueList>
+														<Value>False</Value>
+													</ValueList>
+												</Property>
 												<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 												<Property Name="Volume" Type="Real64">
 													<ValueList>
@@ -2284,6 +2299,11 @@
 									<ChildrenList>
 										<Sound Name="SFX_Amb_EncForest_Night_Stream_Loop" ID="{3A62D63A-CD12-4575-80AA-3CDBBAC76B04}" ShortID="1069131758">
 											<PropertyList>
+												<Property Name="Inclusion" Type="bool">
+													<ValueList>
+														<Value>False</Value>
+													</ValueList>
+												</Property>
 												<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 												<Property Name="Volume" Type="Real64">
 													<ValueList>
