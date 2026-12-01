@@ -25,11 +25,23 @@
 					<RTPCValueList ShowAll="true">
 						<RTPCValue>
 							<GameParameterRef Name="Time" ID="{F8725EF8-5FE8-4189-82BA-2390DABE2270}"/>
-							<Value>7.9</Value>
+							<Value>9.1</Value>
+						</RTPCValue>
+						<RTPCValue>
+							<GameParameterRef Name="Volume_SFX" ID="{FC0085C8-304F-47A1-8412-AF97A9634229}"/>
+							<Value>50</Value>
+						</RTPCValue>
+						<RTPCValue>
+							<GameParameterRef Name="Volume_Music" ID="{130FE3E3-3E4E-4B9B-96AC-B7BB65D5C717}"/>
+							<Value>50</Value>
+						</RTPCValue>
+						<RTPCValue>
+							<GameParameterRef Name="Volume_Ambience" ID="{403C854E-4F59-4F91-83ED-3F919DA030CD}"/>
+							<Value>13.1413612565445</Value>
 						</RTPCValue>
 					</RTPCValueList>
 					<CurrentStateList ShowAll="true">
-						<CurrentStateRef Name="None" ID="{872B36FD-EE5A-4381-AEDB-2DCE7DE95C02}"/>
+						<CurrentStateRef Name="Exploring" ID="{7867F5DD-1081-4E04-8D46-065891E04F93}"/>
 						<CurrentStateRef Name="None" ID="{FD9E8F4E-894E-4B0E-921D-C4266997C2DA}"/>
 						<CurrentStateRef Name="Alive" ID="{DDD3D667-FE33-41A7-8B52-2BF3DEDA7981}"/>
 					</CurrentStateList>

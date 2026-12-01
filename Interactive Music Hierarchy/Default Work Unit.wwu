@@ -63,6 +63,142 @@
 												</DestinationFadeIn>
 											</TransitionInfo>
 										</MusicTransition>
+										<MusicTransition Name="Transition" ID="{087473B2-1AB1-4A9B-946F-911FCF5EDFA9}">
+											<PropertyList>
+												<Property Name="DestinationContextType" Type="int16" Value="2"/>
+												<Property Name="EnableDestinationFadeIn" Type="bool" Value="True"/>
+												<Property Name="EnableSourceFadeOut" Type="bool" Value="True"/>
+												<Property Name="ExitSourceAt" Type="int16" Value="0"/>
+												<Property Name="SourceContextType" Type="int16" Value="2"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="DestinationContextObject">
+													<ObjectRef Name="MP_CombatMusic" ID="{56559E3F-DD01-4657-BDE1-D11A0431B99F}" WorkUnitID="{414936C4-B2AE-484E-9366-1502C7EF7138}"/>
+												</Reference>
+												<Reference Name="SourceContextObject">
+													<ObjectRef Name="MP_MenuMusic" ID="{3BAA655E-3094-46AA-BEF0-DFB5B2536594}" WorkUnitID="{414936C4-B2AE-484E-9366-1502C7EF7138}"/>
+												</Reference>
+											</ReferenceList>
+											<TransitionInfo>
+												<SourceFadeOut>
+													<MusicFade Name="Source Fade-out" ID="{99F11E79-3324-41EB-9D11-EE4C991BF3FB}">
+														<PropertyList>
+															<Property Name="FadeTime" Type="Real64" Value="1.5"/>
+															<Property Name="FadeType" Type="int16" Value="1"/>
+														</PropertyList>
+													</MusicFade>
+												</SourceFadeOut>
+												<DestinationFadeIn>
+													<MusicFade Name="Destination Fade-in" ID="{3407D10C-E26C-4D6F-88DB-F8AA66B4B177}">
+														<PropertyList>
+															<Property Name="FadeTime" Type="Real64" Value="1"/>
+														</PropertyList>
+													</MusicFade>
+												</DestinationFadeIn>
+											</TransitionInfo>
+										</MusicTransition>
+										<MusicTransition Name="Transition" ID="{21438F31-40E4-40CF-B696-BD98C01B5282}">
+											<PropertyList>
+												<Property Name="DestinationContextType" Type="int16" Value="2"/>
+												<Property Name="EnableDestinationFadeIn" Type="bool" Value="True"/>
+												<Property Name="EnableSourceFadeOut" Type="bool" Value="True"/>
+												<Property Name="ExitSourceAt" Type="int16" Value="0"/>
+												<Property Name="SourceContextType" Type="int16" Value="2"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="DestinationContextObject">
+													<ObjectRef Name="MP_MainMusic" ID="{93F64161-AE0E-48C8-8E90-2F5BA5CA6224}" WorkUnitID="{414936C4-B2AE-484E-9366-1502C7EF7138}"/>
+												</Reference>
+												<Reference Name="SourceContextObject">
+													<ObjectRef Name="MP_MenuMusic" ID="{3BAA655E-3094-46AA-BEF0-DFB5B2536594}" WorkUnitID="{414936C4-B2AE-484E-9366-1502C7EF7138}"/>
+												</Reference>
+											</ReferenceList>
+											<TransitionInfo>
+												<SourceFadeOut>
+													<MusicFade Name="Source Fade-out" ID="{E095E8F2-BF0B-4A97-AE21-3785C20B9933}">
+														<PropertyList>
+															<Property Name="FadeTime" Type="Real64" Value="1.5"/>
+															<Property Name="FadeType" Type="int16" Value="1"/>
+														</PropertyList>
+													</MusicFade>
+												</SourceFadeOut>
+												<DestinationFadeIn>
+													<MusicFade Name="Destination Fade-in" ID="{90352B9D-C7F9-4E90-84A2-30FBD5EAFD0E}">
+														<PropertyList>
+															<Property Name="FadeTime" Type="Real64" Value="1"/>
+														</PropertyList>
+													</MusicFade>
+												</DestinationFadeIn>
+											</TransitionInfo>
+										</MusicTransition>
+										<MusicTransition Name="Transition" ID="{4113102F-7395-4BB6-BA1C-526B933399B4}">
+											<PropertyList>
+												<Property Name="DestinationContextType" Type="int16" Value="2"/>
+												<Property Name="EnableDestinationFadeIn" Type="bool" Value="True"/>
+												<Property Name="EnableSourceFadeOut" Type="bool" Value="True"/>
+												<Property Name="ExitSourceAt" Type="int16" Value="0"/>
+												<Property Name="SourceContextType" Type="int16" Value="2"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="DestinationContextObject">
+													<ObjectRef Name="MP_MenuMusic" ID="{3BAA655E-3094-46AA-BEF0-DFB5B2536594}" WorkUnitID="{414936C4-B2AE-484E-9366-1502C7EF7138}"/>
+												</Reference>
+												<Reference Name="SourceContextObject">
+													<ObjectRef Name="MP_MainMusic" ID="{93F64161-AE0E-48C8-8E90-2F5BA5CA6224}" WorkUnitID="{414936C4-B2AE-484E-9366-1502C7EF7138}"/>
+												</Reference>
+											</ReferenceList>
+											<TransitionInfo>
+												<SourceFadeOut>
+													<MusicFade Name="Source Fade-out" ID="{56E4DFC1-EF28-4309-8C49-8944106D4783}">
+														<PropertyList>
+															<Property Name="FadeTime" Type="Real64" Value="1.5"/>
+															<Property Name="FadeType" Type="int16" Value="1"/>
+														</PropertyList>
+													</MusicFade>
+												</SourceFadeOut>
+												<DestinationFadeIn>
+													<MusicFade Name="Destination Fade-in" ID="{2D1CE255-45C2-4697-98C1-DCA074A1DF4F}">
+														<PropertyList>
+															<Property Name="FadeTime" Type="Real64" Value="1"/>
+														</PropertyList>
+													</MusicFade>
+												</DestinationFadeIn>
+											</TransitionInfo>
+										</MusicTransition>
+										<MusicTransition Name="Transition" ID="{809424E8-737F-4EAA-871C-7C6CEB3467B6}">
+											<PropertyList>
+												<Property Name="DestinationContextType" Type="int16" Value="2"/>
+												<Property Name="EnableDestinationFadeIn" Type="bool" Value="True"/>
+												<Property Name="EnableSourceFadeOut" Type="bool" Value="True"/>
+												<Property Name="ExitSourceAt" Type="int16" Value="0"/>
+												<Property Name="SourceContextType" Type="int16" Value="2"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="DestinationContextObject">
+													<ObjectRef Name="MP_MainMusic" ID="{93F64161-AE0E-48C8-8E90-2F5BA5CA6224}" WorkUnitID="{414936C4-B2AE-484E-9366-1502C7EF7138}"/>
+												</Reference>
+												<Reference Name="SourceContextObject">
+													<ObjectRef Name="MP_CombatMusic" ID="{56559E3F-DD01-4657-BDE1-D11A0431B99F}" WorkUnitID="{414936C4-B2AE-484E-9366-1502C7EF7138}"/>
+												</Reference>
+											</ReferenceList>
+											<TransitionInfo>
+												<SourceFadeOut>
+													<MusicFade Name="Source Fade-out" ID="{B283909E-A3D0-4A95-A823-C46E27C1F36E}">
+														<PropertyList>
+															<Property Name="FadeTime" Type="Real64" Value="1.5"/>
+															<Property Name="FadeType" Type="int16" Value="1"/>
+														</PropertyList>
+													</MusicFade>
+												</SourceFadeOut>
+												<DestinationFadeIn>
+													<MusicFade Name="Destination Fade-in" ID="{D16B97A4-1D60-496E-9F85-434EF5FDE196}">
+														<PropertyList>
+															<Property Name="FadeTime" Type="Real64" Value="1"/>
+														</PropertyList>
+													</MusicFade>
+												</DestinationFadeIn>
+											</TransitionInfo>
+										</MusicTransition>
 										<MusicTransition Name="Group" ID="{4735B8CA-CCF0-4970-A8E4-DBBAC8100F16}">
 											<PropertyList>
 												<Property Name="IsFolder" Type="bool" Value="True"/>
@@ -79,7 +215,7 @@
 											</PropertyList>
 											<ReferenceList>
 												<Reference Name="DestinationContextObject">
-													<ObjectRef Name="MP_MainMusic" ID="{93F64161-AE0E-48C8-8E90-2F5BA5CA6224}" WorkUnitID="{414936C4-B2AE-484E-9366-1502C7EF7138}"/>
+													<ObjectRef Name="MP_MenuMusic" ID="{3BAA655E-3094-46AA-BEF0-DFB5B2536594}" WorkUnitID="{414936C4-B2AE-484E-9366-1502C7EF7138}"/>
 												</Reference>
 												<Reference Name="SourceContextObject">
 													<ObjectRef Name="MP_CombatMusic" ID="{56559E3F-DD01-4657-BDE1-D11A0431B99F}" WorkUnitID="{414936C4-B2AE-484E-9366-1502C7EF7138}"/>
@@ -642,6 +778,139 @@
 								</MusicSegment>
 							</ChildrenList>
 						</MusicPlaylistContainer>
+						<MusicPlaylistContainer Name="MP_MenuMusic" ID="{3BAA655E-3094-46AA-BEF0-DFB5B2536594}" ShortID="297837878">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+								</Reference>
+								<Reference Name="PlaylistRoot">
+									<Custom>
+										<MusicPlaylistItem Name="" ID="{7D31D88F-9F8C-4BA6-951F-5AF89526A33F}" ShortID="281075026">
+											<ChildrenList>
+												<MusicPlaylistItem Name="" ID="{BE098B48-36A4-44C8-9CC6-CC63BE98A48E}" ShortID="218499828">
+													<PropertyList>
+														<Property Name="LoopCount" Type="int16" Value="0"/>
+														<Property Name="PlaylistItemType" Type="int16" Value="1"/>
+													</PropertyList>
+													<ReferenceList>
+														<Reference Name="Segment">
+															<ObjectRef Name="Magical Forest" ID="{245397DA-DD51-4DA7-BF66-5349F4DF2345}" WorkUnitID="{414936C4-B2AE-484E-9366-1502C7EF7138}"/>
+														</Reference>
+													</ReferenceList>
+												</MusicPlaylistItem>
+											</ChildrenList>
+										</MusicPlaylistItem>
+									</Custom>
+								</Reference>
+								<Reference Name="TransitionRoot">
+									<Custom>
+										<MusicTransition Name="Root" ID="{981BA9A9-D295-41BF-B38D-40FD274DB735}">
+											<PropertyList>
+												<Property Name="IsFolder" Type="bool" Value="True"/>
+											</PropertyList>
+											<ChildrenList>
+												<MusicTransition Name="Transition" ID="{72E3124B-BE35-4A6E-82EB-E76D898E6FC0}">
+													<TransitionInfo/>
+												</MusicTransition>
+											</ChildrenList>
+											<TransitionInfo/>
+										</MusicTransition>
+									</Custom>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<MusicSegment Name="Magical Forest" ID="{245397DA-DD51-4DA7-BF66-5349F4DF2345}" ShortID="397470221">
+									<PropertyList>
+										<Property Name="EndPosition" Type="Real64" Value="103384.625"/>
+										<Property Name="Tempo" Type="Real64" Value="86"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Music" ID="{0F5F4761-2B5C-43AB-A29A-BA4E6976A3A6}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<MusicTrack Name="Magical Forest" ID="{16FF2230-C991-4C41-8157-78041380C145}" ShortID="436641442">
+											<ReferenceList>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+												</Reference>
+												<Reference Name="TransitionRoot">
+													<Custom>
+														<MusicTransition Name="Root" ID="{5B243FA0-368C-4EA9-A45D-9DFA6E0554BA}">
+															<PropertyList>
+																<Property Name="IsFolder" Type="bool" Value="True"/>
+															</PropertyList>
+															<TransitionInfo/>
+														</MusicTransition>
+													</Custom>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="Magical Forest" ID="{9A158E02-C62A-41CF-9306-1381819F060D}">
+													<Language>SFX</Language>
+													<AudioFile>Magical Forest.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="614116145"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ObjectLists>
+												<ObjectList Name="Sequences">
+													<Reference>
+														<Local>
+															<MusicTrackSequence Name="" ID="{9D4C305F-461F-448B-AB13-3AFC87128BF9}">
+																<ObjectLists>
+																	<ObjectList Name="Clips">
+																		<Reference>
+																			<Local>
+																				<MusicClip Name="Magical Forest" ID="{B3A7E9E2-3D9D-497F-A3E8-9F1F487C9024}">
+																					<PropertyList>
+																						<Property Name="EndTrimOffset" Type="Real64" Value="103384.625"/>
+																						<Property Name="FadeInMode" Type="int16" Value="0"/>
+																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																					</PropertyList>
+																					<AudioSourceRef Name="Magical Forest" ID="{9A158E02-C62A-41CF-9306-1381819F060D}"/>
+																				</MusicClip>
+																			</Local>
+																		</Reference>
+																	</ObjectList>
+																</ObjectLists>
+															</MusicTrackSequence>
+														</Local>
+													</Reference>
+												</ObjectList>
+											</ObjectLists>
+										</MusicTrack>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Cues">
+											<Reference>
+												<Local>
+													<MusicCue Name="Entry Cue" ID="{AE89EE27-5A74-4506-9140-3F8351FA85BD}"/>
+												</Local>
+											</Reference>
+											<Reference>
+												<Local>
+													<MusicCue Name="Exit Cue" ID="{911871E6-6DB6-4A00-BEFD-5FF029A3729C}">
+														<PropertyList>
+															<Property Name="CueType" Type="int16" Value="1"/>
+															<Property Name="TimeMs" Type="Real64" Value="103384.625"/>
+														</PropertyList>
+													</MusicCue>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+								</MusicSegment>
+							</ChildrenList>
+						</MusicPlaylistContainer>
 					</ChildrenList>
 					<ObjectLists>
 						<ObjectList Name="Arguments">
@@ -710,6 +979,27 @@
 												</Reference>
 												<Reference>
 													<ObjectRef Name="SG_Gameplay" ID="{C5676DF6-39B8-4115-9705-40743D8FA7B2}" WorkUnitID="{BB7597B0-789C-4B5F-93A7-ABAD1367AB45}"/>
+												</Reference>
+											</ObjectList>
+										</ObjectLists>
+									</MultiSwitchEntry>
+								</Local>
+							</Reference>
+							<Reference>
+								<Local>
+									<MultiSwitchEntry Name="" ID="{ED6C9515-33E2-40AC-8B6E-88771EE31962}">
+										<ReferenceList>
+											<Reference Name="AudioNode">
+												<ObjectRef Name="MP_MenuMusic" ID="{3BAA655E-3094-46AA-BEF0-DFB5B2536594}" WorkUnitID="{414936C4-B2AE-484E-9366-1502C7EF7138}"/>
+											</Reference>
+										</ReferenceList>
+										<ObjectLists>
+											<ObjectList Name="EntryPath">
+												<Reference>
+													<ObjectRef Name="Alive" ID="{DDD3D667-FE33-41A7-8B52-2BF3DEDA7981}" WorkUnitID="{BB7597B0-789C-4B5F-93A7-ABAD1367AB45}"/>
+												</Reference>
+												<Reference>
+													<ObjectRef Name="Menu" ID="{08A8B342-6AD8-450A-B040-1A164A6B0EF6}" WorkUnitID="{BB7597B0-789C-4B5F-93A7-ABAD1367AB45}"/>
 												</Reference>
 											</ObjectList>
 										</ObjectLists>

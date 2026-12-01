@@ -74,6 +74,28 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="Play_RND_Jump" ID="{8828200F-AE56-4370-93DF-F1B8394E78DC}">
+					<ChildrenList>
+						<Action Name="" ID="{5A64388F-5240-47F8-8814-571EFC3AC882}" ShortID="771757693">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="RND_Jump" ID="{128B92FF-1081-4A96-9353-C18709ADEBF9}" WorkUnitID="{098F0FC7-53E6-4925-A4ED-0A2CD385A162}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_EatSFX" ID="{451B7530-E5AB-4A95-88E8-48B7296B17C0}">
+					<ChildrenList>
+						<Action Name="" ID="{F3EDA313-A604-4F99-9B1A-1991CC63ACA5}" ShortID="984287305">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="EatSFX" ID="{1328B8FD-D73B-4C00-A0FF-C3A90BC1F50A}" WorkUnitID="{098F0FC7-53E6-4925-A4ED-0A2CD385A162}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

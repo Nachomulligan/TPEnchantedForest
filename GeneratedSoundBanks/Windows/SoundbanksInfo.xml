@@ -9,7 +9,7 @@
 	</RootPaths>
 	<DialogueEvents/>
 	<SoundBanks>
-		<SoundBank Id="1355168291" Type="User" Language="SFX" Hash="{AA2B105C-E7B3-6DE9-F221-CBAF8CF3E9F6}">
+		<SoundBank Id="1355168291" Type="User" Language="SFX" Hash="{ED5BADBD-FCC2-295A-ED91-06205393844C}">
 			<ShortName>Init</ShortName>
 			<Path>Init.bnk</Path>
 			<Plugins>
@@ -38,6 +38,7 @@
 				</AuxBus>
 			</AuxBusses>
 			<GameParameters>
+				<GameParameter Id="269715282" Name="Volume_Ambience"/>
 				<GameParameter Id="822163944" Name="SS_Air_RPM"/>
 				<GameParameter Id="1029930033" Name="SS_Air_Fury"/>
 				<GameParameter Id="1351367891" Name="SS_Air_Fear"/>
@@ -46,8 +47,10 @@
 				<GameParameter Id="3002758120" Name="SS_Air_Freefall"/>
 				<GameParameter Id="3074696722" Name="SS_Air_Size"/>
 				<GameParameter Id="3203397129" Name="SS_Air_TimeOfDay"/>
+				<GameParameter Id="3673881719" Name="Volume_SFX"/>
 				<GameParameter Id="3715662592" Name="SS_Air_Storm"/>
 				<GameParameter Id="3847924954" Name="SS_Air_Presence"/>
+				<GameParameter Id="3891337659" Name="Volume_Music"/>
 				<GameParameter Id="4160247818" Name="SS_Air_Turbulence"/>
 			</GameParameters>
 			<StateGroups>
@@ -55,6 +58,7 @@
 					<States>
 						<State Id="748895195" Name="None"/>
 						<State Id="1823678183" Name="Exploring"/>
+						<State Id="2607556080" Name="Menu"/>
 						<State Id="2764240573" Name="Combat"/>
 					</States>
 				</StateGroup>
@@ -223,7 +227,7 @@
 				</AcousticTexture>
 			</AcousticTextures>
 		</SoundBank>
-		<SoundBank Id="3161908922" Type="User" Language="SFX" Hash="{EAE9D71E-7C69-127A-D005-9489A2713A12}">
+		<SoundBank Id="3161908922" Type="User" Language="SFX" Hash="{B11576EE-50A5-6B80-85AF-9DE7A8519134}">
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
 			<Media>
@@ -323,6 +327,10 @@
 					<ShortName>Sonidos TP sonido\Day\Magia\Tintineos o campanas\54_Mysterious_Ringing_DELTARUNE_Chapter_34_Soundtrack_-_Toby_Fox.wav</ShortName>
 					<CachePath>SFX/Sonidos TP sonido/Day/Magia/Tintineos o campanas/54_Mysterious_Ringing_DELTARUNE_Chapter_34_Soundtrack_-_Toby_Fox_256AE852.wem</CachePath>
 				</File>
+				<File Id="292467992" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>386044__taramg__jumpgroan001.wav</ShortName>
+					<CachePath>SFX/386044__taramg__jumpgroan001_818F3B66.wem</CachePath>
+				</File>
 				<File Id="302893854" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Water\270416__littlerobotsoundfactory__footstep_dirt_07.wav</ShortName>
 					<CachePath>SFX/Water/270416__littlerobotsoundfactory__footstep_dirt_07_818F3B66.wem</CachePath>
@@ -375,6 +383,10 @@
 					<ShortName>Cricket_Sound_Effect.wav</ShortName>
 					<CachePath>SFX/Cricket_Sound_Effect_1B6B0289.wem</CachePath>
 				</File>
+				<File Id="485534969" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>521253__maugusto_sfx__eatingsfx.wav</ShortName>
+					<CachePath>SFX/521253__maugusto_sfx__eatingsfx_818F3B66.wem</CachePath>
+				</File>
 				<File Id="499334046" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>leaves and wind.wav</ShortName>
 					<CachePath>SFX/leaves and wind_04D37D01.wem</CachePath>
@@ -426,6 +438,10 @@
 				<File Id="600194491" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Cricket_Noise_Sound_Effects.wav</ShortName>
 					<CachePath>SFX/Cricket_Noise_Sound_Effects_42B8F453.wem</CachePath>
+				</File>
+				<File Id="614116145" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Magical Forest.wav</ShortName>
+					<CachePath>SFX/Magical Forest_FBC78EF0.wem</CachePath>
 				</File>
 				<File Id="633105730" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Wendigo_Sounds.wav</ShortName>
@@ -495,6 +511,10 @@
 					<ShortName>Sonidos TP sonido\Day\Fauna\Pajaros\812024__qubodup__bird-asking-for-food.wav</ShortName>
 					<CachePath>SFX/Sonidos TP sonido/Day/Fauna/Pajaros/812024__qubodup__bird-asking-for-food_818F3B66.wem</CachePath>
 				</File>
+				<File Id="870905211" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>386043__taramg__jumpgroan002.wav</ShortName>
+					<CachePath>SFX/386043__taramg__jumpgroan002_818F3B66.wem</CachePath>
+				</File>
 				<File Id="892242232" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Sonidos TP sonido\Day\Fauna\Pajaros\416529__inspectorj__bird-whistling-single-robin-a.wav</ShortName>
 					<CachePath>SFX/Sonidos TP sonido/Day/Fauna/Pajaros/416529__inspectorj__bird-whistling-single-robin-a_B62D5C7D.wem</CachePath>
@@ -530,6 +550,10 @@
 				<File Id="958481815" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>LOOP_Enter_The_Tomb_Layer_3.wav</ShortName>
 					<CachePath>SFX/LOOP_Enter_The_Tomb_Layer_3_FBC78EF0.wem</CachePath>
+				</File>
+				<File Id="978281362" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>386050__taramg__jumpgroan003.wav</ShortName>
+					<CachePath>SFX/386050__taramg__jumpgroan003_818F3B66.wem</CachePath>
 				</File>
 				<File Id="985092070" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Gravel\384878__ali_6868__right-gravel-footstep-4.wav</ShortName>
@@ -609,6 +633,14 @@
 						<MediaRef Id="1059575206"/>
 					</MediaRefs>
 				</Event>
+				<Event Id="92406833" Name="Play_EatSFX" DurationType="OneShot" DurationMin="0.67490125" DurationMax="0.85032225">
+					<MediaRefs>
+						<MediaRef Id="485534969"/>
+					</MediaRefs>
+					<AuxBusRefs>
+						<AuxBusRef Id="2425890738" Name="RVB1"/>
+					</AuxBusRefs>
+				</Event>
 				<Event Id="2585308549" Name="Play_MS_Gameplay" DurationType="Infinite">
 					<SwitchContainers>
 						<SwitchContainer>
@@ -645,7 +677,28 @@
 								</SwitchContainer>
 							</Children>
 						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="State" GroupId="2804678473" Id="655265632"/>
+							<Children>
+								<SwitchContainer>
+									<SwitchValue GroupType="State" GroupId="622656662" Id="2607556080"/>
+									<MediaRefs>
+										<MediaRef Id="614116145"/>
+									</MediaRefs>
+								</SwitchContainer>
+							</Children>
+						</SwitchContainer>
 					</SwitchContainers>
+				</Event>
+				<Event Id="2655222125" Name="Play_RND_Jump" DurationType="OneShot" DurationMin="0.38795507" DurationMax="0.58882165">
+					<MediaRefs>
+						<MediaRef Id="292467992"/>
+						<MediaRef Id="870905211"/>
+						<MediaRef Id="978281362"/>
+					</MediaRefs>
+					<AuxBusRefs>
+						<AuxBusRef Id="2425890738" Name="RVB1"/>
+					</AuxBusRefs>
 				</Event>
 				<Event Id="490756411" Name="Play_SFX_Cave_Magical_Loop" DurationType="Infinite">
 					<MediaRefs>
@@ -747,6 +800,7 @@
 					<States>
 						<State Id="748895195" Name="None"/>
 						<State Id="1823678183" Name="Exploring"/>
+						<State Id="2607556080" Name="Menu"/>
 						<State Id="2764240573" Name="Combat"/>
 					</States>
 				</StateGroup>
@@ -778,5 +832,5 @@
 			</SwitchGroups>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{1BA39586-5D69-0A39-BD3C-7E0E1AA9C288}</FileHash>
+	<FileHash>{2B776874-4BFB-E98D-A599-9E8D1C9F6596}</FileHash>
 </SoundBanksInfo>

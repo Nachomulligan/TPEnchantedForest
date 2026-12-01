@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{A4C9A5B3-1984-4C14-908A-30D351DFB4A6}" SchemaVersion="119">
 	<GameParameters>
-		<WorkUnit Name="Default Work Unit" ID="{A4C9A5B3-1984-4C14-908A-30D351DFB4A6}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{A4C9A5B3-1984-4C14-908A-30D351DFB4A6}" PersistMode="Standalone">
+			<ChildrenList>
+				<GameParameter Name="Volume_Ambience" ID="{403C854E-4F59-4F91-83ED-3F919DA030CD}"/>
+				<GameParameter Name="Volume_Music" ID="{130FE3E3-3E4E-4B9B-96AC-B7BB65D5C717}"/>
+				<GameParameter Name="Volume_SFX" ID="{FC0085C8-304F-47A1-8412-AF97A9634229}"/>
+			</ChildrenList>
+		</WorkUnit>
 	</GameParameters>
 </WwiseDocument>

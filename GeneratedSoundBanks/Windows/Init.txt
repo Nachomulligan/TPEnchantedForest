@@ -6,6 +6,7 @@ State Group	ID	Name			Wwise Object Path	Notes
 State	ID	Name	State Group			Notes
 	748895195	None	SG_Gameplay			
 	1823678183	Exploring	SG_Gameplay			
+	2607556080	Menu	SG_Gameplay			
 	2764240573	Combat	SG_Gameplay			
 	491961918	Forest	StateSet			
 	646625300	Hut	StateSet			
@@ -18,6 +19,7 @@ State	ID	Name	State Group			Notes
 	2044049779	Dead	SG_Player			
 
 Game Parameter	ID	Name			Wwise Object Path	Notes
+	269715282	Volume_Ambience			\Default Work Unit\Volume_Ambience	
 	504532776	Brick			\Factory Acoustic Textures\Textures\Brick	
 	513139656	Mountain			\Factory Acoustic Textures\Textures\Mountain	
 	841620460	Concrete			\Factory Acoustic Textures\Textures\Concrete	
@@ -30,6 +32,8 @@ Game Parameter	ID	Name			Wwise Object Path	Notes
 	2928161104	Curtains			\Factory Acoustic Textures\Textures\Curtains	
 	3195498748	Cork_Tiles			\Factory Acoustic Textures\Textures\Cork_Tiles	
 	3670307564	Drywall			\Factory Acoustic Textures\Textures\Drywall	
+	3673881719	Volume_SFX			\Default Work Unit\Volume_SFX	
+	3891337659	Volume_Music			\Default Work Unit\Volume_Music	
 	4168643977	Acoustic_Banner			\Factory Acoustic Textures\Textures\Acoustic_Banner	
 	4262522749	Wood_Bright			\Factory Acoustic Textures\Textures\Wood_Bright	
 

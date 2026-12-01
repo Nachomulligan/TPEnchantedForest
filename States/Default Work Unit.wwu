@@ -11,10 +11,14 @@
 					</ChildrenList>
 				</StateGroup>
 				<StateGroup Name="SG_Gameplay" ID="{C5676DF6-39B8-4115-9705-40743D8FA7B2}">
+					<PropertyList>
+						<Property Name="DefaultTransitionTime" Type="Real64" Value="0"/>
+					</PropertyList>
 					<ChildrenList>
 						<State Name="None" ID="{872B36FD-EE5A-4381-AEDB-2DCE7DE95C02}"/>
 						<State Name="Exploring" ID="{7867F5DD-1081-4E04-8D46-065891E04F93}"/>
 						<State Name="Combat" ID="{0DCFFFDC-AF98-4E4B-8A78-E71C34EC69F5}"/>
+						<State Name="Menu" ID="{08A8B342-6AD8-450A-B040-1A164A6B0EF6}"/>
 					</ChildrenList>
 				</StateGroup>
 			</ChildrenList>

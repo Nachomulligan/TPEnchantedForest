@@ -54,6 +54,10 @@
 										<CustomState Name="" ID="{D5B8FDB2-CAF6-4C40-A4CE-D86C58F3BFE1}" ShortID="742984490"/>
 									</CustomState>
 									<CustomState>
+										<StateRef Name="Menu" ID="{08A8B342-6AD8-450A-B040-1A164A6B0EF6}"/>
+										<CustomState Name="" ID="{EDF5154E-A91D-4FA6-906E-278BE7B15E36}" ShortID="610513337"/>
+									</CustomState>
+									<CustomState>
 										<StateRef Name="Exploring" ID="{7867F5DD-1081-4E04-8D46-065891E04F93}"/>
 										<CustomState Name="" ID="{782ECA7D-1943-47E7-AC81-1362BDB71689}" ShortID="297122287"/>
 									</CustomState>
@@ -63,6 +67,45 @@
 									</CustomState>
 								</CustomStateList>
 							</StateInfo>
+							<ObjectLists>
+								<ObjectList Name="RTPC">
+									<Reference>
+										<Local>
+											<RTPC Name="" ID="{25E399FE-15C4-4056-854D-88EEFC8F0961}" ShortID="182122099">
+												<PropertyList>
+													<Property Name="PropertyName" Type="string" Value="BusVolume"/>
+												</PropertyList>
+												<ReferenceList>
+													<Reference Name="ControlInput">
+														<ObjectRef Name="Volume_SFX" ID="{FC0085C8-304F-47A1-8412-AF97A9634229}" WorkUnitID="{A4C9A5B3-1984-4C14-908A-30D351DFB4A6}"/>
+													</Reference>
+													<Reference Name="Curve">
+														<Custom>
+															<Curve Name="" ID="{68932324-2B99-4B05-BC77-FA284A017D56}">
+																<PropertyList>
+																	<Property Name="Flags" Type="int32" Value="3"/>
+																</PropertyList>
+																<PointList>
+																	<Point>
+																		<XPos>0</XPos>
+																		<YPos>-200</YPos>
+																		<Flags>5</Flags>
+																	</Point>
+																	<Point>
+																		<XPos>100</XPos>
+																		<YPos>0</YPos>
+																		<Flags>37</Flags>
+																	</Point>
+																</PointList>
+															</Curve>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</RTPC>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
 						</Bus>
 						<Bus Name="Ambience" ID="{07834EBC-10AE-434D-922F-705224BA7201}">
 							<StateInfo>
@@ -77,6 +120,14 @@
 										<CustomState Name="" ID="{F2D9BF93-CA02-4F67-B63A-DC1EAB6F8C3D}" ShortID="271220856"/>
 									</CustomState>
 									<CustomState>
+										<StateRef Name="Menu" ID="{08A8B342-6AD8-450A-B040-1A164A6B0EF6}"/>
+										<CustomState Name="" ID="{49E7EE88-366D-4186-B32F-A9F4407CB1BA}" ShortID="374941758">
+											<PropertyList>
+												<Property Name="BusVolume" Type="Real64" Value="-108"/>
+											</PropertyList>
+										</CustomState>
+									</CustomState>
+									<CustomState>
 										<StateRef Name="Exploring" ID="{7867F5DD-1081-4E04-8D46-065891E04F93}"/>
 										<CustomState Name="" ID="{6451C602-9FD0-4C0A-9954-FD244EF885F5}" ShortID="603296581"/>
 									</CustomState>
@@ -84,12 +135,51 @@
 										<StateRef Name="Combat" ID="{0DCFFFDC-AF98-4E4B-8A78-E71C34EC69F5}"/>
 										<CustomState Name="" ID="{EAF78AE9-D49C-4E4E-B61D-38E0B1C2CFEC}" ShortID="838103764">
 											<PropertyList>
-												<Property Name="BusVolume" Type="Real64" Value="-17"/>
+												<Property Name="BusVolume" Type="Real64" Value="-20"/>
 											</PropertyList>
 										</CustomState>
 									</CustomState>
 								</CustomStateList>
 							</StateInfo>
+							<ObjectLists>
+								<ObjectList Name="RTPC">
+									<Reference>
+										<Local>
+											<RTPC Name="" ID="{AAF36D27-01BA-41F7-9F31-7B13A0E64B6F}" ShortID="540578714">
+												<PropertyList>
+													<Property Name="PropertyName" Type="string" Value="BusVolume"/>
+												</PropertyList>
+												<ReferenceList>
+													<Reference Name="ControlInput">
+														<ObjectRef Name="Volume_Ambience" ID="{403C854E-4F59-4F91-83ED-3F919DA030CD}" WorkUnitID="{A4C9A5B3-1984-4C14-908A-30D351DFB4A6}"/>
+													</Reference>
+													<Reference Name="Curve">
+														<Custom>
+															<Curve Name="" ID="{5E71DB7E-D5CD-4D5A-8E0A-4FF5CAD603E8}">
+																<PropertyList>
+																	<Property Name="Flags" Type="int32" Value="3"/>
+																</PropertyList>
+																<PointList>
+																	<Point>
+																		<XPos>0</XPos>
+																		<YPos>-200</YPos>
+																		<Flags>5</Flags>
+																	</Point>
+																	<Point>
+																		<XPos>100</XPos>
+																		<YPos>0</YPos>
+																		<Flags>37</Flags>
+																	</Point>
+																</PointList>
+															</Curve>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</RTPC>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
 						</Bus>
 						<Bus Name="Music" ID="{0F5F4761-2B5C-43AB-A29A-BA4E6976A3A6}">
 							<StateInfo>
@@ -102,6 +192,10 @@
 									<CustomState>
 										<StateRef Name="None" ID="{872B36FD-EE5A-4381-AEDB-2DCE7DE95C02}"/>
 										<CustomState Name="" ID="{A88A4C94-1369-41B1-AF22-CBEE2F9E75F1}" ShortID="775566426"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Menu" ID="{08A8B342-6AD8-450A-B040-1A164A6B0EF6}"/>
+										<CustomState Name="" ID="{4E44AB8C-900F-4422-9D0B-FDDC44203F5A}" ShortID="539498783"/>
 									</CustomState>
 									<CustomState>
 										<StateRef Name="Exploring" ID="{7867F5DD-1081-4E04-8D46-065891E04F93}"/>
@@ -117,6 +211,45 @@
 									</CustomState>
 								</CustomStateList>
 							</StateInfo>
+							<ObjectLists>
+								<ObjectList Name="RTPC">
+									<Reference>
+										<Local>
+											<RTPC Name="" ID="{188547FB-4985-4106-8A8E-DAB33278AD02}" ShortID="398890795">
+												<PropertyList>
+													<Property Name="PropertyName" Type="string" Value="BusVolume"/>
+												</PropertyList>
+												<ReferenceList>
+													<Reference Name="ControlInput">
+														<ObjectRef Name="Volume_Music" ID="{130FE3E3-3E4E-4B9B-96AC-B7BB65D5C717}" WorkUnitID="{A4C9A5B3-1984-4C14-908A-30D351DFB4A6}"/>
+													</Reference>
+													<Reference Name="Curve">
+														<Custom>
+															<Curve Name="" ID="{EC4349E8-D46A-45D4-B273-E5DDCA7314A6}">
+																<PropertyList>
+																	<Property Name="Flags" Type="int32" Value="3"/>
+																</PropertyList>
+																<PointList>
+																	<Point>
+																		<XPos>0</XPos>
+																		<YPos>-200</YPos>
+																		<Flags>5</Flags>
+																	</Point>
+																	<Point>
+																		<XPos>100</XPos>
+																		<YPos>0</YPos>
+																		<Flags>37</Flags>
+																	</Point>
+																</PointList>
+															</Curve>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</RTPC>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
 						</Bus>
 					</ChildrenList>
 					<StateInfo>
@@ -129,6 +262,10 @@
 							<CustomState>
 								<StateRef Name="None" ID="{872B36FD-EE5A-4381-AEDB-2DCE7DE95C02}"/>
 								<CustomState Name="" ID="{63479928-145D-413E-9E5D-379C2935870F}" ShortID="821811086"/>
+							</CustomState>
+							<CustomState>
+								<StateRef Name="Menu" ID="{08A8B342-6AD8-450A-B040-1A164A6B0EF6}"/>
+								<CustomState Name="" ID="{FF893D80-2915-418C-B688-9FC1F8C1637D}" ShortID="759998890"/>
 							</CustomState>
 							<CustomState>
 								<StateRef Name="Exploring" ID="{7867F5DD-1081-4E04-8D46-065891E04F93}"/>

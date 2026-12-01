@@ -1,9 +1,11 @@
 Event	ID	Name			Wwise Object Path	Notes
+	92406833	Play_EatSFX			\Default Work Unit\Play_EatSFX	
 	490756411	Play_SFX_Cave_Magical_Loop			\Default Work Unit\Play_SFX_Cave_Magical_Loop	
 	944363177	Play_BLD_Amb_EncForest_Time			\Default Work Unit\Play_BLD_Amb_EncForest_Time	
 	1768203275	Play_SWC_Footsteps			\Default Work Unit\Play_SWC_Footsteps	
 	1834112345	Play_SWC_Hit			\Default Work Unit\Play_SWC_Hit	
 	2585308549	Play_MS_Gameplay			\Default Work Unit\Play_MS_Gameplay	
+	2655222125	Play_RND_Jump			\Default Work Unit\Play_RND_Jump	
 
 Switch Group	ID	Name			Wwise Object Path	Notes
 	1116398592	Hit			\SwitchesNacho\Hit	
@@ -27,6 +29,7 @@ State Group	ID	Name			Wwise Object Path	Notes
 State	ID	Name	State Group			Notes
 	748895195	None	SG_Gameplay			
 	1823678183	Exploring	SG_Gameplay			
+	2607556080	Menu	SG_Gameplay			
 	2764240573	Combat	SG_Gameplay			
 	491961918	Forest	StateSet			
 	646625300	Hut	StateSet			
@@ -66,6 +69,7 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	258817478	SFX_Hit_02_01	C:\Users\Nacho\Documents\GitHub\TPEnchantedForest\.cache\Windows\SFX\2hit\413175__micahlg__male_hurt10_818F3B66.wem		\Actor-Mixer Hierarchy\TPNachoPart\SWC_Hit\RND_Hit_02\SFX_Hit_02_01		94304
 	260873319	SFX_Hit_02_03	C:\Users\Nacho\Documents\GitHub\TPEnchantedForest\.cache\Windows\SFX\2hit\413183__micahlg__male_hurt7_818F3B66.wem		\Actor-Mixer Hierarchy\TPNachoPart\SWC_Hit\RND_Hit_02\SFX_Hit_02_03		147552
 	280356854	SFX_Amb_EncForest_Evening_MagicChime_03	C:\Users\Nacho\Documents\GitHub\TPEnchantedForest\.cache\Windows\SFX\Sonidos TP sonido\Day\Magia\Tintineos o campanas\54_Mysterious_Ringing_DELTARUNE_Chapter_34_Soundtrack_-_Toby_Fox_256AE852.wem		\Actor-Mixer Hierarchy\Ambience\Ambience\BLD_Amb_EncForest_Time\BLD_Amb_EncForest_Evening\RND_Amb_EncForest_Evening_MagicChimes\SFX_Amb_EncForest_Evening_MagicChime_03		1060852
+	292467992	Jumpgroan1	C:\Users\Nacho\Documents\GitHub\TPEnchantedForest\.cache\Windows\SFX\386044__taramg__jumpgroan001_818F3B66.wem		\Actor-Mixer Hierarchy\TPNachoPart\RND_Jump\Jumpgroan1		77868
 	302893854	SFX_Footsteps_Water_02	C:\Users\Nacho\Documents\GitHub\TPEnchantedForest\.cache\Windows\SFX\Water\270416__littlerobotsoundfactory__footstep_dirt_07_818F3B66.wem		\Actor-Mixer Hierarchy\TPNachoPart\SWC_Footsteps\RND_Footsteps_Water\SFX_Footsteps_Water_02		33632
 	317609317	SFX_Footsteps_Grass_01	C:\Users\Nacho\Documents\GitHub\TPEnchantedForest\.cache\Windows\SFX\Grass\384867__ali_6868__right-grassgrassy-footstep-2_818F3B66.wem		\Actor-Mixer Hierarchy\TPNachoPart\SWC_Footsteps\RND_Footsteps_Grass\SFX_Footsteps_Grass_01		126884
 	319728508	SFX_Amb_EncForest_Night_Monster_05	C:\Users\Nacho\Documents\GitHub\TPEnchantedForest\.cache\Windows\SFX\95588__elidirkx98__monster-sounds-1_818F3B66.wem		\Actor-Mixer Hierarchy\Ambience\Ambience\BLD_Amb_EncForest_Time\BLD_Amb_EncForest_Night\RND_Amb_EncForest_Night_Monsters\SFX_Amb_EncForest_Night_Monster_05		146232
@@ -79,6 +83,7 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	450133396	SFX_Amb_EncForest_Day_WingFlutter_01	C:\Users\Nacho\Documents\GitHub\TPEnchantedForest\.cache\Windows\SFX\Sonidos TP sonido\Day\Fauna\Aleteo\365485__shanaygroen__bird-in-cage-flapping-wings_5C21CA09.wem		\Actor-Mixer Hierarchy\Ambience\Ambience\BLD_Amb_EncForest_Time\BLD_Amb_EncForest_Day\RND_Amb_EncForest_Day_WingFlutters\SFX_Amb_EncForest_Day_WingFlutter_01		194176
 	463628183	SFX_Footsteps_Grass_03	C:\Users\Nacho\Documents\GitHub\TPEnchantedForest\.cache\Windows\SFX\footsteps_grass_single_01_818F3B66.wem		\Actor-Mixer Hierarchy\TPNachoPart\SWC_Footsteps\RND_Footsteps_Grass\SFX_Footsteps_Grass_03		128096
 	465233098	SFX_Amb_EncForest_Evening_Cricket_06	C:\Users\Nacho\Documents\GitHub\TPEnchantedForest\.cache\Windows\SFX\Cricket_Sound_Effect_1B6B0289.wem		\Actor-Mixer Hierarchy\Ambience\Ambience\BLD_Amb_EncForest_Time\BLD_Amb_EncForest_Evening\RND_Amb_EncForest_Evening_Crickets\SFX_Amb_EncForest_Evening_Cricket_06		100664
+	485534969	EatSFX	C:\Users\Nacho\Documents\GitHub\TPEnchantedForest\.cache\Windows\SFX\521253__maugusto_sfx__eatingsfx_818F3B66.wem		\Actor-Mixer Hierarchy\TPNachoPart\EatSFX		133728
 	499334046	SFX_Amb_EncForest_Evening_WindLeaves_Loop	C:\Users\Nacho\Documents\GitHub\TPEnchantedForest\.cache\Windows\SFX\leaves and wind_04D37D01.wem		\Actor-Mixer Hierarchy\Ambience\Ambience\BLD_Amb_EncForest_Time\BLD_Amb_EncForest_Evening\SFX_Amb_EncForest_Evening_WindLeaves_Loop		17318544
 	502032014	SFX_Footsteps_Rock_03	C:\Users\Nacho\Documents\GitHub\TPEnchantedForest\.cache\Windows\SFX\footsteps rock_50599B60.wem		\Actor-Mixer Hierarchy\TPNachoPart\SWC_Footsteps\RND_Footsteps_Rock\SFX_Footsteps_Rock_03		122136
 	503668272	SFX_Amb_EncForest_Evening_MagicChime_04	C:\Users\Nacho\Documents\GitHub\TPEnchantedForest\.cache\Windows\SFX\Sonidos TP sonido\Day\Magia\Tintineos o campanas\54_Mysterious_Ringing_DELTARUNE_Chapter_34_Soundtrack_-_Toby_Fox_64BE0945.wem		\Actor-Mixer Hierarchy\Ambience\Ambience\BLD_Amb_EncForest_Time\BLD_Amb_EncForest_Evening\RND_Amb_EncForest_Evening_MagicChimes\SFX_Amb_EncForest_Evening_MagicChime_04		962548
@@ -92,6 +97,7 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	596147897	SFX_Amb_EncForest_Night_Wind_Loop	C:\Users\Nacho\Documents\GitHub\TPEnchantedForest\.cache\Windows\SFX\wind day_17F242D7.wem		\Actor-Mixer Hierarchy\Ambience\Ambience\BLD_Amb_EncForest_Time\BLD_Amb_EncForest_Night\SFX_Amb_EncForest_Night_Wind_Loop		18185468
 	599078848	SFX_Amb_EncForest_Day_Leaves_02	C:\Users\Nacho\Documents\GitHub\TPEnchantedForest\.cache\Windows\SFX\Sonidos TP sonido\Day\Base\leaves_rustling_-_sound_effect_6107102F.wem		\Actor-Mixer Hierarchy\Ambience\Ambience\BLD_Amb_EncForest_Time\BLD_Amb_EncForest_Day\RND_Amb_EncForest_Day_Leaves\SFX_Amb_EncForest_Day_Leaves_02		292768
 	600194491	SFX_Amb_EncForest_Evening_Cricket_03	C:\Users\Nacho\Documents\GitHub\TPEnchantedForest\.cache\Windows\SFX\Cricket_Noise_Sound_Effects_42B8F453.wem		\Actor-Mixer Hierarchy\Ambience\Ambience\BLD_Amb_EncForest_Time\BLD_Amb_EncForest_Evening\RND_Amb_EncForest_Evening_Crickets\SFX_Amb_EncForest_Evening_Cricket_03		98360
+	614116145	Magical Forest	C:\Users\Nacho\Documents\GitHub\TPEnchantedForest\.cache\Windows\SFX\Magical Forest_FBC78EF0.wem		\Interactive Music Hierarchy\Default Work Unit\MS_Gameplay\MP_MenuMusic\Magical Forest\Magical Forest		19849944
 	633105730	SFX_Amb_EncForest_Night_Wendigo_01	C:\Users\Nacho\Documents\GitHub\TPEnchantedForest\.cache\Windows\SFX\Wendigo_Sounds_B68F49F7.wem		\Actor-Mixer Hierarchy\Ambience\Ambience\BLD_Amb_EncForest_Time\BLD_Amb_EncForest_Night\RND_Amb_EncForest_Night_Monsters\RND_Amb_EncForest_Night_Wendigo\SFX_Amb_EncForest_Night_Wendigo_01		1170144
 	635431399	SFX_Amb_EncForest_Evening_CreepyMagic_02	C:\Users\Nacho\Documents\GitHub\TPEnchantedForest\.cache\Windows\SFX\Sonidos TP sonido\Day\Magia\Sonidos ocasionales\samuelfjohanns-creepy-ambient-7539_B40B674E.wem		\Actor-Mixer Hierarchy\Ambience\Ambience\BLD_Amb_EncForest_Time\BLD_Amb_EncForest_Evening\RND_Amb_EncForest_Evening_CreepyMagic\SFX_Amb_EncForest_Evening_CreepyMagic_02		1549756
 	647048911	SFX_Cave_Magical_Loop	C:\Users\Nacho\Documents\GitHub\TPEnchantedForest\.cache\Windows\SFX\Magical Sound (Loop) PGP's Free Stock [0THVcBlDanw]_B82D304C.wem		\Actor-Mixer Hierarchy\TPMaxiPart\CaveSounds\SFX_Cave_Magical_Loop		2726672
@@ -109,6 +115,7 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	838344586	SFX_Amb_EncForest_Night_Wendigo_02	C:\Users\Nacho\Documents\GitHub\TPEnchantedForest\.cache\Windows\SFX\Wendigo_Sounds_BBD96CAF.wem		\Actor-Mixer Hierarchy\Ambience\Ambience\BLD_Amb_EncForest_Time\BLD_Amb_EncForest_Night\RND_Amb_EncForest_Night_Monsters\RND_Amb_EncForest_Night_Wendigo\SFX_Amb_EncForest_Night_Wendigo_02		1021988
 	846453977	SFX_Amb_EncForest_Night_Minos_02	C:\Users\Nacho\Documents\GitHub\TPEnchantedForest\.cache\Windows\SFX\Minos_sounds_C34CD5E5.wem		\Actor-Mixer Hierarchy\Ambience\Ambience\BLD_Amb_EncForest_Time\BLD_Amb_EncForest_Night\RND_Amb_EncForest_Night_Monsters\RND_Amb_EncForest_Night_Minos\SFX_Amb_EncForest_Night_Minos_02		588184
 	854298939	SFX_Amb_EncForest_Day_BirdResponse	C:\Users\Nacho\Documents\GitHub\TPEnchantedForest\.cache\Windows\SFX\Sonidos TP sonido\Day\Fauna\Pajaros\812024__qubodup__bird-asking-for-food_818F3B66.wem		\Actor-Mixer Hierarchy\Ambience\Ambience\BLD_Amb_EncForest_Time\BLD_Amb_EncForest_Day\RND_Amb_EncForest_Day_BirdCallResponse\SEQ_Amb_EncForest_Day_BirdCallResponse\SFX_Amb_EncForest_Day_BirdResponse		119896
+	870905211	Jumpgroan2	C:\Users\Nacho\Documents\GitHub\TPEnchantedForest\.cache\Windows\SFX\386043__taramg__jumpgroan002_818F3B66.wem		\Actor-Mixer Hierarchy\TPNachoPart\RND_Jump\Jumpgroan2		76912
 	892242232	SFX_Amb_EncForest_Day_BirdCall	C:\Users\Nacho\Documents\GitHub\TPEnchantedForest\.cache\Windows\SFX\Sonidos TP sonido\Day\Fauna\Pajaros\416529__inspectorj__bird-whistling-single-robin-a_B62D5C7D.wem		\Actor-Mixer Hierarchy\Ambience\Ambience\BLD_Amb_EncForest_Time\BLD_Amb_EncForest_Day\RND_Amb_EncForest_Day_BirdCallResponse\SEQ_Amb_EncForest_Day_BirdCallResponse\SFX_Amb_EncForest_Day_BirdCall		555748
 	896951227	SFX_Amb_EncForest_Evening_CreepyMagic_01	C:\Users\Nacho\Documents\GitHub\TPEnchantedForest\.cache\Windows\SFX\Sonidos TP sonido\Day\Magia\Sonidos ocasionales\freesound_community-magical-focus-energy-40083_818F3B66.wem		\Actor-Mixer Hierarchy\Ambience\Ambience\BLD_Amb_EncForest_Time\BLD_Amb_EncForest_Evening\RND_Amb_EncForest_Evening_CreepyMagic\SFX_Amb_EncForest_Evening_CreepyMagic_01		449376
 	899698084	SFX_Hit_03_03	C:\Users\Nacho\Documents\GitHub\TPEnchantedForest\.cache\Windows\SFX\3hit\413181__micahlg__male_hurt5_818F3B66.wem		\Actor-Mixer Hierarchy\TPNachoPart\SWC_Hit\RND_Hit_03\SFX_Hit_03_03		117856
@@ -118,6 +125,7 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	941785542	SFX_Amb_EncForest_Night_Cave_02	C:\Users\Nacho\Documents\GitHub\TPEnchantedForest\.cache\Windows\SFX\Minecraft_-_Cave_13_-_Gaming_Sound_Effect_Minecraft_HD_Sound_Effects_818F3B66.wem		\Actor-Mixer Hierarchy\Ambience\Ambience\BLD_Amb_EncForest_Time\BLD_Amb_EncForest_Night\RND_Amb_EncForest_Night_CaveAmbience\SFX_Amb_EncForest_Night_Cave_02		922952
 	947877543	SFX_Amb_EncForest_Day_MagicSpot_03	C:\Users\Nacho\Documents\GitHub\TPEnchantedForest\.cache\Windows\SFX\Sonidos TP sonido\Day\Magia\Sonidos ocasionales\universfield-magic-twinkle-244951_818F3B66.wem		\Actor-Mixer Hierarchy\Ambience\Ambience\BLD_Amb_EncForest_Time\BLD_Amb_EncForest_Day\RND_Amb_EncForest_Day_MagicSpots\SFX_Amb_EncForest_Day_MagicSpot_03		543840
 	958481815	LOOP_Enter_The_Tomb_Layer_3	C:\Users\Nacho\Documents\GitHub\TPEnchantedForest\.cache\Windows\SFX\LOOP_Enter_The_Tomb_Layer_3_FBC78EF0.wem		\Interactive Music Hierarchy\Default Work Unit\MS_Gameplay\MP_CombatMusic\Intro\LOOP_Enter_The_Tomb_Layer_3		16521464
+	978281362	Jumpgroan3	C:\Users\Nacho\Documents\GitHub\TPEnchantedForest\.cache\Windows\SFX\386050__taramg__jumpgroan003_818F3B66.wem		\Actor-Mixer Hierarchy\TPNachoPart\RND_Jump\Jumpgroan3		92632
 	985092070	SFX_Footsteps_Gravel_03	C:\Users\Nacho\Documents\GitHub\TPEnchantedForest\.cache\Windows\SFX\Gravel\384878__ali_6868__right-gravel-footstep-4_818F3B66.wem		\Actor-Mixer Hierarchy\TPNachoPart\SWC_Footsteps\RND_Footsteps_Gravel\SFX_Footsteps_Gravel_03		100976
 	988789569	SFX_Amb_EncForest_Day_Leaves_01	C:\Users\Nacho\Documents\GitHub\TPEnchantedForest\.cache\Windows\SFX\Sonidos TP sonido\Day\Base\leaves_rustling_-_sound_effect_9146BA6E.wem		\Actor-Mixer Hierarchy\Ambience\Ambience\BLD_Amb_EncForest_Time\BLD_Amb_EncForest_Day\RND_Amb_EncForest_Day_Leaves\SFX_Amb_EncForest_Day_Leaves_01		274936
 	1017987001	SFX_Hit_03_02	C:\Users\Nacho\Documents\GitHub\TPEnchantedForest\.cache\Windows\SFX\3hit\413176__micahlg__male_hurt1_818F3B66.wem		\Actor-Mixer Hierarchy\TPNachoPart\SWC_Hit\RND_Hit_03\SFX_Hit_03_02		92256

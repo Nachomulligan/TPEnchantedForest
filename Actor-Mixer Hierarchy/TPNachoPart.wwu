@@ -1029,7 +1029,7 @@
 							<ObjectRef Name="OneHit" ID="{63AEA4FA-A2E3-4F93-A107-3F4B1012F74C}" WorkUnitID="{BF6FDC7F-D39F-42E6-AFB6-F2DC4D554F97}"/>
 						</Reference>
 						<Reference Name="OutputBus">
-							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+							<ObjectRef Name="SFX" ID="{2E80524A-53A3-4D80-A5DC-AD7E016E5DFA}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
 						</Reference>
 						<Reference Name="SwitchGroupOrStateGroup">
 							<ObjectRef Name="Hit" ID="{C28219BC-1B63-467A-9FCF-CD76AABFB036}" WorkUnitID="{BF6FDC7F-D39F-42E6-AFB6-F2DC4D554F97}"/>
@@ -1432,6 +1432,273 @@
 						</GroupingList>
 					</GroupingInfo>
 				</SwitchContainer>
+				<RandomSequenceContainer Name="RND_Jump" ID="{128B92FF-1081-4A96-9353-C18709ADEBF9}" ShortID="440445483">
+					<PropertyList>
+						<Property Name="Pitch" Type="int32">
+							<ModifierList>
+								<ModifierInfo>
+									<Modifier Name="" ID="{10BA33B2-00BE-4B4E-A28C-2FAB1C4C0320}">
+										<PropertyList>
+											<Property Name="Enabled" Type="bool" Value="True"/>
+											<Property Name="Max" Type="Real64" Value="200"/>
+											<Property Name="Min" Type="Real64" Value="-200"/>
+										</PropertyList>
+									</Modifier>
+								</ModifierInfo>
+							</ModifierList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX" ID="{2E80524A-53A3-4D80-A5DC-AD7E016E5DFA}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+						</Reference>
+						<Reference Name="UserAuxSend0">
+							<ObjectRef Name="RVB1" ID="{9469E4A8-5874-44E7-BA45-DFE58494374A}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="Jumpgroan1" ID="{980C6A31-BB09-4DDA-9F55-3001CC751746}" ShortID="693609525">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="386044__taramg__jumpgroan001" ID="{B33D316E-699A-4F27-8B76-7C441013E20B}">
+									<Language>SFX</Language>
+									<AudioFile>386044__taramg__jumpgroan001.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="292467992"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="386044__taramg__jumpgroan001" ID="{B33D316E-699A-4F27-8B76-7C441013E20B}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Jumpgroan2" ID="{EB1AB7CE-2946-4243-BDEB-137C78604B68}" ShortID="624749271">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="386043__taramg__jumpgroan002" ID="{00C2F040-EABD-4245-8F7A-04F74F9B3DF4}">
+									<Language>SFX</Language>
+									<AudioFile>386043__taramg__jumpgroan002.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="870905211"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="386043__taramg__jumpgroan002" ID="{00C2F040-EABD-4245-8F7A-04F74F9B3DF4}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Jumpgroan3" ID="{877AD587-DCCE-4C65-9B51-92324E5C261B}" ShortID="962592668">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="386050__taramg__jumpgroan003" ID="{6701E144-43DE-407C-8702-045434E107BC}">
+									<Language>SFX</Language>
+									<AudioFile>386050__taramg__jumpgroan003.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="978281362"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="386050__taramg__jumpgroan003" ID="{6701E144-43DE-407C-8702-045434E107BC}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+					<StateInfo>
+						<StatePropertyList>
+							<Property Name="Highpass"/>
+							<Property Name="Lowpass"/>
+							<Property Name="MakeUpGain"/>
+							<Property Name="Pitch"/>
+							<Property Name="UserAuxSendVolume0"/>
+							<Property Name="Volume"/>
+						</StatePropertyList>
+						<StateGroupList>
+							<StateGroupInfo>
+								<StateGroupRef Name="StateSet" ID="{A22C691C-67A9-43AA-9EB0-2A440E678764}"/>
+							</StateGroupInfo>
+						</StateGroupList>
+						<CustomStateList>
+							<CustomState>
+								<StateRef Name="Hut" ID="{4EFE526E-7D76-4135-BC04-C22DC500AE76}"/>
+								<CustomState Name="" ID="{15785CAD-BC4E-46B1-A6C0-775970239B0C}" ShortID="836130520">
+									<PropertyList>
+										<Property Name="UserAuxSendVolume0" Type="Real64" Value="-108"/>
+									</PropertyList>
+								</CustomState>
+							</CustomState>
+							<CustomState>
+								<StateRef Name="Cave" ID="{EB98746E-07CF-43CD-B3EE-7D36F77279FF}"/>
+								<CustomState Name="" ID="{F0698B6A-B789-4490-9C9A-7ADC3E92C1C9}" ShortID="313598098">
+									<PropertyList>
+										<Property Name="UserAuxSendVolume0" Type="Real64" Value="17"/>
+									</PropertyList>
+								</CustomState>
+							</CustomState>
+							<CustomState>
+								<StateRef Name="SwampForest" ID="{46693CF9-9D16-4824-8BD4-17B694560B72}"/>
+								<CustomState Name="" ID="{0BDF60EF-5FB0-4F71-B168-C41166417669}" ShortID="488500679"/>
+							</CustomState>
+							<CustomState>
+								<StateRef Name="None" ID="{FD9E8F4E-894E-4B0E-921D-C4266997C2DA}"/>
+								<CustomState Name="" ID="{1E1AEF15-EB4B-4458-ABFB-73D4227C569F}" ShortID="955454237">
+									<PropertyList>
+										<Property Name="UserAuxSendVolume0" Type="Real64" Value="-108"/>
+									</PropertyList>
+								</CustomState>
+							</CustomState>
+							<CustomState>
+								<StateRef Name="SnowForest" ID="{90FEEDB4-338A-4C9A-931E-C1181EC6F30D}"/>
+								<CustomState Name="" ID="{23E8EE0E-4F56-49E8-834E-2A830E8572D3}" ShortID="343470853"/>
+							</CustomState>
+							<CustomState>
+								<StateRef Name="Forest" ID="{82E67A56-8BB5-4D5C-B784-05EFE024DD4D}"/>
+								<CustomState Name="" ID="{D066F43B-AB62-45C3-A12F-850943AA1FC2}" ShortID="679981775">
+									<PropertyList>
+										<Property Name="UserAuxSendVolume0" Type="Real64" Value="-108"/>
+									</PropertyList>
+								</CustomState>
+							</CustomState>
+						</CustomStateList>
+					</StateInfo>
+				</RandomSequenceContainer>
+				<Sound Name="EatSFX" ID="{1328B8FD-D73B-4C00-A0FF-C3A90BC1F50A}" ShortID="213476863">
+					<PropertyList>
+						<Property Name="Pitch" Type="int32">
+							<ModifierList>
+								<ModifierInfo>
+									<Modifier Name="" ID="{76C571CA-1289-4CB8-ACB3-A430FDC87D78}">
+										<PropertyList>
+											<Property Name="Enabled" Type="bool" Value="True"/>
+											<Property Name="Max" Type="Real64" Value="200"/>
+											<Property Name="Min" Type="Real64" Value="-200"/>
+										</PropertyList>
+									</Modifier>
+								</ModifierInfo>
+							</ModifierList>
+						</Property>
+						<Property Name="Volume" Type="Real64">
+							<ModifierList>
+								<ModifierInfo>
+									<Modifier Name="" ID="{5603705D-F61F-4F89-B020-A764058203AC}">
+										<PropertyList>
+											<Property Name="Enabled" Type="bool" Value="True"/>
+											<Property Name="Max" Type="Real64" Value="3"/>
+											<Property Name="Min" Type="Real64" Value="-3"/>
+										</PropertyList>
+									</Modifier>
+								</ModifierInfo>
+							</ModifierList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{866FE871-1D9D-4C72-AF5C-0491E917FC6A}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFX" ID="{2E80524A-53A3-4D80-A5DC-AD7E016E5DFA}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+						</Reference>
+						<Reference Name="UserAuxSend0">
+							<ObjectRef Name="RVB1" ID="{9469E4A8-5874-44E7-BA45-DFE58494374A}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="521253__maugusto_sfx__eatingsfx" ID="{A23DF697-E201-40CA-A393-C846966DB336}">
+							<Language>SFX</Language>
+							<AudioFile>521253__maugusto_sfx__eatingsfx.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="485534969"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<StateInfo>
+						<StatePropertyList>
+							<Property Name="Highpass"/>
+							<Property Name="Lowpass"/>
+							<Property Name="MakeUpGain"/>
+							<Property Name="Pitch"/>
+							<Property Name="UserAuxSendVolume0"/>
+							<Property Name="Volume"/>
+						</StatePropertyList>
+						<StateGroupList>
+							<StateGroupInfo>
+								<StateGroupRef Name="StateSet" ID="{A22C691C-67A9-43AA-9EB0-2A440E678764}"/>
+							</StateGroupInfo>
+						</StateGroupList>
+						<CustomStateList>
+							<CustomState>
+								<StateRef Name="Hut" ID="{4EFE526E-7D76-4135-BC04-C22DC500AE76}"/>
+								<CustomState Name="" ID="{65728A10-1B04-472A-9145-CD4E3ED591C3}" ShortID="788323012">
+									<PropertyList>
+										<Property Name="UserAuxSendVolume0" Type="Real64" Value="-108"/>
+									</PropertyList>
+								</CustomState>
+							</CustomState>
+							<CustomState>
+								<StateRef Name="Cave" ID="{EB98746E-07CF-43CD-B3EE-7D36F77279FF}"/>
+								<CustomState Name="" ID="{ED6D6ACC-0A79-46AB-87FB-0D035C19425C}" ShortID="457715102">
+									<PropertyList>
+										<Property Name="UserAuxSendVolume0" Type="Real64" Value="17"/>
+									</PropertyList>
+								</CustomState>
+							</CustomState>
+							<CustomState>
+								<StateRef Name="SwampForest" ID="{46693CF9-9D16-4824-8BD4-17B694560B72}"/>
+								<CustomState Name="" ID="{E0DECBBD-D972-4058-9EF8-E557EE77DE6A}" ShortID="660766556"/>
+							</CustomState>
+							<CustomState>
+								<StateRef Name="None" ID="{FD9E8F4E-894E-4B0E-921D-C4266997C2DA}"/>
+								<CustomState Name="" ID="{4FD6B55B-18F6-40B5-84FA-6C37BCCA1862}" ShortID="747485832">
+									<PropertyList>
+										<Property Name="UserAuxSendVolume0" Type="Real64" Value="-108"/>
+									</PropertyList>
+								</CustomState>
+							</CustomState>
+							<CustomState>
+								<StateRef Name="SnowForest" ID="{90FEEDB4-338A-4C9A-931E-C1181EC6F30D}"/>
+								<CustomState Name="" ID="{3A6F16B6-D436-4077-B9FB-07BF479BF439}" ShortID="456932225">
+									<PropertyList>
+										<Property Name="UserAuxSendVolume0" Type="Real64" Value="-108"/>
+									</PropertyList>
+								</CustomState>
+							</CustomState>
+							<CustomState>
+								<StateRef Name="Forest" ID="{82E67A56-8BB5-4D5C-B784-05EFE024DD4D}"/>
+								<CustomState Name="" ID="{7CDDCD8B-D71A-4A31-AFD1-162D5368F5ED}" ShortID="328299280">
+									<PropertyList>
+										<Property Name="UserAuxSendVolume0" Type="Real64" Value="-108"/>
+									</PropertyList>
+								</CustomState>
+							</CustomState>
+						</CustomStateList>
+					</StateInfo>
+					<ActiveSourceList>
+						<ActiveSource Name="521253__maugusto_sfx__eatingsfx" ID="{A23DF697-E201-40CA-A393-C846966DB336}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
 			</ChildrenList>
 		</WorkUnit>
 	</AudioObjects>
