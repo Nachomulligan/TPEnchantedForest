@@ -42,8 +42,104 @@
 									</ChildrenList>
 								</Bus>
 							</ChildrenList>
+							<StateInfo>
+								<StateGroupList>
+									<StateGroupInfo>
+										<StateGroupRef Name="SG_Gameplay" ID="{C5676DF6-39B8-4115-9705-40743D8FA7B2}"/>
+									</StateGroupInfo>
+								</StateGroupList>
+								<CustomStateList>
+									<CustomState>
+										<StateRef Name="None" ID="{872B36FD-EE5A-4381-AEDB-2DCE7DE95C02}"/>
+										<CustomState Name="" ID="{D5B8FDB2-CAF6-4C40-A4CE-D86C58F3BFE1}" ShortID="742984490"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Exploring" ID="{7867F5DD-1081-4E04-8D46-065891E04F93}"/>
+										<CustomState Name="" ID="{782ECA7D-1943-47E7-AC81-1362BDB71689}" ShortID="297122287"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Combat" ID="{0DCFFFDC-AF98-4E4B-8A78-E71C34EC69F5}"/>
+										<CustomState Name="" ID="{814921F2-0FC8-4C55-99A0-972F7A60706A}" ShortID="839577282"/>
+									</CustomState>
+								</CustomStateList>
+							</StateInfo>
+						</Bus>
+						<Bus Name="Ambience" ID="{07834EBC-10AE-434D-922F-705224BA7201}">
+							<StateInfo>
+								<StateGroupList>
+									<StateGroupInfo>
+										<StateGroupRef Name="SG_Gameplay" ID="{C5676DF6-39B8-4115-9705-40743D8FA7B2}"/>
+									</StateGroupInfo>
+								</StateGroupList>
+								<CustomStateList>
+									<CustomState>
+										<StateRef Name="None" ID="{872B36FD-EE5A-4381-AEDB-2DCE7DE95C02}"/>
+										<CustomState Name="" ID="{F2D9BF93-CA02-4F67-B63A-DC1EAB6F8C3D}" ShortID="271220856"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Exploring" ID="{7867F5DD-1081-4E04-8D46-065891E04F93}"/>
+										<CustomState Name="" ID="{6451C602-9FD0-4C0A-9954-FD244EF885F5}" ShortID="603296581"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Combat" ID="{0DCFFFDC-AF98-4E4B-8A78-E71C34EC69F5}"/>
+										<CustomState Name="" ID="{EAF78AE9-D49C-4E4E-B61D-38E0B1C2CFEC}" ShortID="838103764">
+											<PropertyList>
+												<Property Name="BusVolume" Type="Real64" Value="-17"/>
+											</PropertyList>
+										</CustomState>
+									</CustomState>
+								</CustomStateList>
+							</StateInfo>
+						</Bus>
+						<Bus Name="Music" ID="{0F5F4761-2B5C-43AB-A29A-BA4E6976A3A6}">
+							<StateInfo>
+								<StateGroupList>
+									<StateGroupInfo>
+										<StateGroupRef Name="SG_Gameplay" ID="{C5676DF6-39B8-4115-9705-40743D8FA7B2}"/>
+									</StateGroupInfo>
+								</StateGroupList>
+								<CustomStateList>
+									<CustomState>
+										<StateRef Name="None" ID="{872B36FD-EE5A-4381-AEDB-2DCE7DE95C02}"/>
+										<CustomState Name="" ID="{A88A4C94-1369-41B1-AF22-CBEE2F9E75F1}" ShortID="775566426"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Exploring" ID="{7867F5DD-1081-4E04-8D46-065891E04F93}"/>
+										<CustomState Name="" ID="{BD282C96-BDE3-44E7-9924-C8845C450957}" ShortID="358149591"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Combat" ID="{0DCFFFDC-AF98-4E4B-8A78-E71C34EC69F5}"/>
+										<CustomState Name="" ID="{05675068-8269-46EF-964C-0849CB49BE59}" ShortID="248198128">
+											<PropertyList>
+												<Property Name="BusVolume" Type="Real64" Value="6"/>
+											</PropertyList>
+										</CustomState>
+									</CustomState>
+								</CustomStateList>
+							</StateInfo>
 						</Bus>
 					</ChildrenList>
+					<StateInfo>
+						<StateGroupList>
+							<StateGroupInfo>
+								<StateGroupRef Name="SG_Gameplay" ID="{C5676DF6-39B8-4115-9705-40743D8FA7B2}"/>
+							</StateGroupInfo>
+						</StateGroupList>
+						<CustomStateList>
+							<CustomState>
+								<StateRef Name="None" ID="{872B36FD-EE5A-4381-AEDB-2DCE7DE95C02}"/>
+								<CustomState Name="" ID="{63479928-145D-413E-9E5D-379C2935870F}" ShortID="821811086"/>
+							</CustomState>
+							<CustomState>
+								<StateRef Name="Exploring" ID="{7867F5DD-1081-4E04-8D46-065891E04F93}"/>
+								<CustomState Name="" ID="{7EDCA041-3C7A-419F-BC94-506EC76E701A}" ShortID="999283087"/>
+							</CustomState>
+							<CustomState>
+								<StateRef Name="Combat" ID="{0DCFFFDC-AF98-4E4B-8A78-E71C34EC69F5}"/>
+								<CustomState Name="" ID="{37139734-396B-4560-BC3B-0DFE65CBA5E9}" ShortID="1009265051"/>
+							</CustomState>
+						</CustomStateList>
+					</StateInfo>
 				</Bus>
 			</ChildrenList>
 		</WorkUnit>

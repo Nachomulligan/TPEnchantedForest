@@ -9,7 +9,7 @@
 	</RootPaths>
 	<DialogueEvents/>
 	<SoundBanks>
-		<SoundBank Id="1355168291" Type="User" Language="SFX" Hash="{A481BD79-CBEE-0AAA-B3C3-0E383B311348}">
+		<SoundBank Id="1355168291" Type="User" Language="SFX" Hash="{AA2B105C-E7B3-6DE9-F221-CBAF8CF3E9F6}">
 			<ShortName>Init</ShortName>
 			<Path>Init.bnk</Path>
 			<Plugins>
@@ -22,9 +22,11 @@
 				</AudioDevices>
 			</Plugins>
 			<Busses>
+				<Bus Id="85412153" Name="Ambience"/>
 				<Bus Id="393239870" Name="SFX"/>
 				<Bus Id="3545700988" Name="REVERBS"/>
 				<Bus Id="3803692087" Name="Master Audio Bus"/>
+				<Bus Id="3991942870" Name="Music"/>
 			</Busses>
 			<AuxBusses>
 				<AuxBus Id="2425890738" Name="RVB1">
@@ -221,7 +223,7 @@
 				</AcousticTexture>
 			</AcousticTextures>
 		</SoundBank>
-		<SoundBank Id="3161908922" Type="User" Language="SFX" Hash="{B980AE86-8325-E1DF-1002-BDEE366FD6F6}">
+		<SoundBank Id="3161908922" Type="User" Language="SFX" Hash="{EAE9D71E-7C69-127A-D005-9489A2713A12}">
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
 			<Media>
@@ -776,5 +778,5 @@
 			</SwitchGroups>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{E35CB3FC-FFCF-7854-7372-6805710A1F7B}</FileHash>
+	<FileHash>{1BA39586-5D69-0A39-BD3C-7E0E1AA9C288}</FileHash>
 </SoundBanksInfo>

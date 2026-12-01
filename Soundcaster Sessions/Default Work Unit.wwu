@@ -29,7 +29,7 @@
 						</RTPCValue>
 					</RTPCValueList>
 					<CurrentStateList ShowAll="true">
-						<CurrentStateRef Name="Combat" ID="{0DCFFFDC-AF98-4E4B-8A78-E71C34EC69F5}"/>
+						<CurrentStateRef Name="None" ID="{872B36FD-EE5A-4381-AEDB-2DCE7DE95C02}"/>
 						<CurrentStateRef Name="None" ID="{FD9E8F4E-894E-4B0E-921D-C4266997C2DA}"/>
 						<CurrentStateRef Name="Alive" ID="{DDD3D667-FE33-41A7-8B52-2BF3DEDA7981}"/>
 					</CurrentStateList>

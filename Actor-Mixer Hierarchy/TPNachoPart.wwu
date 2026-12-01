@@ -27,7 +27,7 @@
 							<ObjectRef Name="Grass" ID="{4AD58890-0231-4C10-A31D-EDD0C9C1E0E0}" WorkUnitID="{BF6FDC7F-D39F-42E6-AFB6-F2DC4D554F97}"/>
 						</Reference>
 						<Reference Name="OutputBus">
-							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
+							<ObjectRef Name="SFX" ID="{2E80524A-53A3-4D80-A5DC-AD7E016E5DFA}" WorkUnitID="{F359940C-3148-4699-80EF-DEA1483DE9DA}"/>
 						</Reference>
 						<Reference Name="SwitchGroupOrStateGroup">
 							<ObjectRef Name="Footsteps" ID="{17A1C51E-680A-48C1-BF7D-11F38831CAA1}" WorkUnitID="{BF6FDC7F-D39F-42E6-AFB6-F2DC4D554F97}"/>
