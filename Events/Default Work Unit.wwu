@@ -96,6 +96,17 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="Play_RND_EnemyDeath" ID="{04C16C03-5DEB-4B76-B06E-4E29ED71D6DF}">
+					<ChildrenList>
+						<Action Name="" ID="{DFECDC24-2E79-4505-B840-E8F91CE3DFF2}" ShortID="126732217">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="RND_EnemyDeath" ID="{6E3A30A3-530D-45F1-8AA6-82548B15D3B7}" WorkUnitID="{098F0FC7-53E6-4925-A4ED-0A2CD385A162}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

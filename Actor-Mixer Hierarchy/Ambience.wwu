@@ -686,7 +686,7 @@
 											<PropertyList>
 												<Property Name="InitialDelay" Type="Real64">
 													<ValueList>
-														<Value>6</Value>
+														<Value>8</Value>
 													</ValueList>
 													<ModifierList>
 														<ModifierInfo>
@@ -1528,6 +1528,9 @@
 												</Property>
 												<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
 												<Property Name="Volume" Type="Real64">
+													<ValueList>
+														<Value>-3</Value>
+													</ValueList>
 													<ModifierList>
 														<ModifierInfo>
 															<Modifier Name="" ID="{7AD6F36E-2D05-43D2-ADBB-E7CABC05F469}">
@@ -1841,7 +1844,7 @@
 											<PropertyList>
 												<Property Name="InitialDelay" Type="Real64">
 													<ValueList>
-														<Value>5</Value>
+														<Value>7.5</Value>
 													</ValueList>
 													<ModifierList>
 														<ModifierInfo>
@@ -2383,7 +2386,7 @@
 											<PropertyList>
 												<Property Name="InitialDelay" Type="Real64">
 													<ValueList>
-														<Value>5</Value>
+														<Value>7</Value>
 													</ValueList>
 													<ModifierList>
 														<ModifierInfo>

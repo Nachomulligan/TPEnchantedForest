@@ -11,6 +11,7 @@
 						<ObjectRef Name="Play_MS_Gameplay" ID="{7BFFFA2E-F663-46D8-B7A2-39064AC72A7C}" WorkUnitID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_BLD_Amb_EncForest_Time" ID="{32C443E5-BDCC-4976-BF49-CFC9773CD549}" WorkUnitID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_EatSFX" ID="{451B7530-E5AB-4A95-88E8-48B7296B17C0}" WorkUnitID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_RND_EnemyDeath" ID="{04C16C03-5DEB-4B76-B06E-4E29ED71D6DF}" WorkUnitID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_SWC_Footsteps" ID="{D861640D-FDC1-4D39-8F70-288A31BE7EE4}" WorkUnitID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}" Origin="Manual" Filter="7"/>
 					</ObjectInclusionList>
 					<ObjectExclusionList/>

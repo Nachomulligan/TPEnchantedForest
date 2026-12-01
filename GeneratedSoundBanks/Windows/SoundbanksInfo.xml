@@ -9,7 +9,7 @@
 	</RootPaths>
 	<DialogueEvents/>
 	<SoundBanks>
-		<SoundBank Id="1355168291" Type="User" Language="SFX" Hash="{ED5BADBD-FCC2-295A-ED91-06205393844C}">
+		<SoundBank Id="1355168291" Type="User" Language="SFX" Hash="{2D066A5D-6556-A392-F12A-2CC720732326}">
 			<ShortName>Init</ShortName>
 			<Path>Init.bnk</Path>
 			<Plugins>
@@ -227,7 +227,7 @@
 				</AcousticTexture>
 			</AcousticTextures>
 		</SoundBank>
-		<SoundBank Id="3161908922" Type="User" Language="SFX" Hash="{B11576EE-50A5-6B80-85AF-9DE7A8519134}">
+		<SoundBank Id="3161908922" Type="User" Language="SFX" Hash="{A1ED1E8B-C574-0B1F-1E0D-F426A673AEA2}">
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
 			<Media>
@@ -419,6 +419,10 @@
 					<ShortName>Cricket_Noise_Sound_Effects.wav</ShortName>
 					<CachePath>SFX/Cricket_Noise_Sound_Effects_92958E51.wem</CachePath>
 				</File>
+				<File Id="571488671" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>MonsterDeath1.wav</ShortName>
+					<CachePath>SFX/MonsterDeath1_818F3B66.wem</CachePath>
+				</File>
 				<File Id="573500121" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>330967__deleted_user_2104797__bird-flap-b-05.wav</ShortName>
 					<CachePath>SFX/330967__deleted_user_2104797__bird-flap-b-05_AC52F45E.wem</CachePath>
@@ -450,6 +454,10 @@
 				<File Id="635431399" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Sonidos TP sonido\Day\Magia\Sonidos ocasionales\samuelfjohanns-creepy-ambient-7539.wav</ShortName>
 					<CachePath>SFX/Sonidos TP sonido/Day/Magia/Sonidos ocasionales/samuelfjohanns-creepy-ambient-7539_B40B674E.wem</CachePath>
+				</File>
+				<File Id="638186489" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>MonsterDeath3.wav</ShortName>
+					<CachePath>SFX/MonsterDeath3_818F3B66.wem</CachePath>
 				</File>
 				<File Id="647048911" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Magical Sound (Loop) PGP's Free Stock [0THVcBlDanw].wav</ShortName>
@@ -562,6 +570,10 @@
 				<File Id="988789569" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Sonidos TP sonido\Day\Base\leaves_rustling_-_sound_effect.wav</ShortName>
 					<CachePath>SFX/Sonidos TP sonido/Day/Base/leaves_rustling_-_sound_effect_9146BA6E.wem</CachePath>
+				</File>
+				<File Id="1013881222" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>MonsterDeath2.wav</ShortName>
+					<CachePath>SFX/MonsterDeath2_818F3B66.wem</CachePath>
 				</File>
 				<File Id="1017987001" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>3hit\413176__micahlg__male_hurt1.wav</ShortName>
@@ -689,6 +701,13 @@
 							</Children>
 						</SwitchContainer>
 					</SwitchContainers>
+				</Event>
+				<Event Id="1853332835" Name="Play_RND_EnemyDeath" DurationType="OneShot" DurationMin="0.4381565" DurationMax="0.9326616">
+					<MediaRefs>
+						<MediaRef Id="571488671"/>
+						<MediaRef Id="638186489"/>
+						<MediaRef Id="1013881222"/>
+					</MediaRefs>
 				</Event>
 				<Event Id="2655222125" Name="Play_RND_Jump" DurationType="OneShot" DurationMin="0.38795507" DurationMax="0.58882165">
 					<MediaRefs>
@@ -832,5 +851,5 @@
 			</SwitchGroups>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{2B776874-4BFB-E98D-A599-9E8D1C9F6596}</FileHash>
+	<FileHash>{ED1F088B-22DB-2242-9AD9-07472B626384}</FileHash>
 </SoundBanksInfo>
