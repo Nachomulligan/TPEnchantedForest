@@ -9,7 +9,7 @@
 	</RootPaths>
 	<DialogueEvents/>
 	<SoundBanks>
-		<SoundBank Id="1355168291" Type="User" Language="SFX" Hash="{691DBA14-4ED4-C2D7-EC9C-C4D9086C1E25}">
+		<SoundBank Id="1355168291" Type="User" Language="SFX" Hash="{A481BD79-CBEE-0AAA-B3C3-0E383B311348}">
 			<ShortName>Init</ShortName>
 			<Path>Init.bnk</Path>
 			<Plugins>
@@ -49,6 +49,13 @@
 				<GameParameter Id="4160247818" Name="SS_Air_Turbulence"/>
 			</GameParameters>
 			<StateGroups>
+				<StateGroup Id="622656662" Name="SG_Gameplay">
+					<States>
+						<State Id="748895195" Name="None"/>
+						<State Id="1823678183" Name="Exploring"/>
+						<State Id="2764240573" Name="Combat"/>
+					</States>
+				</StateGroup>
 				<StateGroup Id="750250976" Name="StateSet">
 					<States>
 						<State Id="491961918" Name="Forest"/>
@@ -57,6 +64,13 @@
 						<State Id="1315121224" Name="SwampForest"/>
 						<State Id="3814365175" Name="SnowForest"/>
 						<State Id="4122393694" Name="Cave"/>
+					</States>
+				</StateGroup>
+				<StateGroup Id="2804678473" Name="SG_Player">
+					<States>
+						<State Id="655265632" Name="Alive"/>
+						<State Id="748895195" Name="None"/>
+						<State Id="2044049779" Name="Dead"/>
 					</States>
 				</StateGroup>
 			</StateGroups>
@@ -207,7 +221,7 @@
 				</AcousticTexture>
 			</AcousticTextures>
 		</SoundBank>
-		<SoundBank Id="3161908922" Type="User" Language="SFX" Hash="{37B398B0-6DB0-8584-A5AC-D62C28DBD574}">
+		<SoundBank Id="3161908922" Type="User" Language="SFX" Hash="{B980AE86-8325-E1DF-1002-BDEE366FD6F6}">
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
 			<Media>
@@ -281,11 +295,15 @@
 				</File>
 				<File Id="194129143" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>footsteps rock.wav</ShortName>
-					<CachePath>SFX/footsteps rock_EB88D991.wem</CachePath>
+					<CachePath>SFX/footsteps rock_52E3AF87.wem</CachePath>
 				</File>
 				<File Id="221576657" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Dirt\270415__littlerobotsoundfactory__footstep_dirt_00.wav</ShortName>
 					<CachePath>SFX/Dirt/270415__littlerobotsoundfactory__footstep_dirt_00_818F3B66.wem</CachePath>
+				</File>
+				<File Id="240182253" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Alchemist's Oddities.wav</ShortName>
+					<CachePath>SFX/Alchemist's Oddities_FBC78EF0.wem</CachePath>
 				</File>
 				<File Id="244765434" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>1hit\413177__micahlg__male_hurt3.wav</ShortName>
@@ -318,6 +336,14 @@
 				<File Id="360659696" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Sonidos TP sonido\Day\Fauna\Aleteo\414671__zouzmusic__short-pigeon-wing-flap.wav</ShortName>
 					<CachePath>SFX/Sonidos TP sonido/Day/Fauna/Aleteo/414671__zouzmusic__short-pigeon-wing-flap_1642B461.wem</CachePath>
+				</File>
+				<File Id="374624930" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>mixkit-magical-game-over-1943.wav</ShortName>
+					<CachePath>SFX/mixkit-magical-game-over-1943_FBC78EF0.wem</CachePath>
+				</File>
+				<File Id="380007893" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>LOOP_Enter_The_Tomb_Layer_1.wav</ShortName>
+					<CachePath>SFX/LOOP_Enter_The_Tomb_Layer_1_FBC78EF0.wem</CachePath>
 				</File>
 				<File Id="392149689" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Sonidos TP sonido\Day\Fauna\Pajaros\47613__readeonly__.wav</ShortName>
@@ -353,7 +379,7 @@
 				</File>
 				<File Id="502032014" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>footsteps rock.wav</ShortName>
-					<CachePath>SFX/footsteps rock_254F7481.wem</CachePath>
+					<CachePath>SFX/footsteps rock_50599B60.wem</CachePath>
 				</File>
 				<File Id="503668272" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Sonidos TP sonido\Day\Magia\Tintineos o campanas\54_Mysterious_Ringing_DELTARUNE_Chapter_34_Soundtrack_-_Toby_Fox.wav</ShortName>
@@ -417,7 +443,7 @@
 				</File>
 				<File Id="679034369" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>footsteps rock.wav</ShortName>
-					<CachePath>SFX/footsteps rock_21761534.wem</CachePath>
+					<CachePath>SFX/footsteps rock_0DF1904C.wem</CachePath>
 				</File>
 				<File Id="722043113" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Gravel\384879__ali_6868__right-gravel-footstep-3.wav</ShortName>
@@ -437,7 +463,7 @@
 				</File>
 				<File Id="766716320" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>footsteps rock.wav</ShortName>
-					<CachePath>SFX/footsteps rock_0FDAADA0.wem</CachePath>
+					<CachePath>SFX/footsteps rock_30102AF3.wem</CachePath>
 				</File>
 				<File Id="773945891" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Dirt\270416__littlerobotsoundfactory__footstep_dirt_07.wav</ShortName>
@@ -498,6 +524,10 @@
 				<File Id="947877543" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Sonidos TP sonido\Day\Magia\Sonidos ocasionales\universfield-magic-twinkle-244951.wav</ShortName>
 					<CachePath>SFX/Sonidos TP sonido/Day/Magia/Sonidos ocasionales/universfield-magic-twinkle-244951_818F3B66.wem</CachePath>
+				</File>
+				<File Id="958481815" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>LOOP_Enter_The_Tomb_Layer_3.wav</ShortName>
+					<CachePath>SFX/LOOP_Enter_The_Tomb_Layer_3_FBC78EF0.wem</CachePath>
 				</File>
 				<File Id="985092070" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Gravel\384878__ali_6868__right-gravel-footstep-4.wav</ShortName>
@@ -576,6 +606,44 @@
 						<MediaRef Id="1054385098"/>
 						<MediaRef Id="1059575206"/>
 					</MediaRefs>
+				</Event>
+				<Event Id="2585308549" Name="Play_MS_Gameplay" DurationType="Infinite">
+					<SwitchContainers>
+						<SwitchContainer>
+							<SwitchValue GroupType="State" GroupId="2804678473" Id="655265632"/>
+							<Children>
+								<SwitchContainer>
+									<SwitchValue GroupType="State" GroupId="622656662" Id="2764240573"/>
+									<MediaRefs>
+										<MediaRef Id="380007893"/>
+										<MediaRef Id="958481815"/>
+									</MediaRefs>
+								</SwitchContainer>
+							</Children>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="State" GroupId="2804678473" Id="655265632"/>
+							<Children>
+								<SwitchContainer>
+									<SwitchValue GroupType="State" GroupId="622656662" Id="1823678183"/>
+									<MediaRefs>
+										<MediaRef Id="240182253"/>
+									</MediaRefs>
+								</SwitchContainer>
+							</Children>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="State" GroupId="2804678473" Id="2044049779"/>
+							<Children>
+								<SwitchContainer>
+									<SwitchValue GroupType="State" GroupId="622656662" Id="0"/>
+									<MediaRefs>
+										<MediaRef Id="374624930"/>
+									</MediaRefs>
+								</SwitchContainer>
+							</Children>
+						</SwitchContainer>
+					</SwitchContainers>
 				</Event>
 				<Event Id="490756411" Name="Play_SFX_Cave_Magical_Loop" DurationType="Infinite">
 					<MediaRefs>
@@ -672,6 +740,22 @@
 			<GameParameters>
 				<GameParameter Id="2654366170" Name="Time"/>
 			</GameParameters>
+			<StateGroups>
+				<StateGroup Id="622656662" Name="SG_Gameplay">
+					<States>
+						<State Id="748895195" Name="None"/>
+						<State Id="1823678183" Name="Exploring"/>
+						<State Id="2764240573" Name="Combat"/>
+					</States>
+				</StateGroup>
+				<StateGroup Id="2804678473" Name="SG_Player">
+					<States>
+						<State Id="655265632" Name="Alive"/>
+						<State Id="748895195" Name="None"/>
+						<State Id="2044049779" Name="Dead"/>
+					</States>
+				</StateGroup>
+			</StateGroups>
 			<SwitchGroups>
 				<SwitchGroup Id="1116398592" Name="Hit">
 					<Switches>
@@ -692,5 +776,5 @@
 			</SwitchGroups>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{6DCD07B5-512B-E58C-17D0-6007F9D4D7AC}</FileHash>
+	<FileHash>{E35CB3FC-FFCF-7854-7372-6805710A1F7B}</FileHash>
 </SoundBanksInfo>

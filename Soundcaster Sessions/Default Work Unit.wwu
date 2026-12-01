@@ -29,11 +29,13 @@
 						</RTPCValue>
 					</RTPCValueList>
 					<CurrentStateList ShowAll="true">
+						<CurrentStateRef Name="Combat" ID="{0DCFFFDC-AF98-4E4B-8A78-E71C34EC69F5}"/>
 						<CurrentStateRef Name="None" ID="{FD9E8F4E-894E-4B0E-921D-C4266997C2DA}"/>
+						<CurrentStateRef Name="Alive" ID="{DDD3D667-FE33-41A7-8B52-2BF3DEDA7981}"/>
 					</CurrentStateList>
 					<CurrentSwitchList ShowAll="true">
 						<CurrentSwitchRef Name="OneHit" ID="{63AEA4FA-A2E3-4F93-A107-3F4B1012F74C}"/>
-						<CurrentSwitchRef Name="Rock" ID="{47BAF0D2-8998-41DE-A8FD-8D695AA39701}"/>
+						<CurrentSwitchRef Name="Dirt" ID="{D73832C3-2D60-445C-A55D-272A023FACC2}"/>
 					</CurrentSwitchList>
 				</SoundcasterSession>
 			</ChildrenList>

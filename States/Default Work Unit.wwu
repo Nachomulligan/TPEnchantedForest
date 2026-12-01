@@ -1,6 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{BB7597B0-789C-4B5F-93A7-ABAD1367AB45}" SchemaVersion="119">
 	<States>
-		<WorkUnit Name="Default Work Unit" ID="{BB7597B0-789C-4B5F-93A7-ABAD1367AB45}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{BB7597B0-789C-4B5F-93A7-ABAD1367AB45}" PersistMode="Standalone">
+			<ChildrenList>
+				<StateGroup Name="SG_Player" ID="{1BA0B439-48A9-45C3-93DF-AF4900BC182C}">
+					<ChildrenList>
+						<State Name="None" ID="{24E2B05A-E241-414A-B90D-2D9DC2BE9C74}"/>
+						<State Name="Alive" ID="{DDD3D667-FE33-41A7-8B52-2BF3DEDA7981}"/>
+						<State Name="Dead" ID="{0B96EAAA-6B48-4B8F-B4E5-CCA73884719F}"/>
+					</ChildrenList>
+				</StateGroup>
+				<StateGroup Name="SG_Gameplay" ID="{C5676DF6-39B8-4115-9705-40743D8FA7B2}">
+					<ChildrenList>
+						<State Name="None" ID="{872B36FD-EE5A-4381-AEDB-2DCE7DE95C02}"/>
+						<State Name="Exploring" ID="{7867F5DD-1081-4E04-8D46-065891E04F93}"/>
+						<State Name="Combat" ID="{0DCFFFDC-AF98-4E4B-8A78-E71C34EC69F5}"/>
+					</ChildrenList>
+				</StateGroup>
+			</ChildrenList>
+		</WorkUnit>
 	</States>
 </WwiseDocument>

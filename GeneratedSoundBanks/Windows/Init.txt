@@ -1,13 +1,21 @@
 State Group	ID	Name			Wwise Object Path	Notes
+	622656662	SG_Gameplay			\Default Work Unit\SG_Gameplay	
 	750250976	StateSet			\TPMAXISTATES\StateSet	
+	2804678473	SG_Player			\Default Work Unit\SG_Player	
 
 State	ID	Name	State Group			Notes
+	748895195	None	SG_Gameplay			
+	1823678183	Exploring	SG_Gameplay			
+	2764240573	Combat	SG_Gameplay			
 	491961918	Forest	StateSet			
 	646625300	Hut	StateSet			
 	748895195	None	StateSet			
 	1315121224	SwampForest	StateSet			
 	3814365175	SnowForest	StateSet			
 	4122393694	Cave	StateSet			
+	655265632	Alive	SG_Player			
+	748895195	None	SG_Player			
+	2044049779	Dead	SG_Player			
 
 Game Parameter	ID	Name			Wwise Object Path	Notes
 	504532776	Brick			\Factory Acoustic Textures\Textures\Brick	

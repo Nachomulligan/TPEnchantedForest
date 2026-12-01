@@ -7,6 +7,7 @@
 					<ObjectInclusionList>
 						<ObjectRef Name="Play_SFX_Cave_Magical_Loop" ID="{3C43CF16-3735-4517-BE65-21799CC5B6F6}" WorkUnitID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_SWC_Hit" ID="{51DCA87E-F8A5-45B6-AC4A-C23911402253}" WorkUnitID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_MS_Gameplay" ID="{7BFFFA2E-F663-46D8-B7A2-39064AC72A7C}" WorkUnitID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_BLD_Amb_EncForest_Time" ID="{32C443E5-BDCC-4976-BF49-CFC9773CD549}" WorkUnitID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_SWC_Footsteps" ID="{D861640D-FDC1-4D39-8F70-288A31BE7EE4}" WorkUnitID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}" Origin="Manual" Filter="7"/>
 					</ObjectInclusionList>
