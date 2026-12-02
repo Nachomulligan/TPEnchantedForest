@@ -64,6 +64,10 @@
 					</ChildrenList>
 				</Event>
 				<Event Name="Play_MS_Gameplay" ID="{7BFFFA2E-F663-46D8-B7A2-39064AC72A7C}">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="6"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
 					<ChildrenList>
 						<Action Name="" ID="{ED463107-6049-477E-B9C9-4F5EC545EEFA}" ShortID="568127363">
 							<ReferenceList>
@@ -75,6 +79,10 @@
 					</ChildrenList>
 				</Event>
 				<Event Name="Play_RND_Jump" ID="{8828200F-AE56-4370-93DF-F1B8394E78DC}">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="8"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
 					<ChildrenList>
 						<Action Name="" ID="{5A64388F-5240-47F8-8814-571EFC3AC882}" ShortID="771757693">
 							<ReferenceList>
@@ -86,6 +94,10 @@
 					</ChildrenList>
 				</Event>
 				<Event Name="Play_EatSFX" ID="{451B7530-E5AB-4A95-88E8-48B7296B17C0}">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="7"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
 					<ChildrenList>
 						<Action Name="" ID="{F3EDA313-A604-4F99-9B1A-1991CC63ACA5}" ShortID="984287305">
 							<ReferenceList>
@@ -97,6 +109,10 @@
 					</ChildrenList>
 				</Event>
 				<Event Name="Play_RND_EnemyDeath" ID="{04C16C03-5DEB-4B76-B06E-4E29ED71D6DF}">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="3"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
 					<ChildrenList>
 						<Action Name="" ID="{DFECDC24-2E79-4505-B840-E8F91CE3DFF2}" ShortID="126732217">
 							<ReferenceList>

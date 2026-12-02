@@ -10,15 +10,31 @@
 							<Position X="0" Y="0"/>
 						</Module>
 						<Module>
-							<ObjectRef Name="Play_SWC_Footsteps" ID="{D861640D-FDC1-4D39-8F70-288A31BE7EE4}" WorkUnitID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}"/>
-							<Position X="1" Y="0"/>
+							<ObjectRef Name="Play_SFX_Cave_Magical_Loop" ID="{3C43CF16-3735-4517-BE65-21799CC5B6F6}" WorkUnitID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}"/>
+							<Position X="0" Y="1"/>
 						</Module>
 						<Module>
 							<ObjectRef Name="Play_SWC_Hit" ID="{51DCA87E-F8A5-45B6-AC4A-C23911402253}" WorkUnitID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}"/>
+							<Position X="1" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_SWC_Footsteps" ID="{D861640D-FDC1-4D39-8F70-288A31BE7EE4}" WorkUnitID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}"/>
+							<Position X="1" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_RND_Jump" ID="{8828200F-AE56-4370-93DF-F1B8394E78DC}" WorkUnitID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}"/>
+							<Position X="1" Y="2"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_EatSFX" ID="{451B7530-E5AB-4A95-88E8-48B7296B17C0}" WorkUnitID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}"/>
+							<Position X="1" Y="3"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_RND_EnemyDeath" ID="{04C16C03-5DEB-4B76-B06E-4E29ED71D6DF}" WorkUnitID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}"/>
 							<Position X="2" Y="0"/>
 						</Module>
 						<Module>
-							<ObjectRef Name="Play_SFX_Cave_Magical_Loop" ID="{3C43CF16-3735-4517-BE65-21799CC5B6F6}" WorkUnitID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}"/>
+							<ObjectRef Name="Play_MS_Gameplay" ID="{7BFFFA2E-F663-46D8-B7A2-39064AC72A7C}" WorkUnitID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}"/>
 							<Position X="3" Y="0"/>
 						</Module>
 					</ModuleList>

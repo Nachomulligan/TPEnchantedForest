@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{098F0FC7-53E6-4925-A4ED-0A2CD385A162}" SchemaVersion="119">
 	<AudioObjects>
-		<WorkUnit Name="TPNachoPart" ID="{098F0FC7-53E6-4925-A4ED-0A2CD385A162}" PersistMode="Standalone">
+		<WorkUnit Name="SFXS" ID="{098F0FC7-53E6-4925-A4ED-0A2CD385A162}" PersistMode="Standalone">
 			<ChildrenList>
 				<SwitchContainer Name="SWC_Footsteps" ID="{B36E603D-F404-4E0F-A59A-1791A0C74EB0}" ShortID="606335333">
 					<PropertyList>
