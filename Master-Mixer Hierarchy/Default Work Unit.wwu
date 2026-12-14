@@ -284,6 +284,47 @@
 							</CustomState>
 						</CustomStateList>
 					</StateInfo>
+					<ObjectLists>
+						<ObjectList Name="Effects">
+							<Reference>
+								<Local>
+									<EffectSlot Name="" ID="{52F6F48C-7571-48C3-9143-A75A4796B8D5}" ShortID="712020756">
+										<ReferenceList>
+											<Reference Name="Effect">
+												<Custom>
+													<Effect Name="Peak Limiter (Custom)" ID="{7C908FDD-49D7-46B7-BAC4-432120D71DB5}" ShortID="664279399" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+														<PropertyList>
+															<Property Name="Ratio" Type="Real32" Value="7"/>
+														</PropertyList>
+													</Effect>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+										<StateInfo>
+											<CustomStateList>
+												<CustomState>
+													<StateRef Name="None" ID="{872B36FD-EE5A-4381-AEDB-2DCE7DE95C02}"/>
+													<CustomState Name="" ID="{8B7BDB6B-E5E0-4D6C-89EA-7521A797BEFD}" ShortID="517000076"/>
+												</CustomState>
+												<CustomState>
+													<StateRef Name="Menu" ID="{08A8B342-6AD8-450A-B040-1A164A6B0EF6}"/>
+													<CustomState Name="" ID="{FD8333AC-5E79-4344-9D2A-CDC3C5EEACB0}" ShortID="252024739"/>
+												</CustomState>
+												<CustomState>
+													<StateRef Name="Exploring" ID="{7867F5DD-1081-4E04-8D46-065891E04F93}"/>
+													<CustomState Name="" ID="{521B98AA-57E7-4141-BA2F-3681CAC665DC}" ShortID="826085790"/>
+												</CustomState>
+												<CustomState>
+													<StateRef Name="Combat" ID="{0DCFFFDC-AF98-4E4B-8A78-E71C34EC69F5}"/>
+													<CustomState Name="" ID="{989EB670-1387-47C4-BFDD-748104BF4DC9}" ShortID="999649535"/>
+												</CustomState>
+											</CustomStateList>
+										</StateInfo>
+									</EffectSlot>
+								</Local>
+							</Reference>
+						</ObjectList>
+					</ObjectLists>
 				</Bus>
 			</ChildrenList>
 		</WorkUnit>

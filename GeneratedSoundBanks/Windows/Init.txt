@@ -1,6 +1,7 @@
 State Group	ID	Name			Wwise Object Path	Notes
 	622656662	SG_Gameplay			\Default Work Unit\SG_Gameplay	
 	750250976	StateSet			\TPMAXISTATES\StateSet	
+	1348942300	Man_States			\TPMAXISTATES\Man_States	
 	2804678473	SG_Player			\Default Work Unit\SG_Player	
 
 State	ID	Name	State Group			Notes
@@ -14,6 +15,9 @@ State	ID	Name	State Group			Notes
 	1315121224	SwampForest	StateSet			
 	3814365175	SnowForest	StateSet			
 	4122393694	Cave	StateSet			
+	685410452	GONE	Man_States			
+	748895195	None	Man_States			
+	3196610211	HERE	Man_States			
 	655265632	Alive	SG_Player			
 	748895195	None	SG_Player			
 	2044049779	Dead	SG_Player			
@@ -48,6 +52,7 @@ Auxiliary Bus	ID	Name			Wwise Object Path	Notes
 	2425890738	RVB1			\Default Work Unit\Master Audio Bus\SFX\REVERBS\RVB1	
 
 Effect plug-ins	ID	Name	Type				Notes
+	664279399	Peak Limiter (Custom)	Wwise Peak Limiter			
 	796791800	Wwise_RoomVerb_(Custom)	Wwise RoomVerb			
 
 Audio Devices	ID	Name	Type				Notes

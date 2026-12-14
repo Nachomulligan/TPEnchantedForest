@@ -9,11 +9,12 @@
 	</RootPaths>
 	<DialogueEvents/>
 	<SoundBanks>
-		<SoundBank Id="1355168291" Type="User" Language="SFX" Hash="{2D066A5D-6556-A392-F12A-2CC720732326}">
+		<SoundBank Id="1355168291" Type="User" Language="SFX" Hash="{BD147C43-8D6D-F565-8A14-79588C34192D}">
 			<ShortName>Init</ShortName>
 			<Path>Init.bnk</Path>
 			<Plugins>
 				<Custom>
+					<Plugin Id="664279399" Name="Peak Limiter (Custom)" LibName="Wwise Peak Limiter" LibId="7208963"/>
 					<Plugin Id="796791800" Name="Wwise_RoomVerb_(Custom)" LibName="Wwise RoomVerb" LibId="7733251"/>
 				</Custom>
 				<AudioDevices>
@@ -25,7 +26,13 @@
 				<Bus Id="85412153" Name="Ambience"/>
 				<Bus Id="393239870" Name="SFX"/>
 				<Bus Id="3545700988" Name="REVERBS"/>
-				<Bus Id="3803692087" Name="Master Audio Bus"/>
+				<Bus Id="3803692087" Name="Master Audio Bus">
+					<PluginRefs>
+						<Custom>
+							<PluginRef Id="664279399"/>
+						</Custom>
+					</PluginRefs>
+				</Bus>
 				<Bus Id="3991942870" Name="Music"/>
 			</Busses>
 			<AuxBusses>
@@ -72,6 +79,13 @@
 						<State Id="4122393694" Name="Cave"/>
 					</States>
 				</StateGroup>
+				<StateGroup Id="1348942300" Name="Man_States">
+					<States>
+						<State Id="685410452" Name="GONE"/>
+						<State Id="748895195" Name="None"/>
+						<State Id="3196610211" Name="HERE"/>
+					</States>
+				</StateGroup>
 				<StateGroup Id="2804678473" Name="SG_Player">
 					<States>
 						<State Id="655265632" Name="Alive"/>
@@ -95,6 +109,16 @@
 						<Switch Id="2195636714" Name="Dirt"/>
 						<Switch Id="2654748154" Name="Water"/>
 						<Switch Id="4248645337" Name="Grass"/>
+					</Switches>
+				</SwitchGroup>
+				<SwitchGroup Id="2996764448" Name="Man_Country">
+					<Switches>
+						<Switch Id="645492555" Name="OUT"/>
+						<Switch Id="678209053" Name="TWO"/>
+						<Switch Id="912956111" Name="THREE"/>
+						<Switch Id="1064933119" Name="ONE"/>
+						<Switch Id="2611770117" Name="FIVE"/>
+						<Switch Id="2863728729" Name="FOUR"/>
 					</Switches>
 				</SwitchGroup>
 			</SwitchGroups>
@@ -227,7 +251,7 @@
 				</AcousticTexture>
 			</AcousticTextures>
 		</SoundBank>
-		<SoundBank Id="3161908922" Type="User" Language="SFX" Hash="{A1ED1E8B-C574-0B1F-1E0D-F426A673AEA2}">
+		<SoundBank Id="3161908922" Type="User" Language="SFX" Hash="{E9289DFB-5C8A-3137-A073-6A606DC11E5E}">
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
 			<Media>
@@ -298,6 +322,10 @@
 				<File Id="186487830" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Sonidos TP sonido\Day\Magia\Sonidos ocasionales\samuelfjohanns-creepy-ambient-7539.wav</ShortName>
 					<CachePath>SFX/Sonidos TP sonido/Day/Magia/Sonidos ocasionales/samuelfjohanns-creepy-ambient-7539_57C91617.wem</CachePath>
+				</File>
+				<File Id="188108484" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Jingle.wav</ShortName>
+					<CachePath>SFX/Jingle_2C1852AD.wem</CachePath>
 				</File>
 				<File Id="194129143" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>footsteps rock.wav</ShortName>
@@ -387,6 +415,10 @@
 					<ShortName>521253__maugusto_sfx__eatingsfx.wav</ShortName>
 					<CachePath>SFX/521253__maugusto_sfx__eatingsfx_818F3B66.wem</CachePath>
 				</File>
+				<File Id="491380826" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Deltarune\MAN 3.wav</ShortName>
+					<CachePath>SFX/Deltarune/MAN 3_FBC78EF0.wem</CachePath>
+				</File>
 				<File Id="499334046" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>leaves and wind.wav</ShortName>
 					<CachePath>SFX/leaves and wind_04D37D01.wem</CachePath>
@@ -414,6 +446,10 @@
 				<File Id="546930113" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Sonidos TP sonido\Day\Magia\Tintineos o campanas\353501__inspectorj__ambience-wind-chimes-a.wav</ShortName>
 					<CachePath>SFX/Sonidos TP sonido/Day/Magia/Tintineos o campanas/353501__inspectorj__ambience-wind-chimes-a_5D1DC5D2.wem</CachePath>
+				</File>
+				<File Id="564884838" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Deltarune\Way Out.wav</ShortName>
+					<CachePath>SFX/Deltarune/Way Out_FBC78EF0.wem</CachePath>
 				</File>
 				<File Id="566656679" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Cricket_Noise_Sound_Effects.wav</ShortName>
@@ -447,6 +483,10 @@
 					<ShortName>Magical Forest.wav</ShortName>
 					<CachePath>SFX/Magical Forest_FBC78EF0.wem</CachePath>
 				</File>
+				<File Id="626620556" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Deltarune\MAN 5.wav</ShortName>
+					<CachePath>SFX/Deltarune/MAN 5_FBC78EF0.wem</CachePath>
+				</File>
 				<File Id="633105730" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Wendigo_Sounds.wav</ShortName>
 					<CachePath>SFX/Wendigo_Sounds_B68F49F7.wem</CachePath>
@@ -458,6 +498,10 @@
 				<File Id="638186489" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>MonsterDeath3.wav</ShortName>
 					<CachePath>SFX/MonsterDeath3_818F3B66.wem</CachePath>
+				</File>
+				<File Id="638824464" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Deltarune\MAN.wav</ShortName>
+					<CachePath>SFX/Deltarune/MAN_FBC78EF0.wem</CachePath>
 				</File>
 				<File Id="647048911" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Magical Sound (Loop) PGP's Free Stock [0THVcBlDanw].wav</ShortName>
@@ -478,6 +522,10 @@
 				<File Id="724879253" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Sonidos TP sonido\Day\Magia\Tintineos o campanas\54_Mysterious_Ringing_DELTARUNE_Chapter_34_Soundtrack_-_Toby_Fox.wav</ShortName>
 					<CachePath>SFX/Sonidos TP sonido/Day/Magia/Tintineos o campanas/54_Mysterious_Ringing_DELTARUNE_Chapter_34_Soundtrack_-_Toby_Fox_2CDC697E.wem</CachePath>
+				</File>
+				<File Id="739267673" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Deltarune\Happy Town.wav</ShortName>
+					<CachePath>SFX/Deltarune/Happy Town_FBC78EF0.wem</CachePath>
 				</File>
 				<File Id="746569608" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Dirt\270417__littlerobotsoundfactory__footstep_dirt_06.wav</ShortName>
@@ -511,6 +559,10 @@
 					<ShortName>Wendigo_Sounds.wav</ShortName>
 					<CachePath>SFX/Wendigo_Sounds_BBD96CAF.wem</CachePath>
 				</File>
+				<File Id="840516280" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Undertale - The grey door and the strange NPC.wav</ShortName>
+					<CachePath>SFX/Undertale - The grey door and the strange NPC_C353E962.wem</CachePath>
+				</File>
 				<File Id="846453977" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Minos_sounds.wav</ShortName>
 					<CachePath>SFX/Minos_sounds_C34CD5E5.wem</CachePath>
@@ -538,6 +590,10 @@
 				<File Id="901545379" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>755751__profquad__cricket.wav</ShortName>
 					<CachePath>SFX/755751__profquad__cricket_818F3B66.wem</CachePath>
+				</File>
+				<File Id="918373396" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Deltarune\MAN 4.wav</ShortName>
+					<CachePath>SFX/Deltarune/MAN 4_FBC78EF0.wem</CachePath>
 				</File>
 				<File Id="934508381" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Minos_sounds.wav</ShortName>
@@ -570,6 +626,10 @@
 				<File Id="988789569" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Sonidos TP sonido\Day\Base\leaves_rustling_-_sound_effect.wav</ShortName>
 					<CachePath>SFX/Sonidos TP sonido/Day/Base/leaves_rustling_-_sound_effect_9146BA6E.wem</CachePath>
+				</File>
+				<File Id="997144875" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Gaster Vanish - Sound effect.wav</ShortName>
+					<CachePath>SFX/Gaster Vanish - Sound effect_021800A2.wem</CachePath>
 				</File>
 				<File Id="1013881222" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>MonsterDeath2.wav</ShortName>
@@ -645,6 +705,14 @@
 						<MediaRef Id="1059575206"/>
 					</MediaRefs>
 				</Event>
+				<Event Id="2547633870" Name="Play_Door" DurationType="OneShot" DurationMin="0.6553174" DurationMax="0.6553174">
+					<MediaRefs>
+						<MediaRef Id="840516280"/>
+					</MediaRefs>
+					<AuxBusRefs>
+						<AuxBusRef Id="2425890738" Name="RVB1"/>
+					</AuxBusRefs>
+				</Event>
 				<Event Id="92406833" Name="Play_EatSFX" DurationType="OneShot" DurationMin="0.67490125" DurationMax="0.85032225">
 					<MediaRefs>
 						<MediaRef Id="485534969"/>
@@ -652,6 +720,94 @@
 					<AuxBusRefs>
 						<AuxBusRef Id="2425890738" Name="RVB1"/>
 					</AuxBusRefs>
+				</Event>
+				<Event Id="2589734125" Name="Play_Egg" DurationType="OneShot" DurationMin="1.3417823" DurationMax="1.3417823">
+					<MediaRefs>
+						<MediaRef Id="188108484"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="2682795742" Name="Play_Gaster" DurationType="OneShot" DurationMin="2.0757084" DurationMax="2.0757084">
+					<MediaRefs>
+						<MediaRef Id="997144875"/>
+					</MediaRefs>
+					<AuxBusRefs>
+						<AuxBusRef Id="2425890738" Name="RVB1"/>
+					</AuxBusRefs>
+				</Event>
+				<Event Id="3642045412" Name="Play_Japi" DurationType="Infinite">
+					<MediaRefs>
+						<MediaRef Id="739267673"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="2222009550" Name="PLAY_Man" DurationType="Infinite">
+					<SwitchContainers>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="2996764448" Id="0"/>
+							<Children>
+								<SwitchContainer>
+									<SwitchValue GroupType="State" GroupId="1348942300" Id="685410452"/>
+									<MediaRefs>
+										<MediaRef Id="564884838"/>
+									</MediaRefs>
+								</SwitchContainer>
+							</Children>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="2996764448" Id="1064933119"/>
+							<Children>
+								<SwitchContainer>
+									<SwitchValue GroupType="State" GroupId="1348942300" Id="3196610211"/>
+									<MediaRefs>
+										<MediaRef Id="638824464"/>
+									</MediaRefs>
+								</SwitchContainer>
+							</Children>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="2996764448" Id="678209053"/>
+							<Children>
+								<SwitchContainer>
+									<SwitchValue GroupType="State" GroupId="1348942300" Id="3196610211"/>
+									<MediaRefs>
+										<MediaRef Id="638824464"/>
+									</MediaRefs>
+								</SwitchContainer>
+							</Children>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="2996764448" Id="912956111"/>
+							<Children>
+								<SwitchContainer>
+									<SwitchValue GroupType="State" GroupId="1348942300" Id="3196610211"/>
+									<MediaRefs>
+										<MediaRef Id="491380826"/>
+									</MediaRefs>
+								</SwitchContainer>
+							</Children>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="2996764448" Id="2863728729"/>
+							<Children>
+								<SwitchContainer>
+									<SwitchValue GroupType="State" GroupId="1348942300" Id="3196610211"/>
+									<MediaRefs>
+										<MediaRef Id="918373396"/>
+									</MediaRefs>
+								</SwitchContainer>
+							</Children>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="2996764448" Id="2611770117"/>
+							<Children>
+								<SwitchContainer>
+									<SwitchValue GroupType="State" GroupId="1348942300" Id="3196610211"/>
+									<MediaRefs>
+										<MediaRef Id="626620556"/>
+									</MediaRefs>
+								</SwitchContainer>
+							</Children>
+						</SwitchContainer>
+					</SwitchContainers>
 				</Event>
 				<Event Id="2585308549" Name="Play_MS_Gameplay" DurationType="Infinite">
 					<SwitchContainers>
@@ -823,6 +979,13 @@
 						<State Id="2764240573" Name="Combat"/>
 					</States>
 				</StateGroup>
+				<StateGroup Id="1348942300" Name="Man_States">
+					<States>
+						<State Id="685410452" Name="GONE"/>
+						<State Id="748895195" Name="None"/>
+						<State Id="3196610211" Name="HERE"/>
+					</States>
+				</StateGroup>
 				<StateGroup Id="2804678473" Name="SG_Player">
 					<States>
 						<State Id="655265632" Name="Alive"/>
@@ -848,8 +1011,18 @@
 						<Switch Id="4248645337" Name="Grass"/>
 					</Switches>
 				</SwitchGroup>
+				<SwitchGroup Id="2996764448" Name="Man_Country">
+					<Switches>
+						<Switch Id="645492555" Name="OUT"/>
+						<Switch Id="678209053" Name="TWO"/>
+						<Switch Id="912956111" Name="THREE"/>
+						<Switch Id="1064933119" Name="ONE"/>
+						<Switch Id="2611770117" Name="FIVE"/>
+						<Switch Id="2863728729" Name="FOUR"/>
+					</Switches>
+				</SwitchGroup>
 			</SwitchGroups>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{ED1F088B-22DB-2242-9AD9-07472B626384}</FileHash>
+	<FileHash>{14DF375D-FD07-43D8-C16C-F35FEEC54F2C}</FileHash>
 </SoundBanksInfo>

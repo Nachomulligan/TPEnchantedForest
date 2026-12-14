@@ -25,6 +25,13 @@
 						</Transition>
 					</TransitionList>
 				</StateGroup>
+				<StateGroup Name="Man_States" ID="{A667857A-0EA3-4F36-BCA2-76A81640D681}">
+					<ChildrenList>
+						<State Name="None" ID="{3CAD4391-AE4C-4109-94CD-6151F72C500A}"/>
+						<State Name="HERE" ID="{ED19790E-A060-482C-9A0C-335BD2F0A195}"/>
+						<State Name="GONE" ID="{EB13560B-F136-422C-A6FF-E0FD9A764B05}"/>
+					</ChildrenList>
+				</StateGroup>
 			</ChildrenList>
 		</WorkUnit>
 	</States>

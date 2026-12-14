@@ -66,6 +66,21 @@
 						<CurrentSwitchRef Name="Dirt" ID="{D73832C3-2D60-445C-A55D-272A023FACC2}"/>
 					</CurrentSwitchList>
 				</SoundcasterSession>
+				<SoundcasterSession Name="Man_Deltarunetest" ID="{C6EDC78C-1200-4B89-AC93-A616A72AF2C4}">
+					<ModuleList>
+						<Module>
+							<ObjectRef Name="Man_Country" ID="{0ADBA171-A1C7-4FB0-B59D-64C20966D3E0}" WorkUnitID="{3F713311-76BC-4840-88A8-9F0470ABB846}"/>
+							<Position X="0" Y="0"/>
+						</Module>
+					</ModuleList>
+					<RTPCValueList ShowAll="true"/>
+					<CurrentStateList ShowAll="true">
+						<CurrentStateRef Name="GONE" ID="{EB13560B-F136-422C-A6FF-E0FD9A764B05}"/>
+					</CurrentStateList>
+					<CurrentSwitchList ShowAll="true">
+						<CurrentSwitchRef Name="FIVE" ID="{ABD10C21-CCC4-49D7-A5EB-C0D98874ECE8}"/>
+					</CurrentSwitchList>
+				</SoundcasterSession>
 			</ChildrenList>
 		</WorkUnit>
 	</SoundcasterSessions>

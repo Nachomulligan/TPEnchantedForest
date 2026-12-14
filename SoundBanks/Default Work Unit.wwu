@@ -5,13 +5,18 @@
 			<ChildrenList>
 				<SoundBank Name="Main" ID="{8315E87E-DF80-430E-ABD7-A9C06A263CE1}">
 					<ObjectInclusionList>
+						<ObjectRef Name="PLAY_Man" ID="{B06C0126-7E0D-424C-A249-1F0E075BF957}" WorkUnitID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_RND_Jump" ID="{8828200F-AE56-4370-93DF-F1B8394E78DC}" WorkUnitID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_SFX_Cave_Magical_Loop" ID="{3C43CF16-3735-4517-BE65-21799CC5B6F6}" WorkUnitID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Japi" ID="{189D761D-A713-4523-A7F0-894E2F18A8D4}" WorkUnitID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_SWC_Hit" ID="{51DCA87E-F8A5-45B6-AC4A-C23911402253}" WorkUnitID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Door" ID="{CE30227A-8CEE-45DB-8DE6-2723347749BB}" WorkUnitID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_MS_Gameplay" ID="{7BFFFA2E-F663-46D8-B7A2-39064AC72A7C}" WorkUnitID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_BLD_Amb_EncForest_Time" ID="{32C443E5-BDCC-4976-BF49-CFC9773CD549}" WorkUnitID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Gaster" ID="{371C402B-9D30-4A1F-BDB7-A28084721427}" WorkUnitID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_EatSFX" ID="{451B7530-E5AB-4A95-88E8-48B7296B17C0}" WorkUnitID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_RND_EnemyDeath" ID="{04C16C03-5DEB-4B76-B06E-4E29ED71D6DF}" WorkUnitID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Egg" ID="{9BB772EC-668A-4BE1-A211-A4ECD568C235}" WorkUnitID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_SWC_Footsteps" ID="{D861640D-FDC1-4D39-8F70-288A31BE7EE4}" WorkUnitID="{6A17E05C-5DA4-4C1E-B09B-72BFC2CC0F3A}" Origin="Manual" Filter="7"/>
 					</ObjectInclusionList>
 					<ObjectExclusionList/>

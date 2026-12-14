@@ -123,6 +123,61 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="PLAY_Man" ID="{B06C0126-7E0D-424C-A249-1F0E075BF957}">
+					<ChildrenList>
+						<Action Name="" ID="{D50F25ED-3FD8-4722-B623-D605083336CF}" ShortID="771009269">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Man_Country" ID="{0ADBA171-A1C7-4FB0-B59D-64C20966D3E0}" WorkUnitID="{3F713311-76BC-4840-88A8-9F0470ABB846}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_Japi" ID="{189D761D-A713-4523-A7F0-894E2F18A8D4}">
+					<ChildrenList>
+						<Action Name="" ID="{A20AA789-2F75-4AAE-9BDD-5ABDBE7CDC4E}" ShortID="186046368">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Hppytown" ID="{0485F998-A8F2-420E-ADDA-0315D9652247}" WorkUnitID="{3F713311-76BC-4840-88A8-9F0470ABB846}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_Egg" ID="{9BB772EC-668A-4BE1-A211-A4ECD568C235}">
+					<ChildrenList>
+						<Action Name="" ID="{BBC22D24-6AD5-41D0-A941-82FA57C01221}" ShortID="553761920">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Jingle" ID="{57A084C3-3058-4197-96CA-3B71444125FC}" WorkUnitID="{75396B56-0276-4DE6-8ED8-A8BB73B53271}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_Door" ID="{CE30227A-8CEE-45DB-8DE6-2723347749BB}">
+					<ChildrenList>
+						<Action Name="" ID="{AEE8D758-47EF-48D6-BF3D-4CF2A15FA661}" ShortID="285013043">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Door" ID="{9DD71450-02AE-4649-8B71-0D2A178064C9}" WorkUnitID="{75396B56-0276-4DE6-8ED8-A8BB73B53271}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_Gaster" ID="{371C402B-9D30-4A1F-BDB7-A28084721427}">
+					<ChildrenList>
+						<Action Name="" ID="{78917CFD-789A-4923-A3AA-BFBCA7F3DAC1}" ShortID="775829051">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Gaster" ID="{94E7A9EE-6036-4F22-9888-6ACDF2812D59}" WorkUnitID="{75396B56-0276-4DE6-8ED8-A8BB73B53271}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

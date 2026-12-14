@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{73A5010D-0FE2-4E88-9963-DAA626DA662F}" SchemaVersion="119">
+	<Switches>
+		<WorkUnit Name="Switches_Maxi" ID="{73A5010D-0FE2-4E88-9963-DAA626DA662F}" PersistMode="Standalone">
+			<ChildrenList>
+				<SwitchGroup Name="Man_Country" ID="{8EF1A0D6-996A-4B14-9663-5D3E3A6A8069}">
+					<ChildrenList>
+						<Switch Name="ONE" ID="{F02D217B-F2B3-414F-ADF1-2850C087CBA6}"/>
+						<Switch Name="TWO" ID="{0D564393-E482-45DF-9CE8-79FE80F9A3EC}"/>
+						<Switch Name="THREE" ID="{6EEBAB93-8769-4F5F-8850-83EB6600551B}"/>
+						<Switch Name="FOUR" ID="{EB005515-0008-4BEA-864E-AD63A3E7ECA5}"/>
+						<Switch Name="FIVE" ID="{ABD10C21-CCC4-49D7-A5EB-C0D98874ECE8}"/>
+						<Switch Name="OUT" ID="{35C0894F-8411-4EE9-A21F-388FC62B0611}"/>
+					</ChildrenList>
+				</SwitchGroup>
+			</ChildrenList>
+		</WorkUnit>
+	</Switches>
+</WwiseDocument>
